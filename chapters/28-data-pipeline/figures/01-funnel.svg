@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Pretendard, sans-serif">
+<rect width="760" height="470" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">웹 데이터 정제 깔때기: 크롤에서 학습 토큰까지</text>
+<g font-size="15" text-anchor="middle">
+<path d="M60,55 L560,55 L540,105 L80,105 Z" fill="#CBD5E1" stroke="#64748B" stroke-width="2"/>
+<text x="310" y="78" font-weight="700">① 원시 크롤 (WARC)</text><text x="310" y="97" font-size="13">Common Crawl 스냅샷 · HTML 그대로</text>
+<path d="M82,113 L538,113 L518,163 L102,163 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="310" y="136" font-weight="700">② 텍스트 추출 · URL 차단</text><text x="310" y="155" font-size="13">trafilatura · 성인/스팸 도메인 목록</text>
+<path d="M104,171 L516,171 L496,221 L124,221 Z" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="310" y="194" font-weight="700">③ 언어 식별</text><text x="310" y="213" font-size="13">fastText lid · 언어별 임계값</text>
+<path d="M126,229 L494,229 L474,279 L146,279 Z" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="310" y="252" font-weight="700">④ 휴리스틱 품질 필터</text><text x="310" y="271" font-size="13">Gopher · C4 규칙 · 반복률</text>
+<path d="M148,287 L472,287 L452,337 L168,337 Z" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="310" y="310" font-weight="700">⑤ 중복 제거</text><text x="310" y="329" font-size="13">정확 해시 · MinHash-LSH</text>
+<path d="M170,345 L450,345 L430,395 L190,395 Z" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="310" y="368" font-weight="700">⑥ 모델 기반 품질 분류</text><text x="310" y="387" font-size="13">교육성 점수 · PII 마스킹</text>
+<path d="M192,403 L428,403 L408,450 L212,450 Z" fill="#10B981" stroke="#047857" stroke-width="2"/>
+<text x="310" y="432" font-weight="700" fill="#fff">⑦ 학습 토큰 (혼합 비율 결정)</text>
+</g>
+<g font-size="13" fill="#334155">
+<text x="580" y="84">페타바이트 규모</text>
+<text x="580" y="142">HTML 대부분이 내비·광고</text>
+<text x="580" y="200">영어가 압도적, 한국어 소수</text>
+<text x="580" y="258">짧은 글·목록·깨진 문장 제거</text>
+<text x="580" y="316">웹의 상당 부분이 복제</text>
+<text x="580" y="374" fill="#047857">FineWeb-Edu: 15T→1.3T</text>
+<text x="580" y="432" font-weight="700">코드·수학·책과 혼합</text>
+</g>
+</svg>

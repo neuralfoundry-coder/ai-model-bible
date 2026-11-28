@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="Pretendard, sans-serif">
+<rect width="760" height="350" fill="#F8FAFC"/>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">컴퓨터 사용 에이전트의 관찰-행동 공간</text>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="70" width="200" height="200" rx="12" fill="#fff" stroke="#334155" stroke-width="2"/><text x="130" y="95" font-weight="700">관찰</text>
+<rect x="50" y="110" width="160" height="40" rx="8" fill="#DBEAFE" stroke="#2563EB"/><text x="130" y="135">스크린샷(픽셀)</text>
+<rect x="50" y="160" width="160" height="40" rx="8" fill="#DBEAFE" stroke="#2563EB"/><text x="130" y="185">접근성 트리·DOM</text>
+<rect x="50" y="210" width="160" height="40" rx="8" fill="#DBEAFE" stroke="#2563EB"/><text x="130" y="235">작업 지시·기록</text>
+<rect x="290" y="120" width="180" height="100" rx="14" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="380" y="155" font-weight="700">멀티모달 정책</text><text x="380" y="180" font-size="12">화면 이해 + 좌표 지정</text><text x="380" y="200" font-size="12">(grounding)</text>
+<rect x="530" y="70" width="200" height="200" rx="12" fill="#fff" stroke="#334155" stroke-width="2"/><text x="630" y="95" font-weight="700">행동</text>
+<rect x="550" y="110" width="160" height="40" rx="8" fill="#D1FAE5" stroke="#10B981"/><text x="630" y="135">클릭(x, y)·스크롤</text>
+<rect x="550" y="160" width="160" height="40" rx="8" fill="#D1FAE5" stroke="#10B981"/><text x="630" y="185">키 입력·단축키</text>
+<rect x="550" y="210" width="160" height="40" rx="8" fill="#FEE2E2" stroke="#DC2626"/><text x="630" y="235">결제·전송·삭제</text>
+</g>
+<g stroke="#334155" stroke-width="2"><line x1="230" y1="170" x2="288" y2="170" marker-end="url(#m)"/><line x1="470" y1="170" x2="528" y2="170" marker-end="url(#m)"/></g>
+<path d="M630,272 C630,300 130,300 130,272" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#m)"/>
+<text x="380" y="335" text-anchor="middle" font-size="12" fill="#475569">화면에 보이는 모든 글자가 입력이다 — 웹 페이지 속 문장도 정책에 들어간다</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">기억 방식의 차이: 서재 vs 일기장 한 권</text>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="55" width="350" height="250" rx="14" fill="#fff" stroke="#2563EB" stroke-width="2"/>
+<text x="195" y="82" font-weight="700" fill="#1D4ED8">트랜스포머: 모든 페이지를 서재에 보관</text>
+<g fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5">
+<rect x="50" y="100" width="22" height="70" rx="3"/><rect x="76" y="100" width="22" height="70" rx="3"/><rect x="102" y="100" width="22" height="70" rx="3"/><rect x="128" y="100" width="22" height="70" rx="3"/><rect x="154" y="100" width="22" height="70" rx="3"/><rect x="180" y="100" width="22" height="70" rx="3"/><rect x="206" y="100" width="22" height="70" rx="3"/><rect x="232" y="100" width="22" height="70" rx="3"/><rect x="258" y="100" width="22" height="70" rx="3"/><rect x="284" y="100" width="22" height="70" rx="3"/><rect x="310" y="100" width="22" height="70" rx="3"/></g>
+<text x="195" y="200">읽은 토큰마다 K·V 페이지가 쌓인다</text>
+<text x="195" y="228" fill="#047857">✓ 무엇이든 정확히 다시 찾아봄</text>
+<text x="195" y="254" fill="#DC2626">✗ 서재가 끝없이 커짐 (KV 캐시 ∝ T)</text>
+<text x="195" y="280" fill="#DC2626">✗ 새 토큰마다 서재 전체를 훑음</text>
+<rect x="390" y="55" width="350" height="250" rx="14" fill="#fff" stroke="#10B981" stroke-width="2"/>
+<text x="565" y="82" font-weight="700" fill="#047857">SSM·선형 RNN: 일기장 한 권에 요약</text>
+<rect x="520" y="100" width="90" height="70" rx="6" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="565" y="132" font-size="13">상태 h</text><text x="565" y="152" font-size="11" fill="#475569">고정 크기</text>
+<path d="M462 135 H515" stroke="#64748B" stroke-width="2"/><text x="456" y="140" font-size="12" text-anchor="end">새 토큰</text>
+<path d="M610 135 H670" stroke="#64748B" stroke-width="2"/><text x="695" y="140" font-size="12">출력</text>
+<text x="565" y="200">읽을 때마다 일기장을 고쳐 쓴다</text>
+<text x="565" y="228" fill="#047857">✓ 기억 크기·토큰당 계산 일정</text>
+<text x="565" y="254" fill="#047857">✓ 아주 긴 입력도 가볍게</text>
+<text x="565" y="280" fill="#DC2626">✗ 요약에서 빠진 세부는 되찾을 수 없음</text>
+</g>
+<text x="380" y="335" text-anchor="middle" font-size="14" fill="#475569">27장 아키텍처들의 공통 질문: "일기장의 효율로 서재의 정확함을 얼마나 흉내 낼 수 있는가?"</text>
+</svg>

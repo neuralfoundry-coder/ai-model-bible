@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#64748B"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">언어모델 계보 2017–2026 (요약)</text>
+<g font-size="12" fill="#475569" text-anchor="middle">
+<text x="120" y="58">2017–2018</text><text x="270" y="58">2019–2020</text><text x="420" y="58">2021–2022</text><text x="570" y="58">2023–2024</text><text x="700" y="58">2025–2026</text></g>
+<g stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4"><line x1="195" y1="66" x2="195" y2="350"/><line x1="345" y1="66" x2="345" y2="350"/><line x1="495" y1="66" x2="495" y2="350"/><line x1="640" y1="66" x2="640" y2="350"/></g>
+<rect x="20" y="170" width="100" height="44" rx="10" fill="#fff" stroke="#0F172A" stroke-width="2"/><text x="70" y="197" text-anchor="middle" font-size="14" font-weight="700">Transformer</text>
+<text x="14" y="92" font-size="13" font-weight="700" fill="#2563EB">디코더 전용</text>
+<g font-size="12">
+<rect x="135" y="80" width="70" height="30" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="170" y="100" text-anchor="middle">GPT-1</text>
+<rect x="230" y="80" width="80" height="30" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="270" y="100" text-anchor="middle">GPT-2/3</text>
+<rect x="370" y="80" width="110" height="30" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="425" y="100" text-anchor="middle">PaLM·Chinchilla</text>
+<rect x="510" y="80" width="120" height="30" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="570" y="100" text-anchor="middle">GPT-4·Llama·Claude</text>
+<rect x="650" y="80" width="100" height="30" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="700" y="100" text-anchor="middle">GPT-5·Gemini 3</text>
+<text x="14" y="140" font-size="13" font-weight="700" fill="#F59E0B">인코더·인코더-디코더</text>
+<rect x="210" y="150" width="70" height="30" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="245" y="170" text-anchor="middle">BERT</text>
+<rect x="290" y="150" width="50" height="30" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="315" y="170" text-anchor="middle">T5</text>
+<text x="14" y="250" font-size="13" font-weight="700" fill="#10B981">희소 MoE</text>
+<rect x="370" y="236" width="110" height="30" rx="8" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="425" y="256" text-anchor="middle">Switch·GShard</text>
+<rect x="510" y="236" width="120" height="30" rx="8" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="570" y="256" text-anchor="middle">Mixtral·DeepSeek-V3</text>
+<rect x="650" y="236" width="100" height="30" rx="8" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="700" y="256" text-anchor="middle">Qwen3·Kimi K2</text>
+<text x="14" y="300" font-size="13" font-weight="700" fill="#64748B">SSM·하이브리드</text>
+<rect x="400" y="286" width="80" height="30" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="440" y="306" text-anchor="middle">S4</text>
+<rect x="510" y="286" width="120" height="30" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="570" y="306" text-anchor="middle">Mamba·Jamba</text>
+</g>
+<g stroke="#64748B" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M120 185 C130 140,130 100,133 95"/><line x1="205" y1="95" x2="228" y2="95"/><line x1="310" y1="95" x2="368" y2="95"/><line x1="480" y1="95" x2="508" y2="95"/><line x1="630" y1="95" x2="648" y2="95"/>
+<path d="M120 195 C160 190,190 170,208 166"/>
+<path d="M120 205 C250 240,320 250,368 251"/><line x1="480" y1="251" x2="508" y2="251"/><line x1="630" y1="251" x2="648" y2="251"/>
+<line x1="480" y1="301" x2="508" y2="301"/>
+</g>
+<rect x="20" y="340" width="720" height="66" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="380" y="362" text-anchor="middle" font-size="14" font-weight="700" fill="#6D28D9">학습 방법의 흐름</text>
+<text x="380" y="388" text-anchor="middle" font-size="11.5" fill="#0F172A">사전학습(2018~) → 지시 튜닝·RLHF(2021–22) → DPO·헌법적 AI(2023) → 추론 RL·RLVR·GRPO(2024–25) → 에이전트 RL(2025–26)</text>
+</svg>

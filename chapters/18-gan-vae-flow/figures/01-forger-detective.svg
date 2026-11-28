@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#334155"/></marker></defs>
+<rect width="760" height="320" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">GAN: 위조범(생성자)과 감별사(판별자)의 끝없는 대결</text>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="80" width="90" height="50" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="75" y="102">노이즈 z</text><text x="75" y="120" font-size="12">~ N(0, I)</text>
+<rect x="170" y="70" width="150" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="245" y="100" font-weight="700">위조범 G</text><text x="245" y="122" font-size="12.5">가짜 지폐를 그린다</text>
+<rect x="370" y="80" width="100" height="50" rx="10" fill="#fff" stroke="#DC2626" stroke-width="2" stroke-dasharray="5 4"/><text x="420" y="110">가짜 G(z)</text>
+<rect x="370" y="200" width="100" height="50" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/><text x="420" y="230">진짜 x</text>
+<rect x="520" y="130" width="150" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="595" y="160" font-weight="700">감별사 D</text><text x="595" y="182" font-size="12.5">진짜일 확률 D(·)</text>
+<text x="595" y="240" font-size="13" fill="#1D4ED8">D 목표: 진짜→1, 가짜→0</text>
+<text x="245" y="180" font-size="13" fill="#B91C1C">G 목표: D(G(z))→1</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)"><path d="M120,105H168"/><path d="M320,105H368"/><path d="M470,105 L520,150"/><path d="M470,225 L520,185"/></g>
+<path d="M595,130 C595,40 260,30 245,68" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 4" fill="none" marker-end="url(#a)"/>
+<text x="690" y="88" text-anchor="middle" font-size="12.5" fill="#B91C1C">"어디가 티 났는지"</text><text x="690" y="106" text-anchor="middle" font-size="12.5" fill="#B91C1C">기울기로 알려 준다</text>
+<text x="380" y="290" text-anchor="middle" font-size="13" fill="#475569">min_G max_D  E[log D(x)] + E[log(1 − D(G(z)))] — 균형점에서 D = 1/2, 가짜 분포 = 진짜 분포</text>
+</svg>

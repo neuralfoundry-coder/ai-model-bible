@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">베이즈 네트워크: 화살표는 "직접 영향", 각 노드는 부모만 보고 확률을 정한다</text>
+<g font-size="15" text-anchor="middle">
+<ellipse cx="200" cy="85" rx="70" ry="28" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="200" y="90">흐림 (C)</text>
+<ellipse cx="90" cy="190" rx="78" ry="28" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="90" y="195">스프링클러 (S)</text>
+<ellipse cx="310" cy="190" rx="60" ry="28" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="310" y="195">비 (R)</text>
+<ellipse cx="200" cy="295" rx="82" ry="28" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="200" y="300">잔디 젖음 (W)</text>
+<g stroke="#64748B" stroke-width="2" marker-end="url(#ar)"><line x1="170" y1="110" x2="115" y2="162"/><line x1="230" y1="110" x2="285" y2="162"/><line x1="105" y1="218" x2="165" y2="268"/><line x1="295" y1="218" x2="235" y2="268"/></g>
+</g>
+<g font-size="13">
+<rect x="420" y="60" width="315" height="290" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="577" y="88" text-anchor="middle" font-weight="700" font-size="15">결합분포의 인수분해</text>
+<text x="577" y="118" text-anchor="middle" fill="#1D4ED8">P(C,S,R,W) = P(C)·P(S|C)·P(R|C)·P(W|S,R)</text>
+<text x="440" y="152">• 전체 표: 2⁴−1 = 15개 숫자</text>
+<text x="440" y="176">• 인수분해: 1+2+2+4 = 9개 숫자</text>
+<text x="440" y="200" fill="#475569">  (변수가 n개면 지수 → 선형에 가깝게)</text>
+<text x="440" y="236" font-weight="700">추론 예</text>
+<text x="440" y="260">잔디가 젖었다(W=참)를 관측하면</text>
+<text x="440" y="282">→ 비·스프링클러의 확률이 모두 오른다</text>
+<text x="440" y="310">여기에 "비가 왔다"를 더 알면</text>
+<text x="440" y="332" fill="#B91C1C">→ 스프링클러 확률은 다시 내려간다 (해명 효과)</text>
+</g>
+</svg>

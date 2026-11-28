@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">커널 트릭: 2D 동심원을 3D로 들어 올리면 평면 하나로 갈린다</text>
+<g font-size="14">
+<rect x="30" y="55" width="300" height="300" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="180" y="80" text-anchor="middle" font-weight="700">입력 공간 (x₁, x₂)</text>
+<circle cx="180" cy="210" r="105" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4"/>
+<g fill="#F59E0B">
+<rect x="174" y="99" width="12" height="12"/><rect x="274" y="204" width="12" height="12"/><rect x="174" y="309" width="12" height="12"/><rect x="74" y="204" width="12" height="12"/>
+<rect x="245" y="133" width="12" height="12"/><rect x="245" y="275" width="12" height="12"/><rect x="103" y="133" width="12" height="12"/><rect x="103" y="275" width="12" height="12"/>
+</g>
+<g fill="#2563EB">
+<circle cx="180" cy="210" r="7"/><circle cx="215" cy="200" r="7"/><circle cx="150" cy="225" r="7"/><circle cx="185" cy="175" r="7"/><circle cx="170" cy="245" r="7"/><circle cx="205" cy="235" r="7"/><circle cx="155" cy="190" r="7"/>
+</g>
+<text x="180" y="345" text-anchor="middle" fill="#B91C1C">직선으로는 분리 불가</text>
+</g>
+<g stroke="#64748B" stroke-width="2" fill="#64748B"><line x1="340" y1="205" x2="395" y2="205"/><polygon points="395,198 410,205 395,212"/></g>
+<text x="375" y="190" text-anchor="middle" font-size="13" fill="#5B21B6">φ(x)</text>
+<g font-size="14">
+<rect x="420" y="55" width="310" height="300" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="575" y="80" text-anchor="middle" font-weight="700">특성 공간 (x₁, x₂, x₁²+x₂²)</text>
+<!-- axes (oblique) -->
+<line x1="470" y1="310" x2="700" y2="310" stroke="#64748B" stroke-width="1.5"/>
+<line x1="470" y1="310" x2="540" y2="260" stroke="#64748B" stroke-width="1.5"/>
+<line x1="470" y1="310" x2="470" y2="100" stroke="#64748B" stroke-width="1.5"/>
+<text x="478" y="105" fill="#64748B" font-size="12">r² = x₁²+x₂²</text>
+<!-- separating plane -->
+<polygon points="470,210 690,210 740,175 520,175" fill="#10B981" opacity="0.22" stroke="#10B981" stroke-width="2"/>
+<text x="700" y="200" fill="#047857" font-size="12" text-anchor="end">분리 평면</text>
+<!-- blue low -->
+<g fill="#2563EB"><circle cx="560" cy="285" r="7"/><circle cx="600" cy="280" r="7"/><circle cx="580" cy="295" r="7"/><circle cx="630" cy="288" r="7"/><circle cx="545" cy="270" r="7"/><circle cx="615" cy="268" r="7"/></g>
+<!-- orange high -->
+<g fill="#F59E0B"><rect x="494" y="134" width="12" height="12"/><rect x="544" y="124" width="12" height="12"/><rect x="604" y="130" width="12" height="12"/><rect x="654" y="138" width="12" height="12"/><rect x="574" y="148" width="12" height="12"/><rect x="630" y="118" width="12" height="12"/><rect x="520" y="150" width="12" height="12"/></g>
+<text x="575" y="345" text-anchor="middle" fill="#047857">K(x,z)=φ(x)·φ(z) 만 계산하면 된다</text>
+</g>
+</svg>

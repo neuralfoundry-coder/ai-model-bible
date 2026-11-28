@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">ALiBi: 멀리 있는 친구의 목소리는 작게 듣는다</text>
+<g font-size="14" text-anchor="middle">
+<circle cx="680" cy="140" r="30" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="680" y="145" font-weight="700" fill="#1D4ED8">나</text>
+<g>
+<circle cx="570" cy="140" r="24" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="570" y="145">-1</text>
+<circle cx="460" cy="140" r="24" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" opacity=".8"/><text x="460" y="145">-2</text>
+<circle cx="350" cy="140" r="24" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" opacity=".6"/><text x="350" y="145">-3</text>
+<circle cx="240" cy="140" r="24" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" opacity=".4"/><text x="240" y="145">-4</text>
+<circle cx="130" cy="140" r="24" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" opacity=".25"/><text x="130" y="145">-5</text>
+</g>
+<g fill="#10B981"><rect x="555" y="180" width="30" height="80" rx="4"/><rect x="445" y="200" width="30" height="60" rx="4"/><rect x="335" y="220" width="30" height="40" rx="4"/><rect x="225" y="235" width="30" height="25" rx="4"/><rect x="115" y="248" width="30" height="12" rx="4"/></g>
+<text x="95" y="200" text-anchor="start" font-size="13" fill="#047857">남는 목소리 크기</text><line x1="90" y1="260" x2="620" y2="260" stroke="#64748B" stroke-width="2"/>
+<text x="350" y="285" font-size="13" fill="#475569">점수에 더해지는 벌점: −m × 거리 (m은 헤드마다 다른 기울기)</text>
+<text x="70" y="100" text-anchor="start" font-size="13" fill="#475569">← 과거 토큰</text>
+<text x="380" y="320" font-size="14" fill="#0F172A">위치 벡터를 더하지 않고, 어텐션 점수에 직접 '거리 벌점'만 준다. 학습보다 긴 글에서도 규칙이 그대로 통한다.</text>
+</g>
+</svg>

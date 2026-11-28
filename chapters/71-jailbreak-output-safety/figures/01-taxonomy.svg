@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">탈옥 기법의 범주와 근본 원인</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="55" width="350" height="40" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="195" y="80" font-weight="700">경쟁하는 목표 (competing objectives)</text>
+<rect x="390" y="55" width="350" height="40" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="565" y="80" font-weight="700">불일치한 일반화 (mismatched generalization)</text>
+<rect x="20" y="110" width="170" height="70" rx="10" fill="#fff" stroke="#DC2626"/><text x="105" y="138">역할극·가상 상황</text><text x="105" y="160" font-size="11" fill="#475569">"도움이 되라" vs "거부하라"</text>
+<rect x="200" y="110" width="170" height="70" rx="10" fill="#fff" stroke="#DC2626"/><text x="285" y="138">다회차 점진 유도</text><text x="285" y="160" font-size="11" fill="#475569">대화 맥락의 누적</text>
+<rect x="20" y="190" width="170" height="70" rx="10" fill="#fff" stroke="#DC2626"/><text x="105" y="218">다수 예시(many-shot)</text><text x="105" y="240" font-size="11" fill="#475569">긴 컨텍스트 내 학습</text>
+<rect x="200" y="190" width="170" height="70" rx="10" fill="#fff" stroke="#DC2626"/><text x="285" y="218">출력 형식 강제</text><text x="285" y="240" font-size="11" fill="#475569">거부 문구 억제</text>
+<rect x="390" y="110" width="170" height="70" rx="10" fill="#fff" stroke="#F59E0B"/><text x="475" y="138">저자원 언어</text><text x="475" y="160" font-size="11" fill="#475569">안전 데이터가 적은 언어</text>
+<rect x="570" y="110" width="170" height="70" rx="10" fill="#fff" stroke="#F59E0B"/><text x="655" y="138">인코딩·암호화</text><text x="655" y="160" font-size="11" fill="#475569">Base64·암호·ASCII 아트</text>
+<rect x="390" y="190" width="170" height="70" rx="10" fill="#fff" stroke="#F59E0B"/><text x="475" y="218">멀티모달</text><text x="475" y="240" font-size="11" fill="#475569">이미지·오디오 속 요청</text>
+<rect x="570" y="190" width="170" height="70" rx="10" fill="#fff" stroke="#F59E0B"/><text x="655" y="218">자동 최적화</text><text x="655" y="240" font-size="11" fill="#475569">그래디언트·LLM 공격자·무작위 증강</text>
+<rect x="20" y="290" width="720" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="380" y="318" font-weight="700">방어 함의</text>
+<text x="380" y="342" font-size="12">목표 충돌 → 안전 학습 강화·지시 위계 / 일반화 불일치 → 다국어·다형식 안전 데이터, 입력 정규화, 의미 기반 분류기</text>
+</g>
+</svg>

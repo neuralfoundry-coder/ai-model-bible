@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">혼합 정밀도 학습 한 스텝: 계산은 낮게, 저장·누적은 높게</text>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="60" width="150" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="105" y="90" font-weight="700">FP32 마스터 가중치</text><text x="105" y="112" font-size="12">+ Adam 상태 (FP32)</text>
+<rect x="230" y="60" width="140" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="300" y="90" font-weight="700">BF16 / FP8 사본</text><text x="300" y="112" font-size="12">캐스팅</text>
+<rect x="420" y="60" width="140" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="490" y="90" font-weight="700">순전파 행렬곱</text><text x="490" y="112" font-size="12">누적은 FP32</text>
+<rect x="610" y="60" width="120" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="670" y="90" font-weight="700">손실 (FP32)</text><text x="670" y="112" font-size="12">× 스케일 S (FP16)</text>
+<rect x="420" y="190" width="140" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="490" y="220" font-weight="700">역전파</text><text x="490" y="242" font-size="12">저정밀 기울기</text>
+<rect x="230" y="190" width="140" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="300" y="215" font-weight="700">÷ S, inf/NaN 검사</text><text x="300" y="237" font-size="12">있으면 스텝 건너뛰고 S↓</text><text x="300" y="253" font-size="12">기울기 클리핑</text>
+<rect x="30" y="190" width="150" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="105" y="220" font-weight="700">FP32로 업데이트</text><text x="105" y="242" font-size="12">작은 변화도 보존</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#m)">
+<line x1="180" y1="95" x2="227" y2="95"/><line x1="370" y1="95" x2="417" y2="95"/><line x1="560" y1="95" x2="607" y2="95"/>
+<path d="M670,130 L670,225 L563,225"/><line x1="420" y1="225" x2="373" y2="225"/><line x1="230" y1="225" x2="183" y2="225"/><line x1="105" y1="190" x2="105" y2="133"/>
+</g>
+<text x="380" y="288" text-anchor="middle" font-size="12" fill="#475569">BF16은 범위가 FP32와 같아 손실 스케일링(S)이 보통 필요 없다. FP16·FP8은 스케일 관리가 핵심이다.</text>
+</svg>

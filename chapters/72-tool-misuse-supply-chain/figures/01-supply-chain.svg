@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">AI 공급망: 어디서 오염되고 어디서 막는가</text>
+<g font-size="13" text-anchor="middle">
+<rect x="15" y="60" width="130" height="56" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="80" y="84" font-weight="700">학습 데이터</text><text x="80" y="104" font-size="11">웹·공개 데이터셋</text>
+<rect x="15" y="140" width="130" height="56" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="80" y="164" font-weight="700">모델 허브</text><text x="80" y="184" font-size="11">가중치·설정·코드</text>
+<rect x="15" y="220" width="130" height="56" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="80" y="244" font-weight="700">패키지 레지스트리</text><text x="80" y="264" font-size="11">PyPI·npm</text>
+<rect x="15" y="300" width="130" height="56" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="80" y="324" font-weight="700">MCP·플러그인</text><text x="80" y="344" font-size="11">도구 서버·확장</text>
+<rect x="240" y="120" width="160" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="320" y="150" font-weight="700">학습·미세조정</text><text x="320" y="170" font-size="11">파이프라인·CI</text>
+<rect x="240" y="240" width="160" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="320" y="270" font-weight="700">개발자 PC·IDE</text><text x="320" y="290" font-size="11">에이전트·확장 프로그램</text>
+<rect x="490" y="180" width="140" height="70" rx="12" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="560" y="210" font-weight="700">서빙·에이전트</text><text x="560" y="230" font-size="11">운영 환경</text>
+<rect x="660" y="180" width="90" height="70" rx="10" fill="#E2E8F0" stroke="#64748B"/><text x="705" y="220">사용자</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none">
+<line x1="145" y1="88" x2="238" y2="140" marker-end="url(#m)"/><line x1="145" y1="168" x2="238" y2="160" marker-end="url(#m)"/>
+<line x1="145" y1="170" x2="238" y2="255" marker-end="url(#m)"/><line x1="145" y1="248" x2="238" y2="270" marker-end="url(#m)"/><line x1="145" y1="328" x2="238" y2="290" marker-end="url(#m)"/>
+<line x1="400" y1="155" x2="488" y2="200" marker-end="url(#m)"/><line x1="400" y1="275" x2="488" y2="232" marker-end="url(#m)"/><line x1="630" y1="215" x2="658" y2="215" marker-end="url(#m)"/>
+</g>
+<g font-size="11" fill="#B91C1C">
+<text x="160" y="72">데이터 오염·백도어</text>
+<text x="20" y="212">악성 직렬화(pickle)</text>
+<text x="160" y="370">도구 중독·러그풀</text>
+<text x="415" y="325">유사 이름 패키지·계정 탈취</text>
+<text x="415" y="110">모델 탈취·유출</text>
+</g>
+<rect x="15" y="380" width="735" height="30" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="382" y="400" text-anchor="middle" font-size="12">방어: safetensors · 해시 고정·서명 · AI-BOM · 허용 목록 레지스트리 · 격리된 로딩 · 버전 고정 · 최소 권한 토큰</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">라우터 = 교차로의 교통경찰</text>
+<g font-size="14" text-anchor="middle">
+<!-- incoming tokens -->
+<g>
+<rect x="20" y="150" width="70" height="34" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="55" y="172">"def"</text>
+<rect x="20" y="196" width="70" height="34" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="55" y="218">"서울"</text>
+<rect x="20" y="104" width="70" height="34" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="55" y="126">"="</text>
+<rect x="20" y="242" width="70" height="34" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="55" y="264">"3.14"</text>
+</g>
+<text x="55" y="90" font-size="12" fill="#475569">토큰들</text>
+<line x1="95" y1="190" x2="190" y2="190" stroke="#64748B" stroke-width="3"/>
+<!-- police -->
+<circle cx="230" cy="190" r="38" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3"/>
+<text x="230" y="186" font-weight="700" fill="#6D28D9">라우터</text><text x="230" y="204" font-size="11" fill="#6D28D9">점수 → top-2</text>
+<!-- lanes -->
+<g stroke-width="3" fill="none">
+<path d="M268 180 C 330 120, 380 80, 450 75" stroke="#2563EB"/>
+<path d="M268 186 C 340 160, 390 140, 450 140" stroke="#2563EB" stroke-dasharray="7 4"/>
+<path d="M268 196 C 340 205, 390 205, 450 205" stroke="#CBD5E1"/>
+<path d="M268 202 C 340 250, 390 270, 450 270" stroke="#CBD5E1"/>
+<path d="M268 208 C 330 290, 380 330, 450 335" stroke="#CBD5E1"/>
+</g>
+<g>
+<rect x="450" y="55" width="170" height="40" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="535" y="80">전문가 1 · 코드 기호</text>
+<rect x="450" y="120" width="170" height="40" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="535" y="145">전문가 2 · 숫자</text>
+<rect x="450" y="185" width="170" height="40" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="535" y="210" fill="#94A3B8">전문가 3 (쉬는 중)</text>
+<rect x="450" y="250" width="170" height="40" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="535" y="275" fill="#94A3B8">전문가 4 (쉬는 중)</text>
+<rect x="450" y="315" width="170" height="40" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="535" y="340" fill="#94A3B8">… 전문가 N</text>
+</g>
+<text x="350" y="96" font-size="12" fill="#1D4ED8">0.7</text><text x="360" y="150" font-size="12" fill="#1D4ED8">0.3</text>
+<rect x="640" y="120" width="105" height="110" rx="10" fill="#fff" stroke="#CBD5E1" stroke-width="2"/>
+<text x="692" y="150" font-size="13">출력 =</text><text x="692" y="172" font-size="13">0.7 × 전문가1</text><text x="692" y="194" font-size="13">+ 0.3 × 전문가2</text>
+</g>
+<text x="380" y="372" text-anchor="middle" font-size="13" fill="#475569">토큰마다 다른 차선(전문가)으로 보낸다. 전문가 이름표는 설명용이며, 실제 역할은 사람이 정하지 않고 학습으로 생긴다.</text>
+</svg>

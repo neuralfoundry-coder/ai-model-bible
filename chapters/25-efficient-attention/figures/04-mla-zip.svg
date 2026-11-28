@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">MLA: 교과서를 압축 파일로 보관했다가 필요할 때 푼다</text>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="80" width="130" height="150" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="95" y="150" font-weight="700" fill="#1D4ED8">토큰 표현</text><text x="95" y="172" fill="#1D4ED8">h</text>
+<rect x="230" y="120" width="110" height="70" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="3"/><text x="285" y="150" font-weight="700" fill="#6D28D9">잠재 c</text><text x="285" y="172" font-size="12" fill="#6D28D9">작은 압축 벡터</text>
+<line x1="160" y1="155" x2="228" y2="155" stroke="#64748B" stroke-width="2"/><text x="194" y="145" font-size="12" fill="#475569">압축</text>
+<rect x="205" y="215" width="160" height="44" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2" stroke-dasharray="5 3"/><text x="285" y="242" font-size="13" fill="#6D28D9">이것만 KV 캐시에 저장</text>
+<rect x="420" y="70" width="140" height="60" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="490" y="105">K (헤드 전부)</text>
+<rect x="420" y="180" width="140" height="60" rx="12" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="490" y="215">V (헤드 전부)</text>
+<g stroke="#64748B" stroke-width="2"><line x1="340" y1="145" x2="418" y2="100"/><line x1="340" y1="165" x2="418" y2="210"/></g>
+<text x="380" y="110" font-size="12" fill="#475569">풀기</text>
+<rect x="600" y="70" width="140" height="170" rx="12" fill="#fff" stroke="#CBD5E1" stroke-width="2"/>
+<text x="670" y="100" font-weight="700">요령</text>
+<text x="670" y="128" font-size="12">'풀기' 행렬을</text><text x="670" y="146" font-size="12">Q·출력 행렬에 미리</text><text x="670" y="164" font-size="12">합쳐 두면 실제로</text><text x="670" y="182" font-size="12">풀 필요도 없다</text>
+<text x="670" y="214" font-size="12" fill="#475569">위치(RoPE)용 작은 키는</text><text x="670" y="230" font-size="12" fill="#475569">따로 저장</text>
+</g>
+<text x="380" y="295" text-anchor="middle" font-size="14" fill="#475569">DeepSeek-V2는 이 방식으로 DeepSeek 67B 대비 KV 캐시를 93.3% 줄였다고 보고했다 [DeepSeek-AI 2024].</text>
+</svg>

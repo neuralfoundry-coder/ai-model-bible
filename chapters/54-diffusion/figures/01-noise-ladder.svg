@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<defs>
+<marker id="r" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#DC2626"/></marker>
+<marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#2563EB"/></marker>
+<pattern id="n" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#94A3B8"/><rect width="3" height="3" fill="#475569"/><rect x="3" y="3" width="3" height="3" fill="#CBD5E1"/></pattern>
+</defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">노이즈 사다리: 내려가는 길은 공짜, 올라오는 길을 배운다</text>
+<g font-size="13" text-anchor="middle">
+<g transform="translate(40,90)"><rect width="90" height="90" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2"/><text x="45" y="62" font-size="44" font-weight="700" fill="#0F172A">7</text><text x="45" y="112">x₀ (데이터)</text></g>
+<g transform="translate(180,90)"><rect width="90" height="90" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2"/><rect x="5" y="5" width="80" height="80" fill="url(#n)" opacity="0.25"/><text x="45" y="62" font-size="44" font-weight="700" fill="#0F172A" opacity="0.8">7</text><text x="45" y="112">t = 100</text></g>
+<g transform="translate(320,90)"><rect width="90" height="90" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2"/><rect x="5" y="5" width="80" height="80" fill="url(#n)" opacity="0.55"/><text x="45" y="62" font-size="44" font-weight="700" fill="#0F172A" opacity="0.45">7</text><text x="45" y="112">t = 300</text></g>
+<g transform="translate(460,90)"><rect width="90" height="90" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2"/><rect x="5" y="5" width="80" height="80" fill="url(#n)" opacity="0.85"/><text x="45" y="62" font-size="44" font-weight="700" fill="#0F172A" opacity="0.15">7</text><text x="45" y="112">t = 600</text></g>
+<g transform="translate(600,90)"><rect width="90" height="90" rx="10" fill="url(#n)" stroke="#334155" stroke-width="2"/><text x="45" y="112">x_T ~ N(0, I)</text></g>
+</g>
+<path d="M135,86 C 300,68 460,68 625,86" fill="none" stroke="#DC2626" stroke-width="2" marker-end="url(#r)"/>
+<text x="380" y="56" text-anchor="middle" font-size="14" fill="#B91C1C">전방 과정 q: 정해진 양의 가우시안 노이즈를 더함 (학습 없음)</text>
+<path d="M625,230 C 460,265 300,265 135,230" fill="none" stroke="#2563EB" stroke-width="2" marker-end="url(#b)"/>
+<text x="380" y="282" text-anchor="middle" font-size="14" fill="#1D4ED8">역방향 과정 p_θ: 신경망이 '이 노이즈는 어떤 것인가(ε)'를 예측해 한 칸씩 걷어냄</text>
+<text x="380" y="314" text-anchor="middle" font-size="13" fill="#475569">x_t = √ᾱ_t · x₀ + √(1−ᾱ_t) · ε   — 임의의 t로 한 번에 점프할 수 있어 학습이 병렬로 된다</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">정적 배칭 vs 연속(continuous) 배칭</text>
+<g font-size="13">
+<text x="30" y="64" font-weight="700" fill="#DC2626">① 정적 배칭: 가장 긴 요청이 끝날 때까지 모두 기다림</text>
+<g stroke="#FFF" stroke-width="1">
+<rect x="120" y="76" width="240" height="24" fill="#F59E0B"/><rect x="360" y="76" width="240" height="24" fill="#E2E8F0"/>
+<rect x="120" y="102" width="480" height="24" fill="#10B981"/>
+<rect x="120" y="128" width="120" height="24" fill="#2563EB"/><rect x="240" y="128" width="360" height="24" fill="#E2E8F0"/>
+<rect x="600" y="76" width="130" height="24" fill="#FDE68A"/><rect x="600" y="102" width="130" height="24" fill="#E2E8F0"/><rect x="600" y="128" width="130" height="24" fill="#E2E8F0"/>
+</g>
+<text x="30" y="93">슬롯 1</text><text x="30" y="119">슬롯 2</text><text x="30" y="145">슬롯 3</text>
+<text x="470" y="170" text-anchor="middle" fill="#B91C1C">회색 = GPU가 노는 자리. 새 요청 D는 다음 배치(600~)까지 대기</text>
+
+<text x="30" y="206" font-weight="700" fill="#047857">② 연속 배칭: 스텝(토큰)마다 끝난 자리에 새 요청을 바로 투입</text>
+<g stroke="#FFF" stroke-width="1">
+<rect x="120" y="218" width="240" height="24" fill="#F59E0B"/><rect x="360" y="218" width="200" height="24" fill="#FDE68A"/><rect x="560" y="218" width="170" height="24" fill="#C4B5FD"/>
+<rect x="120" y="244" width="480" height="24" fill="#10B981"/><rect x="600" y="244" width="130" height="24" fill="#FCA5A5"/>
+<rect x="120" y="270" width="120" height="24" fill="#2563EB"/><rect x="240" y="270" width="250" height="24" fill="#93C5FD"/><rect x="490" y="270" width="240" height="24" fill="#A7F3D0"/>
+</g>
+<text x="30" y="235">슬롯 1</text><text x="30" y="261">슬롯 2</text><text x="30" y="287">슬롯 3</text>
+<text x="420" y="316" text-anchor="middle" fill="#047857">빈자리가 거의 없음 → 같은 GPU로 처리량 수 배 (Orca, vLLM, TGI, SGLang)</text>
+</g>
+</svg>

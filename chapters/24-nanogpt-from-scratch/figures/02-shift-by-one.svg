@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">입력과 정답은 한 칸 차이: 한 줄로 문제 여러 개</text>
+<g font-size="18" text-anchor="middle" font-family="Menlo, monospace">
+<text x="60" y="95" font-size="14" font-family="Pretendard, sans-serif" text-anchor="start" fill="#1D4ED8" font-weight="700">입력 x</text>
+<text x="60" y="185" font-size="14" font-family="Pretendard, sans-serif" text-anchor="start" fill="#047857" font-weight="700">정답 y</text>
+<g fill="#DBEAFE" stroke="#2563EB" stroke-width="2">
+<rect x="150" y="70" width="50" height="40" rx="8"/><rect x="210" y="70" width="50" height="40" rx="8"/><rect x="270" y="70" width="50" height="40" rx="8"/><rect x="330" y="70" width="50" height="40" rx="8"/><rect x="390" y="70" width="50" height="40" rx="8"/><rect x="450" y="70" width="50" height="40" rx="8"/><rect x="510" y="70" width="50" height="40" rx="8"/></g>
+<text x="175" y="97">R</text><text x="235" y="97">e</text><text x="295" y="97">t</text><text x="355" y="97">u</text><text x="415" y="97">r</text><text x="475" y="97">n</text><text x="535" y="97">␣</text>
+<g fill="#D1FAE5" stroke="#10B981" stroke-width="2">
+<rect x="150" y="160" width="50" height="40" rx="8"/><rect x="210" y="160" width="50" height="40" rx="8"/><rect x="270" y="160" width="50" height="40" rx="8"/><rect x="330" y="160" width="50" height="40" rx="8"/><rect x="390" y="160" width="50" height="40" rx="8"/><rect x="450" y="160" width="50" height="40" rx="8"/><rect x="510" y="160" width="50" height="40" rx="8"/></g>
+<text x="175" y="187">e</text><text x="235" y="187">t</text><text x="295" y="187">u</text><text x="355" y="187">r</text><text x="415" y="187">n</text><text x="475" y="187">␣</text><text x="535" y="187">a</text>
+<g stroke="#64748B" stroke-width="2"><line x1="175" y1="110" x2="175" y2="158"/><line x1="235" y1="110" x2="235" y2="158"/><line x1="295" y1="110" x2="295" y2="158"/><line x1="355" y1="110" x2="355" y2="158"/><line x1="415" y1="110" x2="415" y2="158"/><line x1="475" y1="110" x2="475" y2="158"/><line x1="535" y1="110" x2="535" y2="158"/></g>
+</g>
+<g font-size="13" fill="#475569">
+<text x="590" y="85">"R" 만 보고 → e</text>
+<text x="590" y="110">"Re" 를 보고 → t</text>
+<text x="590" y="135">"Ret" 를 보고 → u</text>
+<text x="590" y="160">…</text>
+<text x="590" y="185">"Return␣" → a</text>
+</g>
+<rect x="40" y="225" width="680" height="80" rx="12" fill="#fff" stroke="#CBD5E1" stroke-width="2"/>
+<text x="380" y="253" text-anchor="middle" font-size="14">인과 마스크(20.5절) 덕분에 각 칸은 자기 왼쪽만 본다. 그래서 128자 한 줄이 곧 128개의 받아쓰기 문제다.</text>
+<text x="380" y="280" text-anchor="middle" font-size="13" fill="#475569">코드: x = data[i : i+128],  y = data[i+1 : i+129]  — 정답은 입력을 한 칸 민 것뿐</text>
+</svg>

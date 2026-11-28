@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">행렬 = 공간 전체를 한꺼번에 바꾸는 변환</text>
+<defs>
+<marker id="b" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12z" fill="#2563EB"/></marker>
+<marker id="o" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12z" fill="#F59E0B"/></marker>
+<marker id="k" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="8" refY="8" orient="auto"><path d="M0,0 L16,8 L0,16z" fill="#64748B"/></marker>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0 L0 0 0 40" fill="none" stroke="#CBD5E1" stroke-width="1"/></pattern>
+</defs>
+<!-- left: original grid, origin at (180,250), unit 40 -->
+<text x="180" y="66" text-anchor="middle" font-size="16" font-weight="700">변환 전</text>
+<rect x="60" y="90" width="240" height="240" fill="url(#grid)" stroke="#CBD5E1"/>
+<path d="M180 250 L260 250 L260 170 L180 170 Z" fill="#7C3AED" fill-opacity=".15" stroke="#7C3AED" stroke-width="2"/>
+<line x1="180" y1="250" x2="220" y2="250" stroke="#2563EB" stroke-width="4" marker-end="url(#b)"/>
+<line x1="180" y1="250" x2="180" y2="210" stroke="#F59E0B" stroke-width="4" marker-end="url(#o)"/>
+<text x="210" y="272" font-size="14" fill="#1E3A8A">e₁=(1,0)</text>
+<text x="118" y="214" font-size="14" fill="#92400E">e₂=(0,1)</text>
+<text x="222" y="200" font-size="14" fill="#5B21B6">정사각형</text>
+<!-- arrow -->
+<line x1="318" y1="210" x2="420" y2="210" stroke="#64748B" stroke-width="3" marker-end="url(#k)"/>
+<text x="370" y="180" text-anchor="middle" font-size="16" font-weight="700">A = [2 1; 0 1]</text>
+<text x="370" y="240" text-anchor="middle" font-size="13" fill="#475569">x ↦ A x</text>
+<!-- right: transformed grid. A=[[2,1],[0,1]] : e1->(2,0), e2->(1,1). origin (560,250) -->
+<text x="580" y="66" text-anchor="middle" font-size="16" font-weight="700">변환 후 (격자가 기울고 늘어남)</text>
+<g stroke="#CBD5E1" stroke-width="1" clip-path="url(#cp)">
+<clipPath id="cp"><rect x="440" y="90" width="300" height="240"/></clipPath>
+<path transform="translate(-40,0)" d="M240 410 L560 90 M320 410 L640 90 M400 410 L720 90 M480 410 L800 90 M560 410 L880 90 M640 410 L960 90 M160 410 L480 90 M80 410 L400 90 M0 410 L320 90"/>
+<path d="M440 330 L740 330 M440 290 L740 290 M440 250 L740 250 M440 210 L740 210 M440 170 L740 170 M440 130 L740 130"/>
+</g>
+<rect x="440" y="90" width="300" height="240" fill="none" stroke="#CBD5E1"/>
+<path d="M520 250 L680 250 L720 170 L560 170 Z" fill="#7C3AED" fill-opacity=".15" stroke="#7C3AED" stroke-width="2"/>
+<line x1="520" y1="250" x2="600" y2="250" stroke="#2563EB" stroke-width="4" marker-end="url(#b)"/>
+<line x1="520" y1="250" x2="560" y2="210" stroke="#F59E0B" stroke-width="4" marker-end="url(#o)"/>
+<text x="572" y="272" font-size="14" fill="#1E3A8A">Ae₁=(2,0)</text>
+<text x="456" y="206" font-size="14" fill="#92400E">Ae₂=(1,1)</text>
+<text x="610" y="156" text-anchor="middle" font-size="14" fill="#5B21B6">평행사변형 (넓이 ×2 = det A)</text>
+<text x="380" y="368" text-anchor="middle" font-size="14" fill="#475569">행렬의 각 열 = 기본 화살표 e₁, e₂가 옮겨 가는 곳. 나머지 점은 격자를 따라 저절로 정해진다.</text>
+</svg>

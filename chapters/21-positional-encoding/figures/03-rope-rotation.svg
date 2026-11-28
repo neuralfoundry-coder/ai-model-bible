@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">RoPE: 위치만큼 화살표를 돌린다</text>
+<g font-size="14" text-anchor="middle">
+<!-- panel A -->
+<rect x="20" y="55" width="350" height="250" rx="14" fill="#fff" stroke="#CBD5E1" stroke-width="2"/>
+<text x="195" y="80" font-weight="700">문장 A: "… 고양이가(2) … 그것은(5)"</text>
+<circle cx="195" cy="190" r="85" fill="none" stroke="#E2E8F0" stroke-width="2"/>
+<line x1="195" y1="190" x2="272" y2="153" stroke="#F59E0B" stroke-width="4"/>
+<line x1="195" y1="190" x2="211" y2="106" stroke="#2563EB" stroke-width="4"/>
+<path d="M 240 168 A 50 50 0 0 0 204 141" stroke="#DC2626" stroke-width="2" fill="none"/>
+<text x="290" y="175" fill="#B45309">K · 2칸 회전</text>
+<text x="225" y="100" fill="#1D4ED8" text-anchor="start">Q · 5칸 회전</text>
+<text x="252" y="138" fill="#DC2626" font-size="13">차이 3칸</text>
+<!-- panel B -->
+<rect x="390" y="55" width="350" height="250" rx="14" fill="#fff" stroke="#CBD5E1" stroke-width="2"/>
+<text x="565" y="80" font-weight="700">문장 B: 같은 쌍이 100칸 뒤에 (102, 105)</text>
+<circle cx="565" cy="190" r="85" fill="none" stroke="#E2E8F0" stroke-width="2"/>
+<line x1="565" y1="190" x2="515" y2="121" stroke="#F59E0B" stroke-width="4"/>
+<line x1="565" y1="190" x2="483" y2="213" stroke="#2563EB" stroke-width="4"/>
+<path d="M 536 150 A 50 50 0 0 0 517 204" stroke="#DC2626" stroke-width="2" fill="none"/>
+<text x="500" y="112" fill="#B45309">K · 102칸 회전</text>
+<text x="470" y="238" fill="#1D4ED8">Q · 105칸 회전</text>
+<text x="545" y="190" fill="#DC2626" font-size="13" text-anchor="end">차이 3칸</text>
+<text x="565" y="292" font-size="13" fill="#475569">둘 다 더 돌았지만 사이 각도는 그대로</text>
+<text x="195" y="292" font-size="13" fill="#475569">두 화살표 사이 각도 → 내적(점수)</text>
+</g>
+<text x="380" y="335" text-anchor="middle" font-size="15" fill="#0F172A">내적은 '사이 각도'에만 달려 있으므로, 점수는 절대 위치가 아니라 <tspan font-weight="700">거리(상대 위치)</tspan>만 반영한다.</text>
+<text x="380" y="360" text-anchor="middle" font-size="13" fill="#475569">실제로는 64차원 벡터를 32쌍으로 나눠, 쌍마다 다른 속도(시계 바늘)로 돌린다.</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">LLM 수명주기의 데이터 오염 경로</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="70" width="130" height="64" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="85" y="98" font-weight="700">웹 크롤</text><text x="85" y="118" font-size="12">URL 목록·스냅샷</text>
+<rect x="170" y="70" width="130" height="64" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="235" y="98" font-weight="700">사전학습</text><text x="235" y="118" font-size="12">수조 토큰</text>
+<rect x="320" y="70" width="130" height="64" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="385" y="98" font-weight="700">지시 미세조정</text><text x="385" y="118" font-size="12">수만~수백만 예시</text>
+<rect x="470" y="70" width="130" height="64" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="535" y="98" font-weight="700">선호 학습</text><text x="535" y="118" font-size="12">사람·AI 피드백</text>
+<rect x="620" y="70" width="120" height="64" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="680" y="98" font-weight="700">배포</text><text x="680" y="118" font-size="12">RAG·어댑터</text>
+</g>
+<g stroke="#334155" stroke-width="2"><line x1="150" y1="102" x2="168" y2="102" marker-end="url(#m)"/><line x1="300" y1="102" x2="318" y2="102" marker-end="url(#m)"/><line x1="450" y1="102" x2="468" y2="102" marker-end="url(#m)"/><line x1="600" y1="102" x2="618" y2="102" marker-end="url(#m)"/></g>
+<g font-size="12">
+<rect x="20" y="160" width="280" height="96" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="35" y="184" font-weight="700" fill="#B91C1C">⚠ 분할 시점·선행 중독</text>
+<text x="35" y="206">만료 도메인 재등록, 스냅샷 직전 편집</text>
+<text x="35" y="226">수백 개 문서로 백도어 가능(2025 연구)</text>
+<rect x="320" y="160" width="280" height="96" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="335" y="184" font-weight="700" fill="#B91C1C">⚠ 소수 예시·피드백 오염</text>
+<text x="335" y="206">트리거 문구 + 조작된 응답</text>
+<text x="335" y="226">데이터가 작아 개별 영향 큼</text>
+<rect x="620" y="160" width="120" height="96" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="632" y="184" font-weight="700" fill="#B91C1C">⚠ 문서 주입</text>
+<text x="632" y="206">지식베이스·</text><text x="632" y="226">허브 체크포인트</text>
+</g>
+<g font-size="12">
+<rect x="20" y="280" width="280" height="96" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="35" y="304" font-weight="700" fill="#5B21B6">🛡 출처·무결성</text>
+<text x="35" y="326">콘텐츠 해시 고정, 출처 신뢰도 등급</text>
+<text x="35" y="346">중복 제거·희귀 반복 문자열 탐지</text>
+<rect x="320" y="280" width="280" height="96" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="335" y="304" font-weight="700" fill="#5B21B6">🛡 기여자 감사·표현 탐지</text>
+<text x="335" y="326">벤더 신원, 무작위 표본 검수</text>
+<text x="335" y="346">표현 이상치·평가자 영향 상한</text>
+<rect x="620" y="280" width="120" height="96" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="632" y="304" font-weight="700" fill="#5B21B6">🛡 권한·서명</text>
+<text x="632" y="326">쓰기 권한 최소</text><text x="632" y="346">서명 검증(72장)</text>
+</g>
+</svg>

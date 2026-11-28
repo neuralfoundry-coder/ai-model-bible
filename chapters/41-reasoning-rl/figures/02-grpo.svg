@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">GRPO: 같은 문제의 답 G개를 서로 비교해 어드밴티지를 만든다</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="130" width="120" height="60" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="80" y="155" font-weight="700">문제 q</text><text x="80" y="175">"37 + 48 = ?"</text>
+<rect x="180" y="130" width="100" height="60" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="230" y="155" font-weight="700">정책 π_θ</text><text x="230" y="175">G번 샘플</text>
+<line x1="140" y1="160" x2="176" y2="160" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<g font-size="12">
+<rect x="310" y="60" width="185" height="34" rx="8" fill="#FFF" stroke="#64748B" stroke-width="2"/><text x="402" y="82">o₁ … &lt;answer&gt;85&lt;/answer&gt;</text>
+<rect x="310" y="104" width="185" height="34" rx="8" fill="#FFF" stroke="#64748B" stroke-width="2"/><text x="402" y="126">o₂ … &lt;answer&gt;75&lt;/answer&gt;</text>
+<rect x="310" y="148" width="185" height="34" rx="8" fill="#FFF" stroke="#64748B" stroke-width="2"/><text x="402" y="170">o₃ … 85 (태그 없음)</text>
+<rect x="310" y="192" width="185" height="34" rx="8" fill="#FFF" stroke="#64748B" stroke-width="2"/><text x="402" y="214">o₄ … &lt;answer&gt;85&lt;/answer&gt;</text>
+<text x="402" y="250" font-size="14">⋮</text>
+</g>
+<line x1="280" y1="160" x2="306" y2="80" stroke="#64748B" stroke-width="2"/><line x1="280" y1="160" x2="306" y2="122" stroke="#64748B" stroke-width="2"/><line x1="280" y1="160" x2="306" y2="165" stroke="#64748B" stroke-width="2"/><line x1="280" y1="160" x2="306" y2="208" stroke="#64748B" stroke-width="2"/>
+<g font-size="13">
+<text x="560" y="50" font-weight="700" fill="#B45309">규칙 보상 r</text>
+<text x="560" y="82">1.1</text><text x="560" y="126">0.1</text><text x="560" y="170">0.0</text><text x="560" y="214">1.1</text>
+<text x="680" y="50" font-weight="700" fill="#047857">어드밴티지 A</text><text x="680" y="250" font-size="11" fill="#047857">(r−평균)/표준편차, G=4 예</text>
+<text x="680" y="82" fill="#047857">+1.00</text><text x="680" y="126" fill="#DC2626">−0.90</text><text x="680" y="170" fill="#DC2626">−1.09</text><text x="680" y="214" fill="#047857">+1.00</text>
+</g>
+<line x1="497" y1="77" x2="540" y2="77" stroke="#F59E0B" stroke-width="2" marker-end="url(#a)"/>
+<line x1="580" y1="77" x2="650" y2="77" stroke="#10B981" stroke-width="2" marker-end="url(#a)"/>
+<rect x="160" y="270" width="440" height="52" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="380" y="292" fill="#5B21B6" font-weight="700">가치 모델(critic) 없음: 그룹 평균이 기준선 역할</text>
+<text x="380" y="311" fill="#5B21B6">모두 맞거나 모두 틀리면 A = 0 → 그 문제에서는 학습 신호 없음</text>
+</g>
+</svg>

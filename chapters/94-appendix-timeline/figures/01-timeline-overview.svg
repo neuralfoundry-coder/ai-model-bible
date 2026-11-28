@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">인공신경망·AI 80년: 다섯 시기</text>
+<rect x="55.4" y="200" width="133.7" height="40" rx="6" fill="#DBEAFE" stroke="#64748B" stroke-width="1"/>
+<text x="122.3" y="225" text-anchor="middle" font-size="13" fill="#0F172A">태동기</text>
+<rect x="194.3" y="200" width="180.0" height="40" rx="6" fill="#F1F5F9" stroke="#64748B" stroke-width="1"/>
+<text x="284.3" y="225" text-anchor="middle" font-size="13" fill="#0F172A">연결주의·통계 학습</text>
+<rect x="379.4" y="200" width="133.5" height="40" rx="6" fill="#FEF3C7" stroke="#64748B" stroke-width="1"/>
+<text x="446.2" y="225" text-anchor="middle" font-size="13" fill="#0F172A">딥러닝 혁명</text>
+<rect x="531.8" y="200" width="111.1" height="40" rx="6" fill="#D1FAE5" stroke="#64748B" stroke-width="1"/>
+<text x="587.3" y="225" text-anchor="middle" font-size="13" fill="#0F172A">트랜스포머</text>
+<rect x="642.8" y="200" width="75.3" height="40" rx="6" fill="#EDE9FE" stroke="#64748B" stroke-width="1"/>
+<text x="680.5" y="225" text-anchor="middle" font-size="11" fill="#0F172A">생성 AI·추론</text>
+<line x1="40.0" y1="240" x2="40.0" y2="246" stroke="#64748B" stroke-width="2"/><text x="40.0" y="268" text-anchor="middle" font-size="13" fill="#475569">1940</text>
+<line x1="142.9" y1="240" x2="142.9" y2="246" stroke="#64748B" stroke-width="2"/><text x="142.9" y="268" text-anchor="middle" font-size="13" fill="#475569">1960</text>
+<line x1="245.7" y1="240" x2="245.7" y2="246" stroke="#64748B" stroke-width="2"/><text x="245.7" y="268" text-anchor="middle" font-size="13" fill="#475569">1980</text>
+<line x1="348.6" y1="240" x2="348.6" y2="246" stroke="#64748B" stroke-width="2"/><text x="348.6" y="268" text-anchor="middle" font-size="13" fill="#475569">2000</text>
+<line x1="400.0" y1="240" x2="400.0" y2="246" stroke="#64748B" stroke-width="2"/><text x="400.0" y="268" text-anchor="middle" font-size="13" fill="#475569">2010</text>
+<line x1="494.1" y1="240" x2="494.1" y2="246" stroke="#64748B" stroke-width="2"/><text x="494.1" y="268" text-anchor="middle" font-size="13" fill="#475569">2015</text>
+<line x1="588.2" y1="240" x2="588.2" y2="246" stroke="#64748B" stroke-width="2"/><text x="588.2" y="268" text-anchor="middle" font-size="13" fill="#475569">2020</text>
+<line x1="682.4" y1="240" x2="682.4" y2="246" stroke="#64748B" stroke-width="2"/><text x="682.4" y="268" text-anchor="middle" font-size="13" fill="#475569">2025</text>
+<line x1="40.0" y1="243" x2="720.0" y2="243" stroke="#64748B" stroke-width="2"/>
+<line x1="55.4" y1="150" x2="55.4" y2="200" stroke="#2563EB" stroke-width="1.2"/><circle cx="55.4" cy="150" r="4" fill="#2563EB"/>
+<text x="62.4" y="155" font-size="13" fill="#0F172A">맥컬록-피츠 1943</text>
+<line x1="132.6" y1="110" x2="132.6" y2="200" stroke="#2563EB" stroke-width="1.2"/><circle cx="132.6" cy="110" r="4" fill="#2563EB"/>
+<text x="139.6" y="115" font-size="13" fill="#0F172A">퍼셉트론 1958</text>
+<line x1="189.1" y1="150" x2="189.1" y2="200" stroke="#2563EB" stroke-width="1.2"/><circle cx="189.1" cy="150" r="4" fill="#2563EB"/>
+<text x="196.1" y="155" font-size="13" fill="#0F172A">『Perceptrons』 1969</text>
+<line x1="276.6" y1="110" x2="276.6" y2="200" stroke="#2563EB" stroke-width="1.2"/><circle cx="276.6" cy="110" r="4" fill="#2563EB"/>
+<text x="283.6" y="115" font-size="13" fill="#0F172A">역전파 1986</text>
+<line x1="333.1" y1="150" x2="333.1" y2="200" stroke="#2563EB" stroke-width="1.2"/><circle cx="333.1" cy="150" r="4" fill="#2563EB"/>
+<text x="340.1" y="155" font-size="13" fill="#0F172A">LSTM 1997</text>
+<line x1="338.3" y1="80" x2="338.3" y2="200" stroke="#2563EB" stroke-width="1.2"/><circle cx="338.3" cy="80" r="4" fill="#2563EB"/>
+<text x="345.3" y="85" font-size="13" fill="#0F172A">LeNet-5 1998</text>
+<line x1="437.6" y1="58" x2="437.6" y2="200" stroke="#DC2626" stroke-width="2.5"/><circle cx="437.6" cy="58" r="4" fill="#DC2626"/>
+<text x="444.6" y="63" font-size="13" fill="#0F172A">AlexNet 2012</text>
+<line x1="475.3" y1="78" x2="475.3" y2="200" stroke="#2563EB" stroke-width="1.2"/><circle cx="475.3" cy="78" r="4" fill="#2563EB"/>
+<text x="482.3" y="83" font-size="13" fill="#0F172A">GAN·어텐션 2014</text>
+<line x1="531.8" y1="98" x2="531.8" y2="200" stroke="#DC2626" stroke-width="2.5"/><circle cx="531.8" cy="98" r="4" fill="#DC2626"/>
+<text x="538.8" y="103" font-size="13" fill="#0F172A">트랜스포머 2017</text>
+<line x1="588.2" y1="118" x2="588.2" y2="200" stroke="#2563EB" stroke-width="1.2"/><circle cx="588.2" cy="118" r="4" fill="#2563EB"/>
+<text x="595.2" y="123" font-size="13" fill="#0F172A">GPT-3 2020</text>
+<line x1="642.8" y1="138" x2="642.8" y2="200" stroke="#DC2626" stroke-width="2.5"/><circle cx="642.8" cy="138" r="4" fill="#DC2626"/>
+<text x="649.8" y="143" font-size="13" fill="#0F172A">ChatGPT 2022</text>
+<line x1="676.7" y1="158" x2="676.7" y2="200" stroke="#2563EB" stroke-width="1.2"/><circle cx="676.7" cy="158" r="4" fill="#2563EB"/>
+<text x="683.7" y="163" font-size="13" fill="#0F172A">o1 2024</text>
+<line x1="682.4" y1="178" x2="682.4" y2="200" stroke="#2563EB" stroke-width="1.2"/><circle cx="682.4" cy="178" r="4" fill="#2563EB"/>
+<text x="689.4" y="183" font-size="13" fill="#0F172A">R1 2025</text>
+<text x="380" y="300" text-anchor="middle" font-size="13" fill="#475569">빨간 막대 = 전환점(2012 AlexNet · 2017 트랜스포머 · 2022 ChatGPT). 1970년대와 1990년대 초에 'AI 겨울'이 있었다.</text>
+<text x="380" y="324" text-anchor="middle" font-size="12" fill="#64748B">가로축 눈금 간격은 2010년을 기준으로 바뀐다(이후 구간을 확대).</text></svg>

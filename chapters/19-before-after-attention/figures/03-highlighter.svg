@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">Bahdanau 어텐션: 번역가가 원문에 형광펜을 긋는다</text>
+<g font-size="15" text-anchor="middle">
+<text x="70" y="95" font-size="13" fill="#475569" text-anchor="start">원문(인코더)</text>
+<rect x="60" y="105" width="110" height="44" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" opacity=".5"/><text x="115" y="133">나는</text>
+<rect x="190" y="105" width="110" height="44" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" opacity=".5"/><text x="245" y="133">어제</text>
+<rect x="320" y="105" width="110" height="44" rx="10" fill="#FDE68A" stroke="#F59E0B" stroke-width="3"/><text x="375" y="133" font-weight="700">빨간</text>
+<rect x="450" y="105" width="110" height="44" rx="10" fill="#FCD34D" stroke="#F59E0B" stroke-width="3"/><text x="505" y="133" font-weight="700">우산을</text>
+<rect x="580" y="105" width="110" height="44" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" opacity=".5"/><text x="635" y="133">샀다</text>
+<g font-size="13" fill="#B45309">
+<text x="115" y="170">0.02</text><text x="245" y="170">0.03</text><text x="375" y="170" font-weight="700">0.21</text><text x="505" y="170" font-weight="700">0.70</text><text x="635" y="170">0.04</text>
+</g>
+<g stroke="#2563EB" fill="none">
+<path d="M495 260 C 200 220, 140 200, 115 178" stroke-width="1"/>
+<path d="M495 260 C 280 220, 250 200, 245 178" stroke-width="1"/>
+<path d="M495 260 C 375 230, 375 200, 375 178" stroke-width="3"/>
+<path d="M495 260 C 450 230, 500 200, 505 178" stroke-width="7"/>
+<path d="M495 260 C 500 220, 620 200, 635 178" stroke-width="1"/>
+</g>
+<text x="70" y="250" font-size="13" fill="#475569" text-anchor="start">번역문(디코더)</text>
+<rect x="60" y="262" width="90" height="44" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="105" y="290">I</text>
+<rect x="160" y="262" width="100" height="44" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="210" y="290">bought</text>
+<rect x="270" y="262" width="70" height="44" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="305" y="290">a</text>
+<rect x="350" y="262" width="60" height="44" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="380" y="290">red</text>
+<rect x="420" y="262" width="150" height="44" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="3"/><text x="495" y="290" font-weight="700" fill="#1D4ED8">umbrella ?</text>
+<text x="380" y="345" font-size="14" fill="#475569">지금 쓸 단어를 정할 때마다, 원문 전체를 다시 훑어 필요한 곳의 비중(정렬 가중치)을 새로 계산한다.</text>
+<text x="380" y="367" font-size="12" fill="#64748B">숫자는 설명을 위한 예시 값</text>
+</g>
+</svg>

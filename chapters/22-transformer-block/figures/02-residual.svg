@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">잔차 연결 = 원본 문서에 메모만 덧붙이기</text>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="55" width="350" height="230" rx="14" fill="#fff" stroke="#DC2626" stroke-width="2"/>
+<text x="195" y="82" font-weight="700" fill="#B91C1C">잔차 없음: 매번 새로 받아 적기</text>
+<g fill="#FEE2E2" stroke="#DC2626" stroke-width="2">
+<rect x="45" y="110" width="70" height="90" rx="8"/><rect x="160" y="110" width="70" height="90" rx="8" opacity=".7"/><rect x="275" y="110" width="70" height="90" rx="8" opacity=".4"/></g>
+<text x="80" y="160">원본</text><text x="195" y="160">베낌</text><text x="310" y="160">또 베낌</text>
+<g stroke="#64748B" stroke-width="2"><line x1="115" y1="155" x2="158" y2="155"/><line x1="230" y1="155" x2="273" y2="155"/></g>
+<text x="195" y="235">층을 지날 때마다 정보·기울기가 조금씩 왜곡</text>
+<text x="195" y="260" font-size="13" fill="#B91C1C">깊게 쌓을수록 학습이 어려움</text>
+<rect x="390" y="55" width="350" height="230" rx="14" fill="#fff" stroke="#10B981" stroke-width="2"/>
+<text x="565" y="82" font-weight="700" fill="#047857">잔차 있음: 원본 + 포스트잇</text>
+<rect x="430" y="110" width="270" height="90" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+<text x="500" y="160">원본 x</text>
+<rect x="560" y="100" width="56" height="40" rx="4" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" transform="rotate(-6 588 120)"/><text x="588" y="125" font-size="12">층1 메모</text>
+<rect x="625" y="120" width="56" height="40" rx="4" fill="#D1FAE5" stroke="#10B981" stroke-width="2" transform="rotate(5 653 140)"/><text x="653" y="145" font-size="12">층2 메모</text>
+<rect x="590" y="160" width="56" height="34" rx="4" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="618" y="182" font-size="12">층3 메모</text>
+<text x="565" y="235">x ← x + f(x) : 원본은 그대로, 고칠 점만 더함</text>
+<text x="565" y="260" font-size="13" fill="#047857">기울기가 지름길로 곧장 흘러 100층도 학습 가능</text>
+</g>
+<text x="380" y="320" text-anchor="middle" font-size="14" fill="#475569">각 층이 전체를 다시 쓰는 대신 "조금 고칠 점"만 배우면 되므로 학습이 훨씬 쉬워진다 [He 2016].</text>
+<text x="380" y="342" text-anchor="middle" font-size="13" fill="#64748B">트랜스포머 연구자들은 이 지름길을 '잔차 스트림(residual stream)'이라 부르며 모든 층이 읽고 쓰는 공용 칠판으로 본다.</text>
+</svg>

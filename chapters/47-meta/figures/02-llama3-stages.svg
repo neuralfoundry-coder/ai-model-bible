@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="440" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Llama 3 학습 단계 (The Llama 3 Herd of Models, 2024)</text>
+<text x="16" y="86" font-size="13" font-weight="700" fill="#334155">사전학습 — 15.6T 토큰, 3.8×10²⁵ FLOPs, H100 최대 16K</text>
+<rect x="16.0" y="96" width="171.5" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="101.8" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">① 초기 사전학습</text>
+<text x="101.8" y="137" text-anchor="middle" font-size="10.5" fill="#334155">8K 문맥</text>
+<text x="101.8" y="151" text-anchor="middle" font-size="10.5" fill="#334155">배치·길이 점진 증가</text>
+<line x1="188.5" y1="132" x2="200.5" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="96" width="171.5" height="72" rx="10" fill="#CFFAFE" stroke="#0891B2" stroke-width="2"/>
+<text x="287.2" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">② 장문맥</text>
+<text x="287.2" y="137" text-anchor="middle" font-size="10.5" fill="#334155">8K→128K 6단계</text>
+<text x="287.2" y="151" text-anchor="middle" font-size="10.5" fill="#334155">약 0.8T 토큰</text>
+<line x1="374.0" y1="132" x2="386.0" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="96" width="171.5" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="472.8" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">③ 어닐링</text>
+<text x="472.8" y="137" text-anchor="middle" font-size="10.5" fill="#334155">마지막 40M 토큰</text>
+<text x="472.8" y="151" text-anchor="middle" font-size="10.5" fill="#334155">LR→0, 고품질 데이터</text>
+<line x1="559.5" y1="132" x2="571.5" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="96" width="171.5" height="72" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="658.2" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">체크포인트 평균</text>
+<text x="658.2" y="137" text-anchor="middle" font-size="10.5" fill="#334155">Polyak averaging</text>
+<text x="16" y="196" font-size="13" font-weight="700" fill="#334155">사후학습 — 6라운드 반복 (PPO 미사용)</text>
+<rect x="16.0" y="206" width="171.5" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="101.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">보상 모델</text>
+<text x="101.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">사람 선호 데이터</text>
+<line x1="188.5" y1="242" x2="200.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="206" width="171.5" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="287.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">거부 샘플링</text>
+<text x="287.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">프롬프트당</text>
+<text x="287.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">10–30개 중 최고</text>
+<line x1="374.0" y1="242" x2="386.0" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="206" width="171.5" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="472.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">SFT</text>
+<text x="472.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">사람+합성</text>
+<text x="472.8" y="261" text-anchor="middle" font-size="10.5" fill="#334155">전문가 모델 데이터</text>
+<line x1="559.5" y1="242" x2="571.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="206" width="171.5" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="658.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">DPO</text>
+<text x="658.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">형식 토큰 마스킹</text>
+<text x="658.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">+NLL 정규화</text>
+<text x="16" y="306" font-size="13" font-weight="700" fill="#334155">안전·배포</text>
+<rect x="16.0" y="316" width="233.3" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="132.7" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">안전 미세조정</text>
+<text x="132.7" y="357" text-anchor="middle" font-size="10.5" fill="#334155">거절·과잉거절 균형</text>
+<line x1="250.3" y1="352" x2="262.3" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="263.3" y="316" width="233.3" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="380.0" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Llama Guard 3</text>
+<text x="380.0" y="357" text-anchor="middle" font-size="10.5" fill="#334155">입출력 분류기</text>
+<line x1="497.7" y1="352" x2="509.7" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="510.7" y="316" width="233.3" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="627.3" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">오픈웨이트 공개</text>
+<text x="627.3" y="357" text-anchor="middle" font-size="10.5" fill="#334155">Llama 3.1 License</text>
+<text x="380" y="426" text-anchor="middle" font-size="11" fill="#64748B">수치 출처: Grattafiori et al. 2024 (arXiv:2407.21783)</text>
+</svg>

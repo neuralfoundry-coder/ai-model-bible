@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">ViT: 이미지를 퍼즐 조각(패치)으로 잘라 '단어'처럼 읽는다</text>
+<g stroke="#64748B" stroke-width="1.5">
+<rect x="30" y="70" width="180" height="180" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<line x1="90" y1="70" x2="90" y2="250"/><line x1="150" y1="70" x2="150" y2="250"/>
+<line x1="30" y1="130" x2="210" y2="130"/><line x1="30" y1="190" x2="210" y2="190"/>
+</g>
+<text x="120" y="275" text-anchor="middle" font-size="14">224×224 이미지</text>
+<text x="120" y="295" text-anchor="middle" font-size="13" fill="#475569">16×16 패치 → 14×14=196개</text>
+<line x1="220" y1="160" x2="262" y2="160" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<g font-size="12" text-anchor="middle">
+<rect x="270" y="80" width="140" height="34" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="340" y="102">펼치기 16·16·3=768</text>
+<rect x="270" y="143" width="140" height="34" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="340" y="165">선형 투영 → D차원</text>
+<rect x="270" y="206" width="140" height="34" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="340" y="228">+ 위치 임베딩</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#a)"><line x1="340" y1="114" x2="340" y2="141"/><line x1="340" y1="177" x2="340" y2="204"/><line x1="412" y1="223" x2="440" y2="223"/></g>
+<g font-size="12" text-anchor="middle">
+<rect x="445" y="205" width="38" height="36" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="464" y="228">CLS</text>
+<rect x="489" y="205" width="30" height="36" rx="6" fill="#BFDBFE" stroke="#2563EB"/><text x="504" y="228">1</text>
+<rect x="523" y="205" width="30" height="36" rx="6" fill="#BFDBFE" stroke="#2563EB"/><text x="538" y="228">2</text>
+<rect x="557" y="205" width="30" height="36" rx="6" fill="#BFDBFE" stroke="#2563EB"/><text x="572" y="228">3</text>
+<text x="610" y="228" font-size="16">…</text>
+<rect x="635" y="205" width="40" height="36" rx="6" fill="#BFDBFE" stroke="#2563EB"/><text x="655" y="228">196</text>
+</g>
+<rect x="445" y="80" width="230" height="80" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+<text x="560" y="112" text-anchor="middle" font-size="15" font-weight="700">트랜스포머 인코더 × L</text>
+<text x="560" y="136" text-anchor="middle" font-size="12" fill="#475569">모든 패치가 모든 패치를 본다(전역 어텐션)</text>
+<line x1="560" y1="203" x2="560" y2="163" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="675" y1="120" x2="712" y2="120" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="735" y="112" text-anchor="middle" font-size="13">분류·</text><text x="735" y="130" text-anchor="middle" font-size="13">임베딩</text>
+<text x="380" y="335" text-anchor="middle" font-size="13" fill="#475569">토큰 수 N = (H/P)·(W/P). 패치가 작을수록 정밀하지만 어텐션 비용은 N²로 늘어난다.</text>
+</svg>

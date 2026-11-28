@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380.0" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">실제 학습 곡선: 학습 손실 vs 검증 손실</text>
+<line x1="80" y1="290.6" x2="600" y2="290.6" stroke="#E2E8F0" stroke-width="1"/>
+<text x="70" y="294.6" text-anchor="end" font-size="12" fill="#475569">1.0</text>
+<line x1="80" y1="231.8" x2="600" y2="231.8" stroke="#E2E8F0" stroke-width="1"/>
+<text x="70" y="235.8" text-anchor="end" font-size="12" fill="#475569">2.0</text>
+<line x1="80" y1="172.9" x2="600" y2="172.9" stroke="#E2E8F0" stroke-width="1"/>
+<text x="70" y="176.9" text-anchor="end" font-size="12" fill="#475569">3.0</text>
+<line x1="80" y1="114.1" x2="600" y2="114.1" stroke="#E2E8F0" stroke-width="1"/>
+<text x="70" y="118.1" text-anchor="end" font-size="12" fill="#475569">4.0</text>
+<text x="80.0" y="340" text-anchor="middle" font-size="12" fill="#475569">0</text>
+<text x="184.0" y="340" text-anchor="middle" font-size="12" fill="#475569">500</text>
+<text x="288.0" y="340" text-anchor="middle" font-size="12" fill="#475569">1000</text>
+<text x="392.0" y="340" text-anchor="middle" font-size="12" fill="#475569">1500</text>
+<text x="496.0" y="340" text-anchor="middle" font-size="12" fill="#475569">2000</text>
+<text x="600.0" y="340" text-anchor="middle" font-size="12" fill="#475569">2500</text>
+<line x1="80" y1="320" x2="600" y2="320" stroke="#64748B" stroke-width="2"/>
+<line x1="80" y1="70" x2="80" y2="320" stroke="#64748B" stroke-width="2"/>
+<text x="340.0" y="362" text-anchor="middle" font-size="13" fill="#475569">학습 스텝</text>
+<text x="30" y="195.0" text-anchor="middle" font-size="13" fill="#475569" transform="rotate(-90 30 195.0)">교차 엔트로피 손실</text>
+<rect x="340.0" y="70" width="260.0" height="250" fill="#DC2626" opacity="0.06"/>
+<polyline points="80.0,83.5 132.0,220.5 184.0,257.6 236.0,270.5 288.0,277.6 340.0,285.0 392.0,291.1 444.0,294.8 496.0,297.6 548.0,300.5 600.0,302.8" fill="none" stroke="#2563EB" stroke-width="3"/>
+<circle cx="80.0" cy="83.5" r="4" fill="#2563EB"/>
+<circle cx="132.0" cy="220.5" r="4" fill="#2563EB"/>
+<circle cx="184.0" cy="257.6" r="4" fill="#2563EB"/>
+<circle cx="236.0" cy="270.5" r="4" fill="#2563EB"/>
+<circle cx="288.0" cy="277.6" r="4" fill="#2563EB"/>
+<circle cx="340.0" cy="285.0" r="4" fill="#2563EB"/>
+<circle cx="392.0" cy="291.1" r="4" fill="#2563EB"/>
+<circle cx="444.0" cy="294.8" r="4" fill="#2563EB"/>
+<circle cx="496.0" cy="297.6" r="4" fill="#2563EB"/>
+<circle cx="548.0" cy="300.5" r="4" fill="#2563EB"/>
+<circle cx="600.0" cy="302.8" r="4" fill="#2563EB"/>
+<polyline points="80.0,83.7 132.0,213.8 184.0,242.6 236.0,251.2 288.0,254.2 340.0,254.2 392.0,253.9 444.0,253.3 496.0,254.0 548.0,250.8 600.0,250.7" fill="none" stroke="#F59E0B" stroke-width="3"/>
+<circle cx="80.0" cy="83.7" r="4" fill="#F59E0B"/>
+<circle cx="132.0" cy="213.8" r="4" fill="#F59E0B"/>
+<circle cx="184.0" cy="242.6" r="4" fill="#F59E0B"/>
+<circle cx="236.0" cy="251.2" r="4" fill="#F59E0B"/>
+<circle cx="288.0" cy="254.2" r="4" fill="#F59E0B"/>
+<circle cx="340.0" cy="254.2" r="4" fill="#F59E0B"/>
+<circle cx="392.0" cy="253.9" r="4" fill="#F59E0B"/>
+<circle cx="444.0" cy="253.3" r="4" fill="#F59E0B"/>
+<circle cx="496.0" cy="254.0" r="4" fill="#F59E0B"/>
+<circle cx="548.0" cy="250.8" r="4" fill="#F59E0B"/>
+<circle cx="600.0" cy="250.7" r="4" fill="#F59E0B"/>
+<circle cx="340.0" cy="254.2" r="8" fill="none" stroke="#DC2626" stroke-width="2"/>
+<rect x="620" y="80" width="14" height="14" rx="3" fill="#2563EB"/><text x="642" y="92" font-size="13">학습 손실</text>
+<rect x="620" y="104" width="14" height="14" rx="3" fill="#F59E0B"/><text x="642" y="116" font-size="13">검증 손실</text>
+<text x="620" y="160" font-size="13" fill="#DC2626">빨간 원: 검증 최저</text>
+<text x="620" y="178" font-size="13" fill="#DC2626">(1250 스텝, 1.618)</text>
+<text x="620" y="210" font-size="13" fill="#475569">음영 구간:</text>
+<text x="620" y="228" font-size="13" fill="#475569">학습 손실만 내려가는</text>
+<text x="620" y="246" font-size="13" fill="#475569">과적합 구간</text>
+<text x="620" y="290" font-size="12" fill="#64748B">시작 4.52 ≈ ln 96</text>
+<text x="620" y="308" font-size="12" fill="#64748B">(무작위 추측)</text>
+<text x="380.0" y="388" text-anchor="middle" font-size="12" fill="#64748B">nanogpt.py 기본 설정 실제 실행 기록 (3.2M 파라미터, 2500 스텝)</text>
+</svg>

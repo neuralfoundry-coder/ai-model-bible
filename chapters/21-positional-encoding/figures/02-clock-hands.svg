@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">사인 위치 인코딩 = 빠르기가 다른 시계 바늘 여러 개</text>
+<g font-size="14" text-anchor="middle">
+<!-- clocks for position 3 -->
+<g>
+<circle cx="120" cy="140" r="60" fill="#fff" stroke="#2563EB" stroke-width="2"/>
+<line x1="120" y1="140" x2="120" y2="85" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="120" y1="140" x2="127.8" y2="194.4" stroke="#2563EB" stroke-width="4"/>
+<circle cx="120" cy="140" r="4" fill="#2563EB"/>
+<text x="120" y="225" font-weight="700">시계 1 · 초침</text><text x="120" y="245" font-size="12" fill="#475569">한 칸에 1 rad</text>
+</g>
+<g>
+<circle cx="300" cy="140" r="60" fill="#fff" stroke="#10B981" stroke-width="2"/>
+<line x1="300" y1="140" x2="300" y2="85" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="300" y1="140" x2="343" y2="106" stroke="#10B981" stroke-width="4"/>
+<circle cx="300" cy="140" r="4" fill="#10B981"/>
+<text x="300" y="225" font-weight="700">시계 2 · 분침</text><text x="300" y="245" font-size="12" fill="#475569">한 칸에 0.3 rad</text>
+</g>
+<g>
+<circle cx="480" cy="140" r="60" fill="#fff" stroke="#F59E0B" stroke-width="2"/>
+<line x1="480" y1="140" x2="480" y2="85" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="3 3"/>
+<line x1="480" y1="140" x2="485.2" y2="85.2" stroke="#F59E0B" stroke-width="4"/>
+<circle cx="480" cy="140" r="4" fill="#F59E0B"/>
+<text x="480" y="225" font-weight="700">시계 3 · 시침</text><text x="480" y="245" font-size="12" fill="#475569">한 칸에 0.03 rad</text>
+</g>
+<g>
+<circle cx="650" cy="140" r="60" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<line x1="650" y1="140" x2="650" y2="85" stroke="#64748B" stroke-width="4"/>
+<circle cx="650" cy="140" r="4" fill="#64748B"/>
+<text x="650" y="225" font-weight="700">… 시계 d/2 · 달력</text><text x="650" y="245" font-size="12" fill="#475569">거의 안 움직임</text>
+</g>
+<text x="380" y="72" font-size="14" fill="#475569">위치 3번 단어의 시계들</text>
+<rect x="40" y="268" width="680" height="72" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="380" y="295">각 바늘의 (sin, cos) 좌표를 이어 붙인 것이 위치 벡터. 빠른 바늘은 '바로 옆과의 차이',</text>
+<text x="380" y="320">느린 바늘은 '문서 앞쪽인지 뒤쪽인지'를 알려 준다. 시·분·초를 함께 보면 하루 중 시각이 하나로 정해지는 것과 같다.</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Pretendard, sans-serif">
+<rect width="760" height="440" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">에이전트 다층 방어도</text>
+<g font-size="13">
+<rect x="20" y="50" width="520" height="370" rx="18" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="35" y="72" font-weight="700" fill="#334155">L6 운영·거버넌스: 위협 모델·레드팀·사고 대응·교육</text>
+<rect x="45" y="85" width="470" height="320" rx="16" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="60" y="106" font-weight="700" fill="#5B21B6">L5 관측: 추적 로그·이상 탐지·킬 스위치</text>
+<rect x="70" y="120" width="420" height="270" rx="14" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="85" y="141" font-weight="700" fill="#92400E">L4 사람 승인: 되돌릴 수 없는 행동</text>
+<rect x="95" y="155" width="370" height="220" rx="12" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="110" y="176" font-weight="700" fill="#065F46">L3 실행 격리: 샌드박스·네트워크 출구 통제</text>
+<rect x="120" y="190" width="320" height="170" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="135" y="211" font-weight="700" fill="#1E40AF">L2 정책 엔진·최소 권한·신원</text>
+<rect x="145" y="225" width="270" height="120" rx="12" fill="#fff" stroke="#334155" stroke-width="2"/><text x="160" y="246" font-weight="700">L1 모델 계층</text>
+<text x="160" y="270" font-size="12">안전 학습·지시 위계</text><text x="160" y="290" font-size="12">입력·출력 분류기</text><text x="160" y="310" font-size="12">신뢰 분리 설계(Dual LLM·CaMeL)</text><text x="160" y="332" font-size="11" fill="#DC2626">확률적 — 우회 가능하다고 가정</text>
+</g>
+<g font-size="12" fill="#334155">
+<text x="560" y="110" font-weight="700">결정론적 보증</text>
+<text x="560" y="135">L2: 무엇을 할 수 있나</text>
+<text x="560" y="158">L3: 실패해도 어디까지 퍼지나</text>
+<text x="560" y="181">L4: 마지막 확인</text>
+<text x="560" y="204">L5: 얼마나 빨리 아나</text>
+<text x="560" y="227">L6: 계속 나아지나</text>
+<text x="560" y="275" font-weight="700">설계 질문</text>
+<text x="560" y="298">"모델이 완전히 속았다고</text>
+<text x="560" y="318">가정해도 피해가 허용</text>
+<text x="560" y="338">범위 안인가?"</text>
+</g>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="470" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">국내 모델 지도 — 규모와 개방도</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">가로: 총 파라미터(로그), 세로: 개발 주체. 원 크기 ∝ 활성 파라미터(MoE), 색: 라이선스</text>
+<line x1="219.1" y1="70" x2="219.1" y2="400" stroke="#E2E8F0"/><text x="219.1" y="418" text-anchor="middle" font-size="11" fill="#64748B">1B</text>
+<line x1="389.4" y1="70" x2="389.4" y2="400" stroke="#E2E8F0"/><text x="389.4" y="418" text-anchor="middle" font-size="11" fill="#64748B">10B</text>
+<line x1="559.7" y1="70" x2="559.7" y2="400" stroke="#E2E8F0"/><text x="559.7" y="418" text-anchor="middle" font-size="11" fill="#64748B">100B</text>
+<line x1="730.0" y1="70" x2="730.0" y2="400" stroke="#E2E8F0"/><text x="730.0" y="418" text-anchor="middle" font-size="11" fill="#64748B">1T</text>
+<text x="120" y="99" text-anchor="end" font-size="12" font-weight="700" fill="#334155">네이버</text><line x1="130" y1="95" x2="730" y2="95" stroke="#CBD5E1" stroke-dasharray="3 3"/>
+<text x="120" y="145" text-anchor="end" font-size="12" font-weight="700" fill="#334155">LG AI연구원</text><line x1="130" y1="141" x2="730" y2="141" stroke="#CBD5E1" stroke-dasharray="3 3"/>
+<text x="120" y="191" text-anchor="end" font-size="12" font-weight="700" fill="#334155">업스테이지</text><line x1="130" y1="187" x2="730" y2="187" stroke="#CBD5E1" stroke-dasharray="3 3"/>
+<text x="120" y="237" text-anchor="end" font-size="12" font-weight="700" fill="#334155">SKT</text><line x1="130" y1="233" x2="730" y2="233" stroke="#CBD5E1" stroke-dasharray="3 3"/>
+<text x="120" y="283" text-anchor="end" font-size="12" font-weight="700" fill="#334155">카카오</text><line x1="130" y1="279" x2="730" y2="279" stroke="#CBD5E1" stroke-dasharray="3 3"/>
+<text x="120" y="329" text-anchor="end" font-size="12" font-weight="700" fill="#334155">KT</text><line x1="130" y1="325" x2="730" y2="325" stroke="#CBD5E1" stroke-dasharray="3 3"/>
+<text x="120" y="375" text-anchor="end" font-size="12" font-weight="700" fill="#334155">모티프</text><line x1="130" y1="371" x2="730" y2="371" stroke="#CBD5E1" stroke-dasharray="3 3"/>
+<circle cx="167.8" cy="95" r="5.6" fill="#F59E0B" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="167.8" y="85.4" text-anchor="middle" font-size="9.5" fill="#0F172A">SEED 0.5B</text>
+<circle cx="414.3" cy="95" r="12.2" fill="#F59E0B" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="414.3" y="119.2" text-anchor="middle" font-size="9.5" fill="#0F172A">SEED Think 14B</text>
+<circle cx="475.4" cy="95" r="16.0" fill="#F59E0B" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="475.4" y="75.0" text-anchor="middle" font-size="9.5" fill="#0F172A">32B Think</text>
+<circle cx="232.5" cy="141" r="6.4" fill="#DC2626" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="232.5" y="130.6" text-anchor="middle" font-size="9.5" fill="#0F172A">EXAONE 4.0 1.2B</text>
+<circle cx="371.0" cy="141" r="10.1" fill="#DC2626" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="371.0" y="163.1" text-anchor="middle" font-size="9.5" fill="#0F172A">3.0 7.8B</text>
+<circle cx="475.4" cy="141" r="16.0" fill="#DC2626" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="475.4" y="169.0" text-anchor="middle" font-size="9.5" fill="#0F172A">4.0 32B</text>
+<circle cx="623.2" cy="141" r="14.6" fill="#F59E0B" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="623.2" y="122.4" text-anchor="middle" font-size="9.5" fill="#0F172A">K-EXAONE</text>
+<circle cx="708.7" cy="141" r="16.0" fill="#10B981" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="708.7" y="121.0" text-anchor="middle" font-size="9.5" fill="#0F172A">K-EX 2.0</text>
+<circle cx="394.4" cy="187" r="11.2" fill="#10B981" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="394.4" y="171.8" text-anchor="middle" font-size="9.5" fill="#0F172A">SOLAR 10.7B</text>
+<circle cx="561.1" cy="187" r="11.6" fill="#F59E0B" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="561.1" y="171.4" text-anchor="middle" font-size="9.5" fill="#0F172A">Solar Open</text>
+<circle cx="627.5" cy="187" r="12.5" fill="#94A3B8" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="627.5" y="211.5" text-anchor="middle" font-size="9.5" fill="#0F172A">Open 2</text>
+<circle cx="535.4" cy="233" r="16.0" fill="#10B981" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="535.4" y="213.0" text-anchor="middle" font-size="9.5" fill="#0F172A">A.X 4.0 72B</text>
+<circle cx="681.5" cy="233" r="16.0" fill="#94A3B8" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="681.5" y="261.0" text-anchor="middle" font-size="9.5" fill="#0F172A">A.X K1</text>
+<circle cx="702.3" cy="233" r="16.0" fill="#94A3B8" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="702.3" y="213.0" text-anchor="middle" font-size="9.5" fill="#0F172A">A.X K2</text>
+<circle cx="273.9" cy="279" r="7.2" fill="#10B981" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="273.9" y="267.8" text-anchor="middle" font-size="9.5" fill="#0F172A">Kanana 1.5 2.1B</text>
+<circle cx="372.9" cy="279" r="10.2" fill="#10B981" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="372.9" y="301.2" text-anchor="middle" font-size="9.5" fill="#0F172A">8B</text>
+<circle cx="475.4" cy="279" r="7.8" fill="#F59E0B" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="475.4" y="267.2" text-anchor="middle" font-size="9.5" fill="#0F172A">Kanana-2</text>
+<circle cx="280.7" cy="325" r="7.3" fill="#10B981" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="280.7" y="313.7" text-anchor="middle" font-size="9.5" fill="#0F172A">믿:음 2.0 Mini</text>
+<circle cx="399.7" cy="325" r="11.5" fill="#10B981" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="399.7" y="348.5" text-anchor="middle" font-size="9.5" fill="#0F172A">Base 11.5B</text>
+<circle cx="289.7" cy="371" r="7.5" fill="#10B981" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="289.7" y="359.5" text-anchor="middle" font-size="9.5" fill="#0F172A">Motif 2.6B</text>
+<circle cx="644.3" cy="371" r="11.9" fill="#94A3B8" fill-opacity="0.75" stroke="#fff" stroke-width="1.5"/>
+<text x="644.3" y="394.9" text-anchor="middle" font-size="9.5" fill="#0F172A">Motif 3β</text>
+<circle cx="110" cy="445" r="7" fill="#10B981"/><text x="122" y="449" font-size="11.5" fill="#334155">Apache 2.0 / MIT</text>
+<circle cx="275" cy="445" r="7" fill="#F59E0B"/><text x="287" y="449" font-size="11.5" fill="#334155">자체 라이선스</text>
+<circle cx="440" cy="445" r="7" fill="#DC2626"/><text x="452" y="449" font-size="11.5" fill="#334155">비상업 연구용</text>
+<circle cx="605" cy="445" r="7" fill="#94A3B8"/><text x="617" y="449" font-size="11.5" fill="#334155">모델 카드 확인 필요</text>
+</svg>

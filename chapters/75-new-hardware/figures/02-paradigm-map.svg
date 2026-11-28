@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">새로운 AI 하드웨어 지형 (2026년 말, 정성적 배치)</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<line x1="80" y1="370" x2="720" y2="370" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<line x1="80" y1="370" x2="80" y2="60" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<text x="400" y="400" text-anchor="middle" font-size="14" fill="#475569">상용 성숙도 (연구 시제품 → 대량 배치)</text>
+<text x="40" y="215" text-anchor="middle" font-size="14" fill="#475569" transform="rotate(-90 40 215)">기존 GPU와의 차이 (패러다임 거리)</text>
+<g font-size="14" text-anchor="middle">
+<rect x="560" y="300" width="150" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="635" y="322">GPU·TPU·전용 ASIC</text><text x="635" y="340" font-size="12">저정밀(FP8/FP4)</text>
+<rect x="430" y="230" width="150" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="505" y="252">웨이퍼 스케일·</text><text x="505" y="270">SRAM 중심 칩</text>
+<rect x="400" y="160" width="160" height="50" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="480" y="182">광 인터커넥트</text><text x="480" y="200" font-size="12">(칩 간 연결부터)</text>
+<rect x="230" y="170" width="150" height="50" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="305" y="192">아날로그 인메모리</text><text x="305" y="210" font-size="12">PCM·RRAM·플래시</text>
+<rect x="250" y="100" width="140" height="50" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="320" y="122">광 연산</text><text x="320" y="140" font-size="12">(행렬곱을 빛으로)</text>
+<rect x="420" y="90" width="150" height="50" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="495" y="112">뉴로모픽(스파이킹)</text><text x="495" y="130" font-size="12">Loihi·NorthPole류</text>
+<rect x="100" y="70" width="140" height="50" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="170" y="92">양자·열역학</text><text x="170" y="110" font-size="12">확률 컴퓨팅</text>
+<rect x="85" y="150" width="135" height="50" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="152" y="172">생물 뉴런 칩</text><text x="152" y="190" font-size="12">(오가노이드)</text>
+</g>
+<text x="720" y="60" text-anchor="end" font-size="12" fill="#64748B">※ 위치는 저자의 정성적 판단</text>
+</svg>

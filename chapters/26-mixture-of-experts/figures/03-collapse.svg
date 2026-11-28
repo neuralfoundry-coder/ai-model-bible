@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">라우팅 붕괴: 맛집에만 줄이 선다</text>
+<g font-size="14" text-anchor="middle">
+<g>
+<rect x="40" y="70" width="140" height="60" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/><text x="110" y="97" font-weight="700" fill="#B91C1C">전문가 A</text><text x="110" y="117" font-size="12" fill="#B91C1C">정원 초과!</text>
+<rect x="220" y="70" width="140" height="60" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="290" y="105" fill="#94A3B8">전문가 B</text>
+<rect x="400" y="70" width="140" height="60" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="470" y="105" fill="#94A3B8">전문가 C</text>
+<rect x="580" y="70" width="140" height="60" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="2"/><text x="650" y="105" fill="#94A3B8">전문가 D</text>
+</g>
+<g fill="#DBEAFE" stroke="#2563EB" stroke-width="2">
+<circle cx="110" cy="155" r="11"/><circle cx="110" cy="183" r="11"/><circle cx="110" cy="211" r="11"/><circle cx="110" cy="239" r="11"/><circle cx="85" cy="155" r="11"/><circle cx="135" cy="155" r="11"/><circle cx="85" cy="183" r="11"/><circle cx="135" cy="183" r="11"/>
+<circle cx="290" cy="155" r="11"/></g>
+<g fill="#FEE2E2" stroke="#DC2626" stroke-width="2"><circle cx="85" cy="211" r="11"/><circle cx="135" cy="211" r="11"/><circle cx="85" cy="239" r="11"/><circle cx="135" cy="239" r="11"/></g>
+<text x="110" y="275" font-size="12" fill="#B91C1C">빨간 토큰: 정원 밖 → 버려짐</text>
+<text x="470" y="170" font-size="13" fill="#64748B">손님이 없으니 배울 기회도 없음</text>
+<text x="470" y="190" font-size="13" fill="#64748B">→ 계속 실력이 안 늘고 → 더 안 뽑힘</text>
+<rect x="40" y="295" width="680" height="50" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2"/>
+<text x="380" y="317" fill="#6D28D9" font-weight="700">처방: 보조 손실(Switch) · 정원(capacity) · 라우터 z-loss · 편향 조정(DeepSeek-V3)</text>
+<text x="380" y="336" font-size="12" fill="#475569">"인기 전문가는 점수를 살짝 깎고, 한산한 전문가는 살짝 올려" 줄을 고르게 만든다</text>
+</g>
+</svg>

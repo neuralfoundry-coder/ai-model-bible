@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 428" font-family="Pretendard, sans-serif">
+<rect width="760" height="428" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">3D 병렬: GPU 16개를 DP 2 × PP 2 × TP 4 로 배치</text>
+<g font-size="13" text-anchor="middle">
+<!-- DP replica 0 -->
+<rect x="20" y="55" width="350" height="290" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+<text x="195" y="75" font-weight="700" fill="#1D4ED8">데이터 병렬 복제본 0 (미니배치 A)</text>
+<rect x="390" y="55" width="350" height="290" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+<text x="565" y="75" font-weight="700" fill="#047857">데이터 병렬 복제본 1 (미니배치 B)</text>
+</g>
+<g font-size="12" text-anchor="middle">
+<!-- stages -->
+<g id="rep">
+<rect x="35" y="90" width="320" height="110" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="195" y="108" font-weight="700">파이프라인 단계 0 : 층 1–16</text>
+<rect x="45" y="120" width="70" height="66" rx="8" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="80" y="150">GPU</text><text x="80" y="168">TP 0</text>
+<rect x="122" y="120" width="70" height="66" rx="8" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="157" y="150">GPU</text><text x="157" y="168">TP 1</text>
+<rect x="199" y="120" width="70" height="66" rx="8" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="234" y="150">GPU</text><text x="234" y="168">TP 2</text>
+<rect x="276" y="120" width="70" height="66" rx="8" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="311" y="150">GPU</text><text x="311" y="168">TP 3</text>
+<rect x="35" y="222" width="320" height="110" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="195" y="240" font-weight="700">파이프라인 단계 1 : 층 17–32</text>
+<rect x="45" y="252" width="70" height="66" rx="8" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="80" y="282">GPU</text><text x="80" y="300">TP 0</text>
+<rect x="122" y="252" width="70" height="66" rx="8" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="157" y="282">GPU</text><text x="157" y="300">TP 1</text>
+<rect x="199" y="252" width="70" height="66" rx="8" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="234" y="282">GPU</text><text x="234" y="300">TP 2</text>
+<rect x="276" y="252" width="70" height="66" rx="8" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="311" y="300">TP 3</text><text x="311" y="282">GPU</text>
+<line x1="195" y1="200" x2="195" y2="222" stroke="#F59E0B" stroke-width="3"/>
+</g>
+<use href="#rep" x="370"/>
+</g>
+<g font-size="13" fill="#334155">
+<text x="20" y="372"><tspan fill="#64748B" font-weight="700">TP(텐서 병렬)</tspan>: 한 층의 행렬을 4조각 — 통신이 가장 잦아 같은 서버 안 NVLink로 묶는다</text>
+<text x="20" y="392"><tspan fill="#B45309" font-weight="700">PP(파이프라인 병렬)</tspan>: 층을 단계로 나눠 활성화만 전달 — 서버 사이에 걸쳐도 된다</text>
+<text x="20" y="412"><tspan fill="#1D4ED8" font-weight="700">DP(데이터 병렬)</tspan>: 같은 모델 복제본이 다른 데이터 — 스텝마다 기울기만 동기화</text>
+</g>
+</svg>

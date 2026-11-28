@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker>
+<marker id="p" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#7C3AED"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">월드모델 루프: 머릿속에서 먼저 해 보고 움직인다</text>
+<g font-size="14" text-anchor="middle">
+<rect x="40" y="70" width="170" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="125" y="100" font-weight="700">관측 oₜ</text><text x="125" y="122" font-size="12">카메라 영상·센서</text>
+<rect x="295" y="70" width="170" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="380" y="100" font-weight="700">인코더</text><text x="380" y="122" font-size="12">잠재 상태 zₜ</text>
+<rect x="550" y="70" width="170" height="70" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="635" y="100" font-weight="700">정책 π(a | z)</text><text x="635" y="122" font-size="12">행동 aₜ 선택</text>
+<rect x="295" y="200" width="170" height="80" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="380" y="228" font-weight="700">월드모델 (동역학)</text><text x="380" y="250" font-size="12">zₜ₊₁ ≈ f(zₜ, aₜ)</text><text x="380" y="268" font-size="12">보상·종료도 예측</text>
+<rect x="550" y="215" width="170" height="60" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="635" y="242" font-weight="700">실제 환경</text><text x="635" y="262" font-size="12">로봇·게임·세계</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#a)" fill="none">
+<line x1="210" y1="105" x2="293" y2="105"/><line x1="465" y1="105" x2="548" y2="105"/>
+<line x1="635" y1="140" x2="635" y2="213"/>
+<path d="M550,262 C 300,330 140,300 125,142"/>
+</g>
+<g stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#p)" fill="none">
+<path d="M560,140 C 520,190 500,215 467,228"/>
+<path d="M330,200 C 320,175 330,160 345,142"/>
+</g>
+<text x="225" y="185" font-size="13" fill="#6D28D9" text-anchor="middle">상상 루프: 실제로 움직이지 않고</text>
+<text x="225" y="203" font-size="13" fill="#6D28D9" text-anchor="middle">수십 스텝 앞을 굴려 본다</text>
+<text x="380" y="345" text-anchor="middle" font-size="13" fill="#475569">실제 루프(실선): 비싸고 위험 · 상상 루프(점선): 싸고 안전하지만 모델 오차가 쌓인다</text>
+</svg>

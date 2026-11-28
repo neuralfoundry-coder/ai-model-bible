@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">AI 안전 수준(ASL) 사다리 — RSP의 조건부 약속</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">역량이 임계치를 넘으면 → 해당 수준 보호 조치 확보 전에는 배포·확장하지 않는다</text>
+<rect x="60" y="320" width="430" height="56" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<rect x="60" y="320" width="80" height="56" rx="10" fill="#64748B"/><text x="100" y="354" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">ASL-1</text>
+<text x="152" y="344" font-size="13" font-weight="700" fill="#0F172A">재앙 위험 없음</text><text x="152" y="364" font-size="11.5" fill="#334155">예: 체스 AI, 소형 모델</text>
+<rect x="100" y="250" width="430" height="56" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<rect x="100" y="250" width="80" height="56" rx="10" fill="#10B981"/><text x="140" y="284" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">ASL-2</text>
+<text x="192" y="274" font-size="13" font-weight="700" fill="#0F172A">위험 역량의 초기 징후</text><text x="192" y="294" font-size="11.5" fill="#334155">기본 보안·사용 정책·레드팀</text>
+<rect x="140" y="180" width="430" height="56" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<rect x="140" y="180" width="80" height="56" rx="10" fill="#F59E0B"/><text x="180" y="214" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">ASL-3</text>
+<text x="232" y="204" font-size="13" font-weight="700" fill="#0F172A">CBRN에 의미 있는 도움 / 낮은 자율성</text><text x="232" y="224" font-size="11.5" fill="#334155">분류기 차단·탈옥 대응·가중치 보안 강화</text>
+<rect x="180" y="110" width="430" height="56" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<rect x="180" y="110" width="80" height="56" rx="10" fill="#DC2626"/><text x="220" y="144" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">ASL-4+</text>
+<text x="272" y="134" font-size="13" font-weight="700" fill="#0F172A">국가급 역량 증폭 / 자율 AI 연구</text><text x="272" y="154" font-size="11.5" fill="#334155">정의·조치 구체화 진행 중</text>
+<line x1="680" y1="370" x2="680" y2="90" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/><text x="694" y="230" font-size="12" fill="#475569" transform="rotate(-90 694 230)" text-anchor="middle">위험 역량 ↑ · 보호 조치 ↑</text>
+<rect x="560" y="300" width="100" height="48" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="610" y="320" text-anchor="middle" font-size="11" font-weight="700">Opus 4 (2025.5)</text><text x="610" y="336" text-anchor="middle" font-size="10">ASL-3 첫 적용</text>
+<path d="M560,324 C540,324 560,184 530,184" fill="none" stroke="#7C3AED" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+</svg>

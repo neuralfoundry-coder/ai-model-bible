@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">CLIP 대조 학습: 짝이 맞는 대각선만 밝게</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="60" width="150" height="40" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="95" y="85">이미지 인코더(ViT)</text>
+<rect x="20" y="300" width="150" height="40" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="95" y="325">텍스트 인코더</text>
+</g>
+<g font-size="12">
+<text x="210" y="90" fill="#1D4ED8">I₁ 강아지 사진</text><text x="210" y="110" fill="#1D4ED8">I₂ 자전거 사진</text><text x="210" y="130" fill="#1D4ED8">I₃ 피자 사진</text><text x="210" y="150" fill="#1D4ED8">I₄ 바다 사진</text>
+<text x="210" y="290" fill="#B45309">T₁ "잔디 위 강아지"</text><text x="210" y="310" fill="#B45309">T₂ "빨간 자전거"</text><text x="210" y="330" fill="#B45309">T₃ "치즈 피자"</text><text x="210" y="350" fill="#B45309">T₄ "해 질 녘 바다"</text>
+</g>
+<g transform="translate(400,100)" font-size="12" text-anchor="middle">
+<text x="100" y="-12" fill="#B45309">T₁      T₂      T₃      T₄</text>
+<g fill="#E2E8F0" stroke="#94A3B8">
+<rect x="0" y="0" width="50" height="50"/><rect x="50" y="0" width="50" height="50"/><rect x="100" y="0" width="50" height="50"/><rect x="150" y="0" width="50" height="50"/>
+<rect x="0" y="50" width="50" height="50"/><rect x="50" y="50" width="50" height="50"/><rect x="100" y="50" width="50" height="50"/><rect x="150" y="50" width="50" height="50"/>
+<rect x="0" y="100" width="50" height="50"/><rect x="50" y="100" width="50" height="50"/><rect x="100" y="100" width="50" height="50"/><rect x="150" y="100" width="50" height="50"/>
+<rect x="0" y="150" width="50" height="50"/><rect x="50" y="150" width="50" height="50"/><rect x="100" y="150" width="50" height="50"/><rect x="150" y="150" width="50" height="50"/>
+</g>
+<g fill="#10B981" stroke="#047857" stroke-width="2"><rect x="0" y="0" width="50" height="50"/><rect x="50" y="50" width="50" height="50"/><rect x="100" y="100" width="50" height="50"/><rect x="150" y="150" width="50" height="50"/></g>
+<g fill="#fff" font-weight="700"><text x="25" y="30">I₁·T₁</text><text x="75" y="80">I₂·T₂</text><text x="125" y="130">I₃·T₃</text><text x="175" y="180">I₄·T₄</text></g>
+<text x="-22" y="30" fill="#1D4ED8">I₁</text><text x="-22" y="80" fill="#1D4ED8">I₂</text><text x="-22" y="130" fill="#1D4ED8">I₃</text><text x="-22" y="180" fill="#1D4ED8">I₄</text>
+</g>
+<g font-size="13">
+<rect x="625" y="110" width="125" height="70" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="687" y="138" text-anchor="middle">대각선 = 정답</text><text x="687" y="160" text-anchor="middle">유사도 ↑</text>
+<rect x="625" y="200" width="125" height="70" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="687" y="228" text-anchor="middle">나머지 = 오답</text><text x="687" y="250" text-anchor="middle">유사도 ↓</text>
+</g>
+<text x="380" y="385" text-anchor="middle" font-size="13" fill="#475569">배치 B개 → B×B 행렬. 행 방향·열 방향 소프트맥스 교차 엔트로피(InfoNCE)를 평균. SigLIP은 칸마다 독립 시그모이드.</text>
+</svg>

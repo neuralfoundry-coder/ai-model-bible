@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">FFN은 거대한 사전, SwiGLU는 문지기가 있는 사전</text>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="60" width="90" height="200" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="65" y="155" font-weight="700" fill="#1D4ED8">단어</text><text x="65" y="175" fill="#1D4ED8">벡터 x</text><text x="65" y="195" font-size="12" fill="#1D4ED8">d 차원</text>
+<!-- up -->
+<rect x="160" y="60" width="200" height="90" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="260" y="88" font-weight="700">문지기 gate</text><text x="260" y="110" font-size="13">"이 항목을 펼칠까?"</text><text x="260" y="132" font-size="12" fill="#475569">SiLU(x W_gate) · 0에 가까우면 닫힘</text>
+<rect x="160" y="170" width="200" height="90" rx="12" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="260" y="198" font-weight="700">내용 up</text><text x="260" y="220" font-size="13">"펼친 항목의 값"</text><text x="260" y="242" font-size="12" fill="#475569">x W_up</text>
+<g stroke="#64748B" stroke-width="2"><line x1="110" y1="120" x2="158" y2="105"/><line x1="110" y1="200" x2="158" y2="215"/></g>
+<circle cx="410" cy="160" r="22" fill="#fff" stroke="#0F172A" stroke-width="2"/><text x="410" y="166" font-size="20">×</text>
+<g stroke="#64748B" stroke-width="2"><line x1="360" y1="105" x2="392" y2="146"/><line x1="360" y1="215" x2="392" y2="174"/></g>
+<!-- hidden -->
+<g>
+<rect x="455" y="60" width="90" height="200" rx="12" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<g><rect x="470" y="72" width="60" height="16" rx="3" fill="#10B981"/><rect x="470" y="94" width="60" height="16" rx="3" fill="#E2E8F0"/><rect x="470" y="116" width="60" height="16" rx="3" fill="#E2E8F0"/><rect x="470" y="138" width="60" height="16" rx="3" fill="#10B981" opacity=".6"/><rect x="470" y="160" width="60" height="16" rx="3" fill="#E2E8F0"/><rect x="470" y="182" width="60" height="16" rx="3" fill="#E2E8F0"/><rect x="470" y="204" width="60" height="16" rx="3" fill="#10B981" opacity=".3"/><rect x="470" y="226" width="60" height="16" rx="3" fill="#E2E8F0"/></g>
+<text x="500" y="282" font-size="12" fill="#475569">숨은 층 ≈ 8d/3</text><text x="500" y="300" font-size="12" fill="#475569">켜진 항목은 소수</text>
+</g>
+<line x1="432" y1="160" x2="453" y2="160" stroke="#64748B" stroke-width="2"/>
+<rect x="595" y="60" width="145" height="200" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="667" y="140" font-weight="700" fill="#1D4ED8">down</text><text x="667" y="162" fill="#1D4ED8">다시 d 차원</text><text x="667" y="184" font-size="12" fill="#1D4ED8">잔차에 더함</text>
+<line x1="545" y1="160" x2="593" y2="160" stroke="#64748B" stroke-width="2"/>
+</g>
+<text x="380" y="330" text-anchor="middle" font-size="14" fill="#475569">어텐션이 "누구에게 물어볼지"라면 FFN은 "내가 아는 지식을 꺼내 보태기". 지식의 상당 부분이 FFN 가중치에 저장된다 [Geva 2021].</text>
+</svg>

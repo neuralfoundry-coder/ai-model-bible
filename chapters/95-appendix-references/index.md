@@ -1,0 +1,708 @@
+# 부록 E. 참고문헌 {#appE}
+
+> **한 줄 요약**: 본문에서 `[저자 연도]` 형식으로 인용한 주요 논문·보고서·단행본을 주제별로 모았습니다. 각 장 끝의 참고문헌이 '그 장을 위한 목록'이라면, 이 부록은 책 전체를 위한 지도입니다.
+
+## 일러두기
+
+- **인용 키**: `[제1저자 성 연도]`. 연도는 원칙적으로 최초 공개(arXiv 등) 연도이고, 발표 학회·저널은 뒤에 적었습니다. 같은 키가 겹치면 연도 뒤에 a, b를 붙였습니다.
+- **수록 기준**: 실재가 확인된 문헌만 실었습니다. 저자가 많으면 "외(et al.)"로 줄였습니다.
+- 대부분의 논문은 arXiv(https://arxiv.org) 또는 학회 공개 논문집에서 무료로 읽을 수 있습니다. 제목으로 검색하면 됩니다.
+- 기업 모델 문서(기술 보고서·시스템 카드)는 해당 기관의 공식 사이트를 출처로 합니다.
+
+## E.1 교과서·단행본
+
+- [Bishop 2006] Bishop, C. M. *Pattern Recognition and Machine Learning.* Springer, 2006.
+- [Bishop 2023] Bishop, C. M., Bishop, H. *Deep Learning: Foundations and Concepts.* Springer, 2023.
+- [Boyd 2004] Boyd, S., Vandenberghe, L. *Convex Optimization.* Cambridge University Press, 2004.
+- [Cover 2006] Cover, T. M., Thomas, J. A. *Elements of Information Theory*, 2nd ed. Wiley, 2006.
+- [Dwork 2014] Dwork, C., Roth, A. *The Algorithmic Foundations of Differential Privacy.* Foundations and Trends in TCS, 2014.
+- [Goodfellow 2016] Goodfellow, I., Bengio, Y., Courville, A. *Deep Learning.* MIT Press, 2016.
+- [Hastie 2009] Hastie, T., Tibshirani, R., Friedman, J. *The Elements of Statistical Learning*, 2nd ed. Springer, 2009.
+- [Koller 2009] Koller, D., Friedman, N. *Probabilistic Graphical Models.* MIT Press, 2009.
+- [MacKay 2003] MacKay, D. J. C. *Information Theory, Inference, and Learning Algorithms.* Cambridge University Press, 2003.
+- [Minsky 1969] Minsky, M., Papert, S. *Perceptrons.* MIT Press, 1969.
+- [Murphy 2022] Murphy, K. P. *Probabilistic Machine Learning: An Introduction.* MIT Press, 2022.
+- [Pearl 1988] Pearl, J. *Probabilistic Reasoning in Intelligent Systems.* Morgan Kaufmann, 1988.
+- [Prince 2023] Prince, S. J. D. *Understanding Deep Learning.* MIT Press, 2023.
+- [Russell 2020] Russell, S., Norvig, P. *Artificial Intelligence: A Modern Approach*, 4th ed. Pearson, 2020.
+- [Strang 2019] Strang, G. *Linear Algebra and Learning from Data.* Wellesley-Cambridge Press, 2019.
+- [Sutton 2018] Sutton, R. S., Barto, A. G. *Reinforcement Learning: An Introduction*, 2nd ed. MIT Press, 2018.
+- [Zhang 2023] Zhang, A., Lipton, Z. C., Li, M., Smola, A. J. *Dive into Deep Learning.* Cambridge University Press, 2023.
+
+## E.2 역사적 논문과 학습의 기초 (1~6장)
+
+- [McCulloch 1943] McCulloch, W. S., Pitts, W. A Logical Calculus of the Ideas Immanent in Nervous Activity. *Bulletin of Mathematical Biophysics* 5, 1943.
+- [Shannon 1948] Shannon, C. E. A Mathematical Theory of Communication. *Bell System Technical Journal* 27, 1948.
+- [Turing 1950] Turing, A. M. Computing Machinery and Intelligence. *Mind* 59, 1950.
+- [Robbins 1951] Robbins, H., Monro, S. A Stochastic Approximation Method. *Annals of Mathematical Statistics* 22, 1951.
+- [Samuel 1959] Samuel, A. L. Some Studies in Machine Learning Using the Game of Checkers. *IBM Journal of R&D* 3, 1959.
+- [Kullback 1951] Kullback, S., Leibler, R. A. On Information and Sufficiency. *Annals of Mathematical Statistics* 22, 1951.
+- [Polyak 1964] Polyak, B. T. Some Methods of Speeding up the Convergence of Iteration Methods. *USSR Comp. Math. and Math. Physics* 4, 1964.
+- [Nesterov 1983] Nesterov, Y. A Method for Solving the Convex Programming Problem with Convergence Rate O(1/k²). *Soviet Mathematics Doklady* 27, 1983.
+- [Linnainmaa 1970] Linnainmaa, S. The Representation of the Cumulative Rounding Error of an Algorithm as a Taylor Expansion of the Local Rounding Errors. 석사논문, 헬싱키대학교, 1970.
+- [Baydin 2018] Baydin, A. G. 외. Automatic Differentiation in Machine Learning: a Survey. *JMLR* 18, 2018.
+- [Paszke 2019] Paszke, A. 외. PyTorch: An Imperative Style, High-Performance Deep Learning Library. NeurIPS 2019.
+- [Duchi 2011] Duchi, J., Hazan, E., Singer, Y. Adaptive Subgradient Methods for Online Learning and Stochastic Optimization. *JMLR* 12, 2011.
+- [Tieleman 2012] Tieleman, T., Hinton, G. Lecture 6.5 — RMSProp. COURSERA: Neural Networks for Machine Learning, 2012.
+- [Kingma 2014b] Kingma, D. P., Ba, J. Adam: A Method for Stochastic Optimization. ICLR 2015.
+- [Loshchilov 2017] Loshchilov, I., Hutter, F. Decoupled Weight Decay Regularization. ICLR 2019.
+- [Loshchilov 2016] Loshchilov, I., Hutter, F. SGDR: Stochastic Gradient Descent with Warm Restarts. ICLR 2017.
+- [Sutskever 2013] Sutskever, I., Martens, J., Dahl, G., Hinton, G. On the Importance of Initialization and Momentum in Deep Learning. ICML 2013.
+- [Gupta 2018] Gupta, V., Koren, T., Singer, Y. Shampoo: Preconditioned Stochastic Tensor Optimization. ICML 2018.
+- [Chen 2023b] Chen, X. 외. Symbolic Discovery of Optimization Algorithms (Lion). NeurIPS 2023.
+- [Defazio 2024] Defazio, A. 외. The Road Less Scheduled (Schedule-Free). NeurIPS 2024.
+- [Jordan 2024] Jordan, K. 외. Muon: An Optimizer for Hidden Layers in Neural Networks. 기술 블로그, 2024.
+- [Liu 2025] Liu, J. 외. Muon is Scalable for LLM Training. arXiv:2502.16982, 2025.
+- [Keskar 2016] Keskar, N. S. 외. On Large-Batch Training for Deep Learning: Generalization Gap and Sharp Minima. ICLR 2017.
+- [Goyal 2017] Goyal, P. 외. Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour. arXiv:1706.02677, 2017.
+- [Li 2018] Li, H. 외. Visualizing the Loss Landscape of Neural Nets. NeurIPS 2018.
+- [Srivastava 2014] Srivastava, N. 외. Dropout: A Simple Way to Prevent Neural Networks from Overfitting. *JMLR* 15, 2014.
+- [Zhang 2017] Zhang, C. 외. Understanding Deep Learning Requires Rethinking Generalization. ICLR 2017.
+- [Belkin 2019] Belkin, M. 외. Reconciling Modern Machine-Learning Practice and the Classical Bias–Variance Trade-off. *PNAS* 116, 2019.
+- [Nakkiran 2019] Nakkiran, P. 외. Deep Double Descent: Where Bigger Models and More Data Hurt. ICLR 2020.
+- [Power 2022] Power, A. 외. Grokking: Generalization Beyond Overfitting on Small Algorithmic Datasets. arXiv:2201.02177, 2022.
+- [Nanda 2023] Nanda, N. 외. Progress Measures for Grokking via Mechanistic Interpretability. ICLR 2023.
+- [Szegedy 2016] Szegedy, C. 외. Rethinking the Inception Architecture for Computer Vision (라벨 스무딩). CVPR 2016.
+- [Tibshirani 1996] Tibshirani, R. Regression Shrinkage and Selection via the Lasso. *JRSS B* 58, 1996.
+
+## E.3 고전 머신러닝 (7~12장)
+
+- [Rosenblatt 1958] Rosenblatt, F. The Perceptron: A Probabilistic Model for Information Storage and Organization in the Brain. *Psychological Review* 65, 1958.
+- [Widrow 1960] Widrow, B., Hoff, M. E. Adaptive Switching Circuits. IRE WESCON Convention Record, 1960.
+- [Cortes 1995] Cortes, C., Vapnik, V. Support-Vector Networks. *Machine Learning* 20, 1995.
+- [Boser 1992] Boser, B. E., Guyon, I., Vapnik, V. A Training Algorithm for Optimal Margin Classifiers. COLT 1992.
+- [Platt 1998] Platt, J. Sequential Minimal Optimization. Microsoft Research Tech. Report, 1998.
+- [Quinlan 1986] Quinlan, J. R. Induction of Decision Trees. *Machine Learning* 1, 1986.
+- [Breiman 1996] Breiman, L. Bagging Predictors. *Machine Learning* 24, 1996.
+- [Breiman 2001] Breiman, L. Random Forests. *Machine Learning* 45, 2001.
+- [Freund 1997] Freund, Y., Schapire, R. E. A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting. *JCSS* 55, 1997.
+- [Friedman 2001] Friedman, J. H. Greedy Function Approximation: A Gradient Boosting Machine. *Annals of Statistics* 29, 2001.
+- [Chen 2016] Chen, T., Guestrin, C. XGBoost: A Scalable Tree Boosting System. KDD 2016.
+- [Ke 2017] Ke, G. 외. LightGBM: A Highly Efficient Gradient Boosting Decision Tree. NeurIPS 2017.
+- [Prokhorenkova 2018] Prokhorenkova, L. 외. CatBoost: Unbiased Boosting with Categorical Features. NeurIPS 2018.
+- [Grinsztajn 2022] Grinsztajn, L. 외. Why Do Tree-Based Models Still Outperform Deep Learning on Tabular Data? NeurIPS 2022 Datasets and Benchmarks.
+- [Lloyd 1982] Lloyd, S. Least Squares Quantization in PCM. *IEEE Trans. Information Theory* 28, 1982.
+- [Arthur 2007] Arthur, D., Vassilvitskii, S. k-means++: The Advantages of Careful Seeding. SODA 2007.
+- [Pearson 1901] Pearson, K. On Lines and Planes of Closest Fit to Systems of Points in Space. *Philosophical Magazine* 2, 1901.
+- [Dempster 1977] Dempster, A. P., Laird, N. M., Rubin, D. B. Maximum Likelihood from Incomplete Data via the EM Algorithm. *JRSS B* 39, 1977.
+- [Ester 1996] Ester, M. 외. A Density-Based Algorithm for Discovering Clusters (DBSCAN). KDD 1996.
+- [vanderMaaten 2008] van der Maaten, L., Hinton, G. Visualizing Data using t-SNE. *JMLR* 9, 2008.
+- [McInnes 2018] McInnes, L., Healy, J., Melville, J. UMAP: Uniform Manifold Approximation and Projection for Dimension Reduction. arXiv:1802.03426, 2018.
+- [Rabiner 1989] Rabiner, L. R. A Tutorial on Hidden Markov Models and Selected Applications in Speech Recognition. *Proc. IEEE* 77, 1989.
+- [Blei 2003] Blei, D. M., Ng, A. Y., Jordan, M. I. Latent Dirichlet Allocation. *JMLR* 3, 2003.
+- [Blei 2017] Blei, D. M., Kucukelbir, A., McAuliffe, J. D. Variational Inference: A Review for Statisticians. *JASA* 112, 2017.
+- [Jordan 1999] Jordan, M. I. 외. An Introduction to Variational Methods for Graphical Models. *Machine Learning* 37, 1999.
+- [Hoffman 2014] Hoffman, M. D., Gelman, A. The No-U-Turn Sampler. *JMLR* 15, 2014.
+- [Rasmussen 2006] Rasmussen, C. E., Williams, C. K. I. *Gaussian Processes for Machine Learning.* MIT Press, 2006.
+- [Abril-Pla 2023] Abril-Pla, O. 외. PyMC: A Modern, and Comprehensive Probabilistic Programming Framework in Python. *PeerJ Computer Science* 9, 2023.
+- [Bellman 1957] Bellman, R. *Dynamic Programming.* Princeton University Press, 1957.
+- [Sutton 1988] Sutton, R. S. Learning to Predict by the Methods of Temporal Differences. *Machine Learning* 3, 1988.
+- [Watkins 1992] Watkins, C. J. C. H., Dayan, P. Q-Learning. *Machine Learning* 8, 1992.
+- [Williams 1992] Williams, R. J. Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning. *Machine Learning* 8, 1992.
+- [Sutton 1999] Sutton, R. S. 외. Policy Gradient Methods for Reinforcement Learning with Function Approximation. NeurIPS 1999.
+- [Tesauro 1995] Tesauro, G. Temporal Difference Learning and TD-Gammon. *Communications of the ACM* 38, 1995.
+- [Mnih 2015] Mnih, V. 외. Human-Level Control through Deep Reinforcement Learning. *Nature* 518, 2015.
+- [Mnih 2016] Mnih, V. 외. Asynchronous Methods for Deep Reinforcement Learning (A3C). ICML 2016.
+- [Schulman 2015] Schulman, J. 외. Trust Region Policy Optimization. ICML 2015.
+- [Schulman 2015b] Schulman, J. 외. High-Dimensional Continuous Control Using Generalized Advantage Estimation. ICLR 2016.
+- [Schulman 2017] Schulman, J. 외. Proximal Policy Optimization Algorithms. arXiv:1707.06347, 2017.
+- [Haarnoja 2018] Haarnoja, T. 외. Soft Actor-Critic. ICML 2018.
+- [Silver 2016] Silver, D. 외. Mastering the Game of Go with Deep Neural Networks and Tree Search. *Nature* 529, 2016.
+- [Silver 2017] Silver, D. 외. Mastering the Game of Go without Human Knowledge. *Nature* 550, 2017.
+- [Silver 2018] Silver, D. 외. A General Reinforcement Learning Algorithm that Masters Chess, Shogi, and Go through Self-Play. *Science* 362, 2018.
+- [Schrittwieser 2020] Schrittwieser, J. 외. Mastering Atari, Go, Chess and Shogi by Planning with a Learned Model (MuZero). *Nature* 588, 2020.
+- [Ng 2000] Ng, A. Y., Russell, S. Algorithms for Inverse Reinforcement Learning. ICML 2000.
+- [Brockman 2016] Brockman, G. 외. OpenAI Gym. arXiv:1606.01540, 2016.
+
+## E.4 딥러닝 시대 (13~18장)
+
+- [Hebb 1949] Hebb, D. O. *The Organization of Behavior.* Wiley, 1949.
+- [Werbos 1974] Werbos, P. J. Beyond Regression: New Tools for Prediction and Analysis in the Behavioral Sciences. 박사논문, 하버드대학교, 1974.
+- [Rumelhart 1986] Rumelhart, D. E., Hinton, G. E., Williams, R. J. Learning Representations by Back-Propagating Errors. *Nature* 323, 1986.
+- [Cybenko 1989] Cybenko, G. Approximation by Superpositions of a Sigmoidal Function. *Math. of Control, Signals and Systems* 2, 1989.
+- [Hornik 1989] Hornik, K., Stinchcombe, M., White, H. Multilayer Feedforward Networks are Universal Approximators. *Neural Networks* 2, 1989.
+- [Hopfield 1982] Hopfield, J. J. Neural Networks and Physical Systems with Emergent Collective Computational Abilities. *PNAS* 79, 1982.
+- [Ackley 1985] Ackley, D. H., Hinton, G. E., Sejnowski, T. J. A Learning Algorithm for Boltzmann Machines. *Cognitive Science* 9, 1985.
+- [Hinton 2006] Hinton, G. E., Osindero, S., Teh, Y.-W. A Fast Learning Algorithm for Deep Belief Nets. *Neural Computation* 18, 2006.
+- [Hinton 2006b] Hinton, G. E., Salakhutdinov, R. R. Reducing the Dimensionality of Data with Neural Networks. *Science* 313, 2006.
+- [Fukushima 1980] Fukushima, K. Neocognitron. *Biological Cybernetics* 36, 1980.
+- [LeCun 1989] LeCun, Y. 외. Backpropagation Applied to Handwritten Zip Code Recognition. *Neural Computation* 1, 1989.
+- [LeCun 1998] LeCun, Y., Bottou, L., Bengio, Y., Haffner, P. Gradient-Based Learning Applied to Document Recognition. *Proc. IEEE* 86, 1998.
+- [Deng 2009] Deng, J. 외. ImageNet: A Large-Scale Hierarchical Image Database. CVPR 2009.
+- [Krizhevsky 2009] Krizhevsky, A. Learning Multiple Layers of Features from Tiny Images (CIFAR). Tech. Report, 2009.
+- [Krizhevsky 2012] Krizhevsky, A., Sutskever, I., Hinton, G. E. ImageNet Classification with Deep Convolutional Neural Networks. NeurIPS 2012.
+- [Simonyan 2014] Simonyan, K., Zisserman, A. Very Deep Convolutional Networks for Large-Scale Image Recognition. ICLR 2015.
+- [Szegedy 2014] Szegedy, C. 외. Going Deeper with Convolutions. CVPR 2015.
+- [He 2015] He, K. 외. Deep Residual Learning for Image Recognition. CVPR 2016.
+- [He 2015b] He, K. 외. Delving Deep into Rectifiers (He 초기화). ICCV 2015.
+- [Huang 2016] Huang, G. 외. Densely Connected Convolutional Networks. CVPR 2017.
+- [Howard 2017] Howard, A. G. 외. MobileNets. arXiv:1704.04861, 2017.
+- [Tan 2019] Tan, M., Le, Q. V. EfficientNet: Rethinking Model Scaling for CNNs. ICML 2019.
+- [Liu 2022] Liu, Z. 외. A ConvNet for the 2020s (ConvNeXt). CVPR 2022.
+- [Ronneberger 2015] Ronneberger, O., Fischer, P., Brox, T. U-Net. MICCAI 2015.
+- [Ren 2015] Ren, S. 외. Faster R-CNN. NeurIPS 2015.
+- [Redmon 2016] Redmon, J. 외. You Only Look Once. CVPR 2016.
+- [Long 2015] Long, J., Shelhamer, E., Darrell, T. Fully Convolutional Networks for Semantic Segmentation. CVPR 2015.
+- [Elman 1990] Elman, J. L. Finding Structure in Time. *Cognitive Science* 14, 1990.
+- [Bengio 1994] Bengio, Y., Simard, P., Frasconi, P. Learning Long-Term Dependencies with Gradient Descent is Difficult. *IEEE Trans. Neural Networks* 5, 1994.
+- [Hochreiter 1997] Hochreiter, S., Schmidhuber, J. Long Short-Term Memory. *Neural Computation* 9, 1997.
+- [Gers 2000] Gers, F. A., Schmidhuber, J., Cummins, F. Learning to Forget: Continual Prediction with LSTM. *Neural Computation* 12, 2000.
+- [Cho 2014] Cho, K. 외. Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation. EMNLP 2014.
+- [Sutskever 2014] Sutskever, I., Vinyals, O., Le, Q. V. Sequence to Sequence Learning with Neural Networks. NeurIPS 2014.
+- [Pascanu 2013] Pascanu, R., Mikolov, T., Bengio, Y. On the Difficulty of Training Recurrent Neural Networks. ICML 2013.
+- [Graves 2013] Graves, A. Generating Sequences With Recurrent Neural Networks. arXiv:1308.0850, 2013.
+- [Karpathy 2015] Karpathy, A. The Unreasonable Effectiveness of Recurrent Neural Networks. 블로그, 2015.
+- [Bengio 2003] Bengio, Y. 외. A Neural Probabilistic Language Model. *JMLR* 3, 2003.
+- [Mikolov 2013] Mikolov, T. 외. Efficient Estimation of Word Representations in Vector Space. arXiv:1301.3781, 2013.
+- [Mikolov 2013b] Mikolov, T. 외. Distributed Representations of Words and Phrases and their Compositionality. NeurIPS 2013.
+- [Pennington 2014] Pennington, J., Socher, R., Manning, C. D. GloVe: Global Vectors for Word Representation. EMNLP 2014.
+- [Bojanowski 2017] Bojanowski, P. 외. Enriching Word Vectors with Subword Information. *TACL* 5, 2017.
+- [Peters 2018] Peters, M. E. 외. Deep Contextualized Word Representations (ELMo). NAACL 2018.
+- [Oord 2018] van den Oord, A., Li, Y., Vinyals, O. Representation Learning with Contrastive Predictive Coding. arXiv:1807.03748, 2018.
+- [Chen 2020] Chen, T. 외. A Simple Framework for Contrastive Learning of Visual Representations (SimCLR). ICML 2020.
+- [He 2020] He, K. 외. Momentum Contrast for Unsupervised Visual Representation Learning (MoCo). CVPR 2020.
+- [Grill 2020] Grill, J.-B. 외. Bootstrap Your Own Latent (BYOL). NeurIPS 2020.
+- [Reimers 2019] Reimers, N., Gurevych, I. Sentence-BERT. EMNLP 2019.
+- [Glorot 2010] Glorot, X., Bengio, Y. Understanding the Difficulty of Training Deep Feedforward Neural Networks. AISTATS 2010.
+- [Glorot 2011] Glorot, X., Bordes, A., Bengio, Y. Deep Sparse Rectifier Neural Networks. AISTATS 2011.
+- [Nair 2010] Nair, V., Hinton, G. E. Rectified Linear Units Improve Restricted Boltzmann Machines. ICML 2010.
+- [Hendrycks 2016] Hendrycks, D., Gimpel, K. Gaussian Error Linear Units (GELUs). arXiv:1606.08415, 2016.
+- [Ramachandran 2017] Ramachandran, P., Zoph, B., Le, Q. V. Searching for Activation Functions (Swish). arXiv:1710.05941, 2017.
+- [Ioffe 2015] Ioffe, S., Szegedy, C. Batch Normalization. ICML 2015.
+- [Ba 2016] Ba, J. L., Kiros, J. R., Hinton, G. E. Layer Normalization. arXiv:1607.06450, 2016.
+- [Wu 2018] Wu, Y., He, K. Group Normalization. ECCV 2018.
+- [Zhang 2019] Zhang, B., Sennrich, R. Root Mean Square Layer Normalization. NeurIPS 2019.
+- [Santurkar 2018] Santurkar, S. 외. How Does Batch Normalization Help Optimization? NeurIPS 2018.
+- [Huang 2016b] Huang, G. 외. Deep Networks with Stochastic Depth. ECCV 2016.
+- [Kingma 2013] Kingma, D. P., Welling, M. Auto-Encoding Variational Bayes. ICLR 2014.
+- [Rezende 2014] Rezende, D. J., Mohamed, S., Wierstra, D. Stochastic Backpropagation and Approximate Inference in Deep Generative Models. ICML 2014.
+- [Goodfellow 2014] Goodfellow, I. 외. Generative Adversarial Nets. NeurIPS 2014.
+- [Radford 2015] Radford, A., Metz, L., Chintala, S. Unsupervised Representation Learning with Deep Convolutional GANs (DCGAN). ICLR 2016.
+- [Arjovsky 2017] Arjovsky, M., Chintala, S., Bottou, L. Wasserstein GAN. ICML 2017.
+- [Gulrajani 2017] Gulrajani, I. 외. Improved Training of Wasserstein GANs. NeurIPS 2017.
+- [Karras 2018] Karras, T., Laine, S., Aila, T. A Style-Based Generator Architecture for GANs (StyleGAN). CVPR 2019.
+- [Heusel 2017] Heusel, M. 외. GANs Trained by a Two Time-Scale Update Rule Converge to a Local Nash Equilibrium (FID). NeurIPS 2017.
+- [Dinh 2016] Dinh, L., Sohl-Dickstein, J., Bengio, S. Density Estimation using Real NVP. ICLR 2017.
+- [Kingma 2018] Kingma, D. P., Dhariwal, P. Glow: Generative Flow with Invertible 1x1 Convolutions. NeurIPS 2018.
+- [Rezende 2015] Rezende, D. J., Mohamed, S. Variational Inference with Normalizing Flows. ICML 2015.
+- [vandenOord 2017] van den Oord, A., Vinyals, O., Kavukcuoglu, K. Neural Discrete Representation Learning (VQ-VAE). NeurIPS 2017.
+
+## E.5 트랜스포머 (19~27장)
+
+- [Bahdanau 2014] Bahdanau, D., Cho, K., Bengio, Y. Neural Machine Translation by Jointly Learning to Align and Translate. ICLR 2015.
+- [Luong 2015] Luong, M.-T., Pham, H., Manning, C. D. Effective Approaches to Attention-based Neural Machine Translation. EMNLP 2015.
+- [Xu 2015] Xu, K. 외. Show, Attend and Tell. ICML 2015.
+- [Wu 2016] Wu, Y. 외. Google's Neural Machine Translation System. arXiv:1609.08144, 2016.
+- [Vaswani 2017] Vaswani, A. 외. Attention Is All You Need. NeurIPS 2017.
+- [Shaw 2018] Shaw, P., Uszkoreit, J., Vaswani, A. Self-Attention with Relative Position Representations. NAACL 2018.
+- [Su 2021] Su, J. 외. RoFormer: Enhanced Transformer with Rotary Position Embedding. arXiv:2104.09864, 2021.
+- [Press 2021] Press, O., Smith, N. A., Lewis, M. Train Short, Test Long: Attention with Linear Biases (ALiBi). ICLR 2022.
+- [Chen 2023] Chen, S. 외. Extending Context Window of Large Language Models via Positional Interpolation. arXiv:2306.15595, 2023.
+- [Peng 2023] Peng, B. 외. YaRN: Efficient Context Window Extension of Large Language Models. ICLR 2024.
+- [Kazemnejad 2023] Kazemnejad, A. 외. The Impact of Positional Encoding on Length Generalization in Transformers. NeurIPS 2023.
+- [Shazeer 2020] Shazeer, N. GLU Variants Improve Transformer. arXiv:2002.05202, 2020.
+- [Xiong 2020] Xiong, R. 외. On Layer Normalization in the Transformer Architecture. ICML 2020.
+- [Elhage 2021] Elhage, N. 외. A Mathematical Framework for Transformer Circuits. Transformer Circuits Thread, 2021.
+- [Devlin 2018] Devlin, J. 외. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. NAACL 2019.
+- [Liu 2019] Liu, Y. 외. RoBERTa: A Robustly Optimized BERT Pretraining Approach. arXiv:1907.11692, 2019.
+- [Clark 2020] Clark, K. 외. ELECTRA. ICLR 2020.
+- [Lewis 2019] Lewis, M. 외. BART. ACL 2020.
+- [Raffel 2019] Raffel, C. 외. Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5). *JMLR* 21, 2020.
+- [Radford 2018] Radford, A. 외. Improving Language Understanding by Generative Pre-Training. OpenAI, 2018.
+- [Radford 2019] Radford, A. 외. Language Models are Unsupervised Multitask Learners. OpenAI, 2019.
+- [Holtzman 2019] Holtzman, A. 외. The Curious Case of Neural Text Degeneration (nucleus sampling). ICLR 2020.
+- [Press 2016] Press, O., Wolf, L. Using the Output Embedding to Improve Language Models. EACL 2017.
+- [Karpathy 2022] Karpathy, A. nanoGPT. GitHub 저장소, 2022.
+- [Child 2019] Child, R. 외. Generating Long Sequences with Sparse Transformers. arXiv:1904.10509, 2019.
+- [Beltagy 2020] Beltagy, I., Peters, M. E., Cohan, A. Longformer. arXiv:2004.05150, 2020.
+- [Zaheer 2020] Zaheer, M. 외. Big Bird: Transformers for Longer Sequences. NeurIPS 2020.
+- [Katharopoulos 2020] Katharopoulos, A. 외. Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention. ICML 2020.
+- [Choromanski 2020] Choromanski, K. 외. Rethinking Attention with Performers. ICLR 2021.
+- [Tay 2020] Tay, Y. 외. Efficient Transformers: A Survey. *ACM Computing Surveys* 55, 2022.
+- [Shazeer 2019] Shazeer, N. Fast Transformer Decoding: One Write-Head is All You Need (MQA). arXiv:1911.02150, 2019.
+- [Ainslie 2023] Ainslie, J. 외. GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints. EMNLP 2023.
+- [Dao 2022] Dao, T. 외. FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness. NeurIPS 2022.
+- [Dao 2023] Dao, T. FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning. ICLR 2024.
+- [Shah 2024] Shah, J. 외. FlashAttention-3: Fast and Accurate Attention with Asynchrony and Low-precision. NeurIPS 2024.
+- [Milakov 2018] Milakov, M., Gimelshein, N. Online Normalizer Calculation for Softmax. arXiv:1805.02867, 2018.
+- [Rabe 2021] Rabe, M. N., Staats, C. Self-attention Does Not Need O(n²) Memory. arXiv:2112.05682, 2021.
+- [Liu 2023b] Liu, H., Zaharia, M., Abbeel, P. Ring Attention with Blockwise Transformers for Near-Infinite Context. ICLR 2024.
+- [Xiao 2023] Xiao, G. 외. Efficient Streaming Language Models with Attention Sinks. ICLR 2024.
+- [Jacobs 1991] Jacobs, R. A., Jordan, M. I., Nowlan, S. J., Hinton, G. E. Adaptive Mixtures of Local Experts. *Neural Computation* 3, 1991.
+- [Shazeer 2017] Shazeer, N. 외. Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer. ICLR 2017.
+- [Lepikhin 2020] Lepikhin, D. 외. GShard. ICLR 2021.
+- [Fedus 2021] Fedus, W., Zoph, B., Shazeer, N. Switch Transformers. *JMLR* 23, 2022.
+- [Zoph 2022] Zoph, B. 외. ST-MoE: Designing Stable and Transferable Sparse Expert Models. arXiv:2202.08906, 2022.
+- [Zhou 2022] Zhou, Y. 외. Mixture-of-Experts with Expert Choice Routing. NeurIPS 2022.
+- [Jiang 2024] Jiang, A. Q. 외. Mixtral of Experts. arXiv:2401.04088, 2024.
+- [Dai 2024] Dai, D. 외. DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models. ACL 2024.
+- [Wang 2024b] Wang, L. 외. Auxiliary-Loss-Free Load Balancing Strategy for Mixture-of-Experts. arXiv:2408.15664, 2024.
+- [Gu 2021] Gu, A., Goel, K., Ré, C. Efficiently Modeling Long Sequences with Structured State Spaces (S4). ICLR 2022.
+- [Gu 2023] Gu, A., Dao, T. Mamba: Linear-Time Sequence Modeling with Selective State Spaces. arXiv:2312.00752, 2023.
+- [Dao 2024] Dao, T., Gu, A. Transformers are SSMs (Mamba-2). ICML 2024.
+- [Peng 2023b] Peng, B. 외. RWKV: Reinventing RNNs for the Transformer Era. Findings of EMNLP 2023.
+- [Sun 2023] Sun, Y. 외. Retentive Network: A Successor to Transformer for Large Language Models. arXiv:2307.08621, 2023.
+- [Poli 2023] Poli, M. 외. Hyena Hierarchy: Towards Larger Convolutional Language Models. ICML 2023.
+- [Lieber 2024] Lieber, O. 외. Jamba: A Hybrid Transformer-Mamba Language Model. arXiv:2403.19887, 2024.
+- [Yang 2023] Yang, S. 외. Gated Linear Attention Transformers with Hardware-Efficient Training. ICML 2024.
+- [Austin 2021] Austin, J. 외. Structured Denoising Diffusion Models in Discrete State-Spaces (D3PM). NeurIPS 2021.
+- [Sahoo 2024] Sahoo, S. S. 외. Simple and Effective Masked Diffusion Language Models. NeurIPS 2024.
+- [Nie 2025] Nie, S. 외. Large Language Diffusion Models (LLaDA). arXiv:2502.09992, 2025.
+
+## E.6 사전학습: 데이터·토크나이저·스케일링·인프라·평가 (28~35장)
+
+- [Gao 2020] Gao, L. 외. The Pile: An 800GB Dataset of Diverse Text for Language Modeling. arXiv:2101.00027, 2020.
+- [Broder 1997] Broder, A. Z. On the Resemblance and Containment of Documents. Compression and Complexity of Sequences, 1997.
+- [Indyk 1998] Indyk, P., Motwani, R. Approximate Nearest Neighbors: Towards Removing the Curse of Dimensionality (LSH). STOC 1998.
+- [Lee 2021] Lee, K. 외. Deduplicating Training Data Makes Language Models Better. ACL 2022.
+- [Wenzek 2019] Wenzek, G. 외. CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data. LREC 2020.
+- [Penedo 2023] Penedo, G. 외. The RefinedWeb Dataset for Falcon LLM. NeurIPS 2023 Datasets and Benchmarks.
+- [Penedo 2024] Penedo, G. 외. The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale. NeurIPS 2024 Datasets and Benchmarks.
+- [Soldaini 2024] Soldaini, L. 외. Dolma: an Open Corpus of Three Trillion Tokens. ACL 2024.
+- [Li 2024] Li, J. 외. DataComp-LM: In Search of the Next Generation of Training Sets for Language Models. NeurIPS 2024.
+- [Gunasekar 2023] Gunasekar, S. 외. Textbooks Are All You Need (phi-1). arXiv:2306.11644, 2023.
+- [Shumailov 2024] Shumailov, I. 외. AI Models Collapse When Trained on Recursively Generated Data. *Nature* 631, 2024.
+- [Longpre 2023] Longpre, S. 외. A Pretrainer's Guide to Training Data. NAACL 2024.
+- [Xie 2023] Xie, S. M. 외. DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining. NeurIPS 2023.
+- [Gage 1994] Gage, P. A New Algorithm for Data Compression. *C Users Journal* 12, 1994.
+- [Sennrich 2015] Sennrich, R., Haddow, B., Birch, A. Neural Machine Translation of Rare Words with Subword Units. ACL 2016.
+- [Schuster 2012] Schuster, M., Nakajima, K. Japanese and Korean Voice Search (WordPiece). ICASSP 2012.
+- [Kudo 2018] Kudo, T. Subword Regularization (Unigram LM). ACL 2018.
+- [Kudo 2018b] Kudo, T., Richardson, J. SentencePiece. EMNLP 2018 Demo.
+- [Xue 2021] Xue, L. 외. ByT5: Towards a Token-Free Future with Pre-trained Byte-to-Byte Models. *TACL* 10, 2022.
+- [Rust 2021] Rust, P. 외. How Good is Your Tokenizer? On the Monolingual Performance of Multilingual Language Models. ACL 2021.
+- [Petrov 2023] Petrov, A. 외. Language Model Tokenizers Introduce Unfairness Between Languages. NeurIPS 2023.
+- [Pagnoni 2024] Pagnoni, A. 외. Byte Latent Transformer: Patches Scale Better Than Tokens. arXiv:2412.09871, 2024.
+- [Hestness 2017] Hestness, J. 외. Deep Learning Scaling is Predictable, Empirically. arXiv:1712.00409, 2017.
+- [Kaplan 2020] Kaplan, J. 외. Scaling Laws for Neural Language Models. arXiv:2001.08361, 2020.
+- [Henighan 2020] Henighan, T. 외. Scaling Laws for Autoregressive Generative Modeling. arXiv:2010.14701, 2020.
+- [Hoffmann 2022] Hoffmann, J. 외. Training Compute-Optimal Large Language Models. NeurIPS 2022.
+- [Wei 2022b] Wei, J. 외. Emergent Abilities of Large Language Models. *TMLR*, 2022.
+- [Schaeffer 2023] Schaeffer, R., Miranda, B., Koyejo, S. Are Emergent Abilities of Large Language Models a Mirage? NeurIPS 2023.
+- [Muennighoff 2023] Muennighoff, N. 외. Scaling Data-Constrained Language Models. NeurIPS 2023.
+- [Sardana 2023] Sardana, N., Frankle, J. Beyond Chinchilla-Optimal: Accounting for Inference in Language Model Scaling Laws. ICML 2024.
+- [Besiroglu 2024] Besiroglu, T. 외. Chinchilla Scaling: A Replication Attempt. arXiv:2404.10102, 2024.
+- [Snell 2024] Snell, C. 외. Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters. arXiv:2408.03314, 2024.
+- [Li 2020] Li, S. 외. PyTorch Distributed: Experiences on Accelerating Data Parallel Training. VLDB 2020.
+- [Rajbhandari 2020] Rajbhandari, S. 외. ZeRO: Memory Optimizations Toward Training Trillion Parameter Models. SC20.
+- [Zhao 2023] Zhao, Y. 외. PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel. VLDB 2023.
+- [Shoeybi 2019] Shoeybi, M. 외. Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism. arXiv:1909.08053, 2019.
+- [Narayanan 2021] Narayanan, D. 외. Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM. SC21.
+- [Huang 2019] Huang, Y. 외. GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism. NeurIPS 2019.
+- [Narayanan 2019] Narayanan, D. 외. PipeDream: Generalized Pipeline Parallelism for DNN Training. SOSP 2019.
+- [Korthikanti 2022] Korthikanti, V. 외. Reducing Activation Recomputation in Large Transformer Models. MLSys 2023.
+- [Jacobs 2023] Jacobs, S. A. 외. DeepSpeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models. arXiv:2309.14509, 2023.
+- [Chen 2016b] Chen, T. 외. Training Deep Nets with Sublinear Memory Cost. arXiv:1604.06174, 2016.
+- [Micikevicius 2017] Micikevicius, P. 외. Mixed Precision Training. ICLR 2018.
+- [Kalamkar 2019] Kalamkar, D. 외. A Study of BFLOAT16 for Deep Learning Training. arXiv:1905.12322, 2019.
+- [Micikevicius 2022] Micikevicius, P. 외. FP8 Formats for Deep Learning. arXiv:2209.05433, 2022.
+- [Rouhani 2023] Rouhani, B. D. 외. Microscaling Data Formats for Deep Learning. arXiv:2310.10537, 2023.
+- [Wortsman 2023] Wortsman, M. 외. Small-scale Proxies for Large-scale Transformer Training Instabilities. ICLR 2024.
+- [Jouppi 2017] Jouppi, N. P. 외. In-Datacenter Performance Analysis of a Tensor Processing Unit. ISCA 2017.
+- [Jouppi 2023] Jouppi, N. P. 외. TPU v4: An Optically Reconfigurable Supercomputer for Machine Learning. ISCA 2023.
+- [Chowdhery 2022] Chowdhery, A. 외. PaLM: Scaling Language Modeling with Pathways. *JMLR* 24, 2023.
+- [Zhang 2022] Zhang, S. 외. OPT: Open Pre-trained Transformer Language Models. arXiv:2205.01068, 2022.
+- [Patterson 2021] Patterson, D. 외. Carbon Emissions and Large Neural Network Training. arXiv:2104.10350, 2021.
+- [Yang 2022] Yang, G. 외. Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer (μP). arXiv:2203.03466, 2022.
+- [McCandlish 2018] McCandlish, S. 외. An Empirical Model of Large-Batch Training. arXiv:1812.06162, 2018.
+- [Bengio 2009] Bengio, Y. 외. Curriculum Learning. ICML 2009.
+- [Hu 2024] Hu, S. 외. MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies (WSD). arXiv:2404.06395, 2024.
+- [Hagele 2024] Hägele, A. 외. Scaling Laws and Compute-Optimal Training Beyond Fixed Training Durations. NeurIPS 2024.
+- [Fu 2024] Fu, Y. 외. Data Engineering for Scaling Language Models to 128K Context. ICML 2024.
+- [Hendrycks 2020] Hendrycks, D. 외. Measuring Massive Multitask Language Understanding (MMLU). ICLR 2021.
+- [Rein 2023] Rein, D. 외. GPQA: A Graduate-Level Google-Proof Q&A Benchmark. COLM 2024.
+- [Jimenez 2023] Jimenez, C. E. 외. SWE-bench: Can Language Models Resolve Real-World GitHub Issues? ICLR 2024.
+- [Phan 2025] Phan, L. 외. Humanity's Last Exam. arXiv:2501.14249, 2025.
+- [Chen 2021] Chen, M. 외. Evaluating Large Language Models Trained on Code (Codex, HumanEval). arXiv:2107.03374, 2021.
+- [Cobbe 2021] Cobbe, K. 외. Training Verifiers to Solve Math Word Problems (GSM8K). arXiv:2110.14168, 2021.
+- [Hendrycks 2021] Hendrycks, D. 외. Measuring Mathematical Problem Solving with the MATH Dataset. NeurIPS 2021.
+- [Zellers 2019] Zellers, R. 외. HellaSwag: Can a Machine Really Finish Your Sentence? ACL 2019.
+- [Srivastava 2022] Srivastava, A. 외. Beyond the Imitation Game (BIG-bench). *TMLR*, 2023.
+- [Liang 2022] Liang, P. 외. Holistic Evaluation of Language Models (HELM). *TMLR*, 2023.
+- [Zheng 2023] Zheng, L. 외. Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena. NeurIPS 2023.
+- [Chiang 2024] Chiang, W.-L. 외. Chatbot Arena: An Open Platform for Evaluating LLMs by Human Preference. ICML 2024.
+- [Chollet 2019] Chollet, F. On the Measure of Intelligence (ARC). arXiv:1911.01547, 2019.
+- [Son 2024] Son, G. 외. KMMLU: Measuring Massive Multitask Language Understanding in Korean. NAACL 2025.
+- [Kim 2022] Kim, D. 외. KoBEST: Korean Balanced Evaluation of Significant Tasks. COLING 2022.
+- [Sainz 2023] Sainz, O. 외. NLP Evaluation in Trouble: On the Need to Measure LLM Data Contamination for Each Benchmark. Findings of EMNLP 2023.
+- [Gao 2021] Gao, L. 외. A Framework for Few-shot Language Model Evaluation (lm-evaluation-harness). Zenodo, 2021.
+- [Kamradt 2023] Kamradt, G. Needle In A Haystack — Pressure Testing LLMs. GitHub, 2023.
+- [Hsieh 2024] Hsieh, C.-P. 외. RULER: What's the Real Context Size of Your Long-Context Language Models? COLM 2024.
+
+## E.7 사후학습·정렬·추론·효율화 (36~43장)
+
+- [Wei 2021] Wei, J. 외. Finetuned Language Models Are Zero-Shot Learners (FLAN). ICLR 2022.
+- [Sanh 2021] Sanh, V. 외. Multitask Prompted Training Enables Zero-Shot Task Generalization (T0). ICLR 2022.
+- [Chung 2022] Chung, H. W. 외. Scaling Instruction-Finetuned Language Models. *JMLR* 25, 2024.
+- [Wang 2022] Wang, Y. 외. Self-Instruct: Aligning Language Models with Self-Generated Instructions. ACL 2023.
+- [Taori 2023] Taori, R. 외. Stanford Alpaca: An Instruction-following LLaMA Model. GitHub, 2023.
+- [Zhou 2023] Zhou, C. 외. LIMA: Less Is More for Alignment. NeurIPS 2023.
+- [Ouyang 2022] Ouyang, L. 외. Training Language Models to Follow Instructions with Human Feedback. NeurIPS 2022.
+- [Kirkpatrick 2017] Kirkpatrick, J. 외. Overcoming Catastrophic Forgetting in Neural Networks (EWC). *PNAS* 114, 2017.
+- [Houlsby 2019] Houlsby, N. 외. Parameter-Efficient Transfer Learning for NLP. ICML 2019.
+- [Li 2021] Li, X. L., Liang, P. Prefix-Tuning: Optimizing Continuous Prompts for Generation. ACL 2021.
+- [Lester 2021] Lester, B., Al-Rfou, R., Constant, N. The Power of Scale for Parameter-Efficient Prompt Tuning. EMNLP 2021.
+- [Aghajanyan 2020] Aghajanyan, A. 외. Intrinsic Dimensionality Explains the Effectiveness of Language Model Fine-Tuning. ACL 2021.
+- [Hu 2021] Hu, E. J. 외. LoRA: Low-Rank Adaptation of Large Language Models. ICLR 2022.
+- [Dettmers 2023] Dettmers, T. 외. QLoRA: Efficient Finetuning of Quantized LLMs. NeurIPS 2023.
+- [Liu 2024] Liu, S.-Y. 외. DoRA: Weight-Decomposed Low-Rank Adaptation. ICML 2024.
+- [Hayou 2024] Hayou, S., Ghosh, N., Yu, B. LoRA+: Efficient Low Rank Adaptation of Large Models. ICML 2024.
+- [Kalajdzievski 2023] Kalajdzievski, D. A Rank Stabilization Scaling Factor for Fine-Tuning with LoRA. arXiv:2312.03732, 2023.
+- [Biderman 2024] Biderman, D. 외. LoRA Learns Less and Forgets Less. *TMLR*, 2024.
+- [Sheng 2023] Sheng, Y. 외. S-LoRA: Serving Thousands of Concurrent LoRA Adapters. MLSys 2024.
+- [Ilharco 2022] Ilharco, G. 외. Editing Models with Task Arithmetic. ICLR 2023.
+- [Wortsman 2022] Wortsman, M. 외. Model Soups. ICML 2022.
+- [Yadav 2023] Yadav, P. 외. TIES-Merging: Resolving Interference When Merging Models. NeurIPS 2023.
+- [Christiano 2017] Christiano, P. F. 외. Deep Reinforcement Learning from Human Preferences. NeurIPS 2017.
+- [Ziegler 2019] Ziegler, D. M. 외. Fine-Tuning Language Models from Human Preferences. arXiv:1909.08593, 2019.
+- [Stiennon 2020] Stiennon, N. 외. Learning to Summarize from Human Feedback. NeurIPS 2020.
+- [Bradley 1952] Bradley, R. A., Terry, M. E. Rank Analysis of Incomplete Block Designs. *Biometrika* 39, 1952.
+- [Bai 2022] Bai, Y. 외. Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback. arXiv:2204.05862, 2022.
+- [Askell 2021] Askell, A. 외. A General Language Assistant as a Laboratory for Alignment. arXiv:2112.00861, 2021.
+- [Gao 2022] Gao, L., Schulman, J., Hilton, J. Scaling Laws for Reward Model Overoptimization. ICML 2023.
+- [Casper 2023] Casper, S. 외. Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback. *TMLR*, 2023.
+- [Rafailov 2023] Rafailov, R. 외. Direct Preference Optimization: Your Language Model is Secretly a Reward Model. NeurIPS 2023.
+- [Azar 2023] Azar, M. G. 외. A General Theoretical Paradigm to Understand Learning from Human Preferences (IPO). AISTATS 2024.
+- [Ethayarajh 2024] Ethayarajh, K. 외. KTO: Model Alignment as Prospect Theoretic Optimization. ICML 2024.
+- [Hong 2024] Hong, J., Lee, N., Thorne, J. ORPO: Monolithic Preference Optimization without Reference Model. EMNLP 2024.
+- [Meng 2024b] Meng, Y., Xia, M., Chen, D. SimPO: Simple Preference Optimization with a Reference-Free Reward. NeurIPS 2024.
+- [Tunstall 2023] Tunstall, L. 외. Zephyr: Direct Distillation of LM Alignment. arXiv:2310.16944, 2023.
+- [Bai 2022b] Bai, Y. 외. Constitutional AI: Harmlessness from AI Feedback. arXiv:2212.08073, 2022.
+- [Lee 2023] Lee, H. 외. RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback. ICML 2024.
+- [Madaan 2023] Madaan, A. 외. Self-Refine: Iterative Refinement with Self-Feedback. NeurIPS 2023.
+- [Saunders 2022] Saunders, W. 외. Self-critiquing Models for Assisting Human Evaluators. arXiv:2206.05802, 2022.
+- [Yuan 2024] Yuan, W. 외. Self-Rewarding Language Models. ICML 2024.
+- [Wei 2022] Wei, J. 외. Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. NeurIPS 2022.
+- [Kojima 2022] Kojima, T. 외. Large Language Models are Zero-Shot Reasoners. NeurIPS 2022.
+- [Wang 2022b] Wang, X. 외. Self-Consistency Improves Chain of Thought Reasoning in Language Models. ICLR 2023.
+- [Yao 2023] Yao, S. 외. Tree of Thoughts: Deliberate Problem Solving with Large Language Models. NeurIPS 2023.
+- [Zelikman 2022] Zelikman, E. 외. STaR: Bootstrapping Reasoning With Reasoning. NeurIPS 2022.
+- [Uesato 2022] Uesato, J. 외. Solving Math Word Problems with Process- and Outcome-Based Feedback. arXiv:2211.14275, 2022.
+- [Lightman 2023] Lightman, H. 외. Let's Verify Step by Step. ICLR 2024.
+- [Shao 2024] Shao, Z. 외. DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models (GRPO). arXiv:2402.03300, 2024.
+- [Lambert 2024] Lambert, N. 외. Tülu 3: Pushing Frontiers in Open Language Model Post-Training (RLVR). arXiv:2411.15124, 2024.
+- [OpenAI 2024c] OpenAI. Learning to Reason with LLMs (o1). 공식 블로그, 2024.9.
+- [DeepSeek-AI 2025] DeepSeek-AI. DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning. arXiv:2501.12948, 2025.
+- [Kimi 2025] Kimi Team. Kimi k1.5: Scaling Reinforcement Learning with LLMs. arXiv:2501.12599, 2025.
+- [Yu 2025] Yu, Q. 외. DAPO: An Open-Source LLM Reinforcement Learning System at Scale. arXiv:2503.14476, 2025.
+- [Muennighoff 2025] Muennighoff, N. 외. s1: Simple Test-Time Scaling. arXiv:2501.19393, 2025.
+- [Hinton 2015] Hinton, G., Vinyals, O., Dean, J. Distilling the Knowledge in a Neural Network. arXiv:1503.02531, 2015.
+- [Sanh 2019] Sanh, V. 외. DistilBERT. arXiv:1910.01108, 2019.
+- [Jacob 2018] Jacob, B. 외. Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference. CVPR 2018.
+- [Dettmers 2022] Dettmers, T. 외. LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale. NeurIPS 2022.
+- [Frantar 2022] Frantar, E. 외. GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers. ICLR 2023.
+- [Xiao 2022] Xiao, G. 외. SmoothQuant. ICML 2023.
+- [Lin 2023] Lin, J. 외. AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration. MLSys 2024.
+- [Ma 2024] Ma, S. 외. The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits. arXiv:2402.17764, 2024.
+- [LeCun 1989b] LeCun, Y., Denker, J., Solla, S. Optimal Brain Damage. NeurIPS 1989.
+- [Han 2015] Han, S. 외. Learning both Weights and Connections for Efficient Neural Networks. NeurIPS 2015.
+- [Frankle 2018] Frankle, J., Carbin, M. The Lottery Ticket Hypothesis. ICLR 2019.
+- [Frantar 2023] Frantar, E., Alistarh, D. SparseGPT. ICML 2023.
+- [Sun 2023b] Sun, M. 외. A Simple and Effective Pruning Approach for Large Language Models (Wanda). ICLR 2024.
+- [Leviathan 2022] Leviathan, Y., Kalman, M., Matias, Y. Fast Inference from Transformers via Speculative Decoding. ICML 2023.
+- [Chen 2023c] Chen, C. 외. Accelerating Large Language Model Decoding with Speculative Sampling. arXiv:2302.01318, 2023.
+- [Cai 2024] Cai, T. 외. Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads. ICML 2024.
+- [Li 2024b] Li, Y. 외. EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty. ICML 2024.
+- [Pope 2022] Pope, R. 외. Efficiently Scaling Transformer Inference. MLSys 2023.
+- [Yu 2022] Yu, G.-I. 외. Orca: A Distributed Serving System for Transformer-Based Generative Models. OSDI 2022.
+- [Kwon 2023] Kwon, W. 외. Efficient Memory Management for Large Language Model Serving with PagedAttention. SOSP 2023.
+- [Zheng 2024] Zheng, L. 외. SGLang: Efficient Execution of Structured Language Model Programs. NeurIPS 2024.
+- [Agrawal 2024] Agrawal, A. 외. Taming Throughput-Latency Tradeoff in LLM Inference with Sarathi-Serve. OSDI 2024.
+- [Zhong 2024] Zhong, Y. 외. DistServe: Disaggregating Prefill and Decoding for Goodput-optimized LLM Serving. OSDI 2024.
+
+## E.8 모델 기술 보고서 (44~50장)
+
+- [Brown 2020] Brown, T. B. 외. Language Models are Few-Shot Learners (GPT-3). NeurIPS 2020.
+- [OpenAI 2023] OpenAI. GPT-4 Technical Report. arXiv:2303.08774, 2023.
+- [OpenAI 2024] OpenAI. GPT-4o System Card. arXiv:2410.21276, 2024.
+- [OpenAI 2024b] OpenAI. OpenAI o1 System Card. arXiv:2412.16720, 2024.
+- [OpenAI 2025] OpenAI. gpt-oss-120b & gpt-oss-20b Model Card. arXiv:2508.10925, 2025.
+- [OpenAI 2025b] OpenAI. GPT-5 System Card. 공식 문서, 2025.8.
+- [Rae 2021] Rae, J. W. 외. Scaling Language Models: Methods, Analysis & Insights from Training Gopher. arXiv:2112.11446, 2021.
+- [Thoppilan 2022] Thoppilan, R. 외. LaMDA: Language Models for Dialog Applications. arXiv:2201.08239, 2022.
+- [Anil 2023] Anil, R. 외. PaLM 2 Technical Report. arXiv:2305.10403, 2023.
+- [Gemini 2023] Gemini Team, Google. Gemini: A Family of Highly Capable Multimodal Models. arXiv:2312.11805, 2023.
+- [Gemini 2024] Gemini Team, Google. Gemini 1.5: Unlocking Multimodal Understanding across Millions of Tokens of Context. arXiv:2403.05530, 2024.
+- [Gemini 2025] Gemini Team, Google. Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context, and Next Generation Agentic Capabilities. arXiv:2507.06261, 2025.
+- [Gemma 2024] Gemma Team. Gemma: Open Models Based on Gemini Research and Technology. arXiv:2403.08295, 2024.
+- [Gemma 2024b] Gemma Team. Gemma 2: Improving Open Language Models at a Practical Size. arXiv:2408.00118, 2024.
+- [Gemma 2025] Gemma Team. Gemma 3 Technical Report. arXiv:2503.19786, 2025.
+- [Jumper 2021] Jumper, J. 외. Highly Accurate Protein Structure Prediction with AlphaFold. *Nature* 596, 2021.
+- [Anthropic 2024] Anthropic. The Claude 3 Model Family: Opus, Sonnet, Haiku. 모델 카드, 2024.3.
+- [Anthropic 2025] Anthropic. System Card: Claude Opus 4 & Claude Sonnet 4. 2025.5.
+- [Anthropic 2023] Anthropic. Anthropic's Responsible Scaling Policy. 2023.9 (이후 개정).
+- [Touvron 2023] Touvron, H. 외. LLaMA: Open and Efficient Foundation Language Models. arXiv:2302.13971, 2023.
+- [Touvron 2023b] Touvron, H. 외. Llama 2: Open Foundation and Fine-Tuned Chat Models. arXiv:2307.09288, 2023.
+- [Dubey 2024] Llama Team, AI @ Meta. The Llama 3 Herd of Models. arXiv:2407.21783, 2024.
+- [Kirillov 2023] Kirillov, A. 외. Segment Anything. ICCV 2023.
+- [DeepSeek-AI 2024] DeepSeek-AI. DeepSeek LLM: Scaling Open-Source Language Models with Longtermism. arXiv:2401.02954, 2024.
+- [DeepSeek-AI 2024b] DeepSeek-AI. DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model. arXiv:2405.04434, 2024.
+- [DeepSeek-AI 2024c] DeepSeek-AI. DeepSeek-V3 Technical Report. arXiv:2412.19437, 2024.
+- [Bai 2023] Bai, J. 외. Qwen Technical Report. arXiv:2309.16609, 2023.
+- [Qwen 2024] Qwen Team. Qwen2.5 Technical Report. arXiv:2412.15115, 2024.
+- [Qwen 2025] Qwen Team. Qwen3 Technical Report. arXiv:2505.09388, 2025.
+- [Kimi 2025b] Kimi Team. Kimi K2: Open Agentic Intelligence. arXiv:2507.20534, 2025.
+- [GLM 2024] Team GLM. ChatGLM: A Family of Large Language Models from GLM-130B to GLM-4 All Tools. arXiv:2406.12793, 2024.
+- [Zeng 2022] Zeng, A. 외. GLM-130B: An Open Bilingual Pre-trained Model. ICLR 2023.
+- [Jiang 2023] Jiang, A. Q. 외. Mistral 7B. arXiv:2310.06825, 2023.
+- [Groeneveld 2024] Groeneveld, D. 외. OLMo: Accelerating the Science of Language Models. ACL 2024.
+- [OLMo 2024] Team OLMo. 2 OLMo 2 Furious. arXiv:2501.00656, 2024.
+- [Almazrouei 2023] Almazrouei, E. 외. The Falcon Series of Open Language Models. arXiv:2311.16867, 2023.
+- [Scao 2022] BigScience Workshop. BLOOM: A 176B-Parameter Open-Access Multilingual Language Model. arXiv:2211.05100, 2022.
+- [Biderman 2023] Biderman, S. 외. Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling. ICML 2023.
+- [Abdin 2024] Abdin, M. 외. Phi-3 Technical Report. arXiv:2404.14219, 2024.
+- [Kim 2021] Kim, B. 외. What Changes Can Large-scale Language Models Bring? Intensive Study on HyperCLOVA. EMNLP 2021.
+- [Yoo 2024] Yoo, K. M. 외. HyperCLOVA X Technical Report. arXiv:2404.01954, 2024.
+- [LG 2024] LG AI Research. EXAONE 3.0 7.8B Instruction Tuned Language Model. arXiv:2408.03541, 2024.
+- [LG 2024b] LG AI Research. EXAONE 3.5: Series of Large Language Models for Real-world Use Cases. arXiv:2412.04862, 2024.
+- [LG 2025] LG AI Research. EXAONE Deep: Reasoning Enhanced Language Models. arXiv:2503.12524, 2025.
+- [LG 2025b] LG AI Research. EXAONE 4.0: Unified Large Language Models Integrating Non-reasoning and Reasoning Modes. arXiv:2507.11407, 2025.
+- [Kakao 2025] Kakao Corp. Kanana: Compute-efficient Bilingual Language Models. arXiv:2502.18934, 2025.
+- [Kim 2023] Kim, D. 외. SOLAR 10.7B: Scaling Large Language Models with Simple yet Effective Depth Up-Scaling. NAACL 2024 Industry.
+
+## E.9 오픈소스·멀티모달·생성 모델 (51~58장)
+
+- [Wolf 2019] Wolf, T. 외. Transformers: State-of-the-Art Natural Language Processing. EMNLP 2020 Demos.
+- [Lhoest 2021] Lhoest, Q. 외. Datasets: A Community Library for Natural Language Processing. EMNLP 2021 Demos.
+- [Mitchell 2018] Mitchell, M. 외. Model Cards for Model Reporting. FAccT 2019.
+- [Gebru 2018] Gebru, T. 외. Datasheets for Datasets. *Communications of the ACM* 64, 2021.
+- [Liesenfeld 2023] Liesenfeld, A., Lopez, A., Dingemanse, M. Opening up ChatGPT: Tracking Openness, Transparency, and Accountability in Instruction-tuned Text Generators. CUI 2023.
+- [Dosovitskiy 2020] Dosovitskiy, A. 외. An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale. ICLR 2021.
+- [Touvron 2020] Touvron, H. 외. Training Data-Efficient Image Transformers & Distillation through Attention (DeiT). ICML 2021.
+- [Liu 2021] Liu, Z. 외. Swin Transformer. ICCV 2021.
+- [He 2021] He, K. 외. Masked Autoencoders Are Scalable Vision Learners. CVPR 2022.
+- [Caron 2021] Caron, M. 외. Emerging Properties in Self-Supervised Vision Transformers (DINO). ICCV 2021.
+- [Oquab 2023] Oquab, M. 외. DINOv2: Learning Robust Visual Features without Supervision. *TMLR*, 2024.
+- [Radford 2021] Radford, A. 외. Learning Transferable Visual Models From Natural Language Supervision (CLIP). ICML 2021.
+- [Jia 2021] Jia, C. 외. Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision (ALIGN). ICML 2021.
+- [Zhai 2023] Zhai, X. 외. Sigmoid Loss for Language Image Pre-Training (SigLIP). ICCV 2023.
+- [Schuhmann 2022] Schuhmann, C. 외. LAION-5B. NeurIPS 2022 Datasets and Benchmarks.
+- [Sohl-Dickstein 2015] Sohl-Dickstein, J. 외. Deep Unsupervised Learning using Nonequilibrium Thermodynamics. ICML 2015.
+- [Song 2019] Song, Y., Ermon, S. Generative Modeling by Estimating Gradients of the Data Distribution. NeurIPS 2019.
+- [Ho 2020] Ho, J., Jain, A., Abbeel, P. Denoising Diffusion Probabilistic Models. NeurIPS 2020.
+- [Song 2020] Song, J., Meng, C., Ermon, S. Denoising Diffusion Implicit Models. ICLR 2021.
+- [Song 2020b] Song, Y. 외. Score-Based Generative Modeling through Stochastic Differential Equations. ICLR 2021.
+- [Nichol 2021] Nichol, A., Dhariwal, P. Improved Denoising Diffusion Probabilistic Models. ICML 2021.
+- [Dhariwal 2021] Dhariwal, P., Nichol, A. Diffusion Models Beat GANs on Image Synthesis. NeurIPS 2021.
+- [Ho 2022] Ho, J., Salimans, T. Classifier-Free Diffusion Guidance. arXiv:2207.12598, 2022.
+- [Rombach 2021] Rombach, R. 외. High-Resolution Image Synthesis with Latent Diffusion Models. CVPR 2022.
+- [Ramesh 2021] Ramesh, A. 외. Zero-Shot Text-to-Image Generation (DALL·E). ICML 2021.
+- [Ramesh 2022] Ramesh, A. 외. Hierarchical Text-Conditional Image Generation with CLIP Latents (DALL·E 2). arXiv:2204.06125, 2022.
+- [Saharia 2022] Saharia, C. 외. Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding (Imagen). NeurIPS 2022.
+- [Peebles 2022] Peebles, W., Xie, S. Scalable Diffusion Models with Transformers. ICCV 2023.
+- [Lipman 2022] Lipman, Y. 외. Flow Matching for Generative Modeling. ICLR 2023.
+- [Liu 2022b] Liu, X., Gong, C., Liu, Q. Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow. ICLR 2023.
+- [Esser 2024] Esser, P. 외. Scaling Rectified Flow Transformers for High-Resolution Image Synthesis (SD3). ICML 2024.
+- [Karras 2022] Karras, T. 외. Elucidating the Design Space of Diffusion-Based Generative Models (EDM). NeurIPS 2022.
+- [Song 2023] Song, Y. 외. Consistency Models. ICML 2023.
+- [Alayrac 2022] Alayrac, J.-B. 외. Flamingo: a Visual Language Model for Few-Shot Learning. NeurIPS 2022.
+- [Li 2023] Li, J. 외. BLIP-2. ICML 2023.
+- [Liu 2023] Liu, H. 외. Visual Instruction Tuning (LLaVA). NeurIPS 2023.
+- [Liu 2023c] Liu, H. 외. Improved Baselines with Visual Instruction Tuning (LLaVA-1.5). CVPR 2024.
+- [Chameleon 2024] Chameleon Team. Chameleon: Mixed-Modal Early-Fusion Foundation Models. arXiv:2405.09818, 2024.
+- [Bai 2025] Bai, S. 외. Qwen2.5-VL Technical Report. arXiv:2502.13923, 2025.
+- [Oord 2016] van den Oord, A. 외. WaveNet: A Generative Model for Raw Audio. arXiv:1609.03499, 2016.
+- [Graves 2006] Graves, A. 외. Connectionist Temporal Classification. ICML 2006.
+- [Baevski 2020] Baevski, A. 외. wav2vec 2.0. NeurIPS 2020.
+- [Radford 2022] Radford, A. 외. Robust Speech Recognition via Large-Scale Weak Supervision (Whisper). ICML 2023.
+- [Zeghidour 2021] Zeghidour, N. 외. SoundStream: An End-to-End Neural Audio Codec. *IEEE/ACM TASLP* 30, 2022.
+- [Defossez 2022] Défossez, A. 외. High Fidelity Neural Audio Compression (EnCodec). *TMLR*, 2023.
+- [Borsos 2022] Borsos, Z. 외. AudioLM: a Language Modeling Approach to Audio Generation. *IEEE/ACM TASLP* 31, 2023.
+- [Wang 2023] Wang, C. 외. Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers (VALL-E). arXiv:2301.02111, 2023.
+- [Defossez 2024] Défossez, A. 외. Moshi: a Speech-Text Foundation Model for Real-Time Dialogue. arXiv:2410.00037, 2024.
+- [Ha 2018] Ha, D., Schmidhuber, J. World Models. arXiv:1803.10122, 2018.
+- [Hafner 2023] Hafner, D. 외. Mastering Diverse Domains through World Models (DreamerV3). arXiv:2301.04104, 2023.
+- [Ho 2022b] Ho, J. 외. Video Diffusion Models. NeurIPS 2022.
+- [Brooks 2024] Brooks, T. 외. Video Generation Models as World Simulators. OpenAI 기술 보고서, 2024.
+- [Bruce 2024] Bruce, J. 외. Genie: Generative Interactive Environments. ICML 2024.
+- [Brohan 2022] Brohan, A. 외. RT-1: Robotics Transformer for Real-World Control at Scale. RSS 2023.
+- [Brohan 2023] Brohan, A. 외. RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control. CoRL 2023.
+- [Kim 2024] Kim, M. J. 외. OpenVLA: An Open-Source Vision-Language-Action Model. CoRL 2024.
+- [Black 2024] Black, K. 외. π0: A Vision-Language-Action Flow Model for General Robot Control. arXiv:2410.24164, 2024.
+- [Abramson 2024] Abramson, J. 외. Accurate Structure Prediction of Biomolecular Interactions with AlphaFold 3. *Nature* 630, 2024.
+- [Lin 2023b] Lin, Z. 외. Evolutionary-scale Prediction of Atomic-level Protein Structure with a Language Model (ESMFold). *Science* 379, 2023.
+- [Lam 2023] Lam, R. 외. Learning Skillful Medium-Range Global Weather Forecasting (GraphCast). *Science* 382, 2023.
+- [Bi 2023] Bi, K. 외. Accurate Medium-Range Global Weather Forecasting with 3D Neural Networks (Pangu-Weather). *Nature* 619, 2023.
+- [Merchant 2023] Merchant, A. 외. Scaling Deep Learning for Materials Discovery (GNoME). *Nature* 624, 2023.
+- [Gilmer 2017] Gilmer, J. 외. Neural Message Passing for Quantum Chemistry. ICML 2017.
+- [Kipf 2016] Kipf, T. N., Welling, M. Semi-Supervised Classification with Graph Convolutional Networks. ICLR 2017.
+
+## E.10 안전·신뢰·보안 (59~66장)
+
+- [Amodei 2016] Amodei, D. 외. Concrete Problems in AI Safety. arXiv:1606.06565, 2016.
+- [Hubinger 2019] Hubinger, E. 외. Risks from Learned Optimization in Advanced Machine Learning Systems. arXiv:1906.01820, 2019.
+- [Krakovna 2020] Krakovna, V. 외. Specification Gaming: the Flip Side of AI Ingenuity. DeepMind 블로그, 2020.
+- [Langosco 2022] Langosco, L. 외. Goal Misgeneralization in Deep Reinforcement Learning. ICML 2022.
+- [Shah 2022] Shah, R. 외. Goal Misgeneralization: Why Correct Specifications Aren't Enough for Correct Goals. arXiv:2210.01790, 2022.
+- [Perez 2022b] Perez, E. 외. Discovering Language Model Behaviors with Model-Written Evaluations. Findings of ACL 2023.
+- [Sharma 2023] Sharma, M. 외. Towards Understanding Sycophancy in Language Models. ICLR 2024.
+- [Park 2023] Park, P. S. 외. AI Deception: A Survey of Examples, Risks, and Potential Solutions. *Patterns* 5, 2024.
+- [Greenblatt 2024] Greenblatt, R. 외. Alignment Faking in Large Language Models. arXiv:2412.14093, 2024.
+- [Greenblatt 2023] Greenblatt, R. 외. AI Control: Improving Safety Despite Intentional Subversion. ICML 2024.
+- [Bowman 2022] Bowman, S. R. 외. Measuring Progress on Scalable Oversight for Large Language Models. arXiv:2211.03540, 2022.
+- [Irving 2018] Irving, G., Christiano, P., Amodei, D. AI Safety via Debate. arXiv:1805.00899, 2018.
+- [Burns 2023] Burns, C. 외. Weak-to-Strong Generalization. arXiv:2312.09390, 2023.
+- [Ngo 2022] Ngo, R., Chan, L., Mindermann, S. The Alignment Problem from a Deep Learning Perspective. ICLR 2024.
+- [Shevlane 2023] Shevlane, T. 외. Model Evaluation for Extreme Risks. arXiv:2305.15324, 2023.
+- [Perez 2022] Perez, E. 외. Red Teaming Language Models with Language Models. EMNLP 2022.
+- [Ganguli 2022] Ganguli, D. 외. Red Teaming Language Models to Reduce Harms. arXiv:2209.07858, 2022.
+- [Phuong 2024] Phuong, M. 외. Evaluating Frontier Models for Dangerous Capabilities. arXiv:2403.13793, 2024.
+- [Li 2024c] Li, N. 외. The WMDP Benchmark: Measuring and Reducing Malicious Use With Unlearning. ICML 2024.
+- [vanderWeij 2024] van der Weij, T. 외. AI Sandbagging: Language Models can Strategically Underperform on Evaluations. ICLR 2025.
+- [Olah 2020] Olah, C. 외. Zoom In: An Introduction to Circuits. *Distill*, 2020.
+- [Olsson 2022] Olsson, C. 외. In-context Learning and Induction Heads. Transformer Circuits Thread, 2022.
+- [Elhage 2022] Elhage, N. 외. Toy Models of Superposition. Transformer Circuits Thread, 2022.
+- [Bricken 2023] Bricken, T. 외. Towards Monosemanticity: Decomposing Language Models With Dictionary Learning. Transformer Circuits Thread, 2023.
+- [Cunningham 2023] Cunningham, H. 외. Sparse Autoencoders Find Highly Interpretable Features in Language Models. ICLR 2024.
+- [Templeton 2024] Templeton, A. 외. Scaling Monosemanticity: Extracting Interpretable Features from Claude 3 Sonnet. Transformer Circuits Thread, 2024.
+- [Gao 2024] Gao, L. 외. Scaling and Evaluating Sparse Autoencoders. ICLR 2025.
+- [Lindsey 2025] Lindsey, J. 외. On the Biology of a Large Language Model. Transformer Circuits Thread, 2025.
+- [Wang 2022c] Wang, K. 외. Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 Small. ICLR 2023.
+- [Meng 2022] Meng, K. 외. Locating and Editing Factual Associations in GPT (ROME). NeurIPS 2022.
+- [Alain 2016] Alain, G., Bengio, Y. Understanding Intermediate Layers Using Linear Classifier Probes. ICLR 2017 Workshop.
+- [nostalgebraist 2020] nostalgebraist. interpreting GPT: the logit lens. LessWrong, 2020.
+- [Zou 2023b] Zou, A. 외. Representation Engineering: A Top-Down Approach to AI Transparency. arXiv:2310.01405, 2023.
+- [Turner 2023] Turner, A. M. 외. Steering Language Models With Activation Engineering. arXiv:2308.10248, 2023.
+- [Park 2023b] Park, K., Choe, Y. J., Veitch, V. The Linear Representation Hypothesis and the Geometry of Large Language Models. ICML 2024.
+- [Simonyan 2013] Simonyan, K., Vedaldi, A., Zisserman, A. Deep Inside Convolutional Networks: Visualising Image Classification Models and Saliency Maps. ICLR 2014 Workshop.
+- [Sundararajan 2017] Sundararajan, M., Taly, A., Yan, Q. Axiomatic Attribution for Deep Networks (Integrated Gradients). ICML 2017.
+- [Biggio 2012] Biggio, B., Nelson, B., Laskov, P. Poisoning Attacks against Support Vector Machines. ICML 2012.
+- [Gu 2017] Gu, T., Dolan-Gavitt, B., Garg, S. BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain. arXiv:1708.06733, 2017.
+- [Shafahi 2018] Shafahi, A. 외. Poison Frogs! Targeted Clean-Label Poisoning Attacks on Neural Networks. NeurIPS 2018.
+- [Tran 2018] Tran, B., Li, J., Madry, A. Spectral Signatures in Backdoor Attacks. NeurIPS 2018.
+- [Wang 2019] Wang, B. 외. Neural Cleanse: Identifying and Mitigating Backdoor Attacks in Neural Networks. IEEE S&P 2019.
+- [Wan 2023] Wan, A. 외. Poisoning Language Models During Instruction Tuning. ICML 2023.
+- [Carlini 2023] Carlini, N. 외. Poisoning Web-Scale Training Datasets is Practical. IEEE S&P 2024.
+- [Hubinger 2024] Hubinger, E. 외. Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training. arXiv:2401.05566, 2024.
+- [Dwork 2006] Dwork, C., McSherry, F., Nissim, K., Smith, A. Calibrating Noise to Sensitivity in Private Data Analysis. TCC 2006.
+- [Abadi 2016] Abadi, M. 외. Deep Learning with Differential Privacy. CCS 2016.
+- [Mironov 2017] Mironov, I. Rényi Differential Privacy. CSF 2017.
+- [Yousefpour 2021] Yousefpour, A. 외. Opacus: User-Friendly Differential Privacy Library in PyTorch. arXiv:2109.12298, 2021.
+- [Shokri 2017] Shokri, R. 외. Membership Inference Attacks Against Machine Learning Models. IEEE S&P 2017.
+- [Carlini 2019] Carlini, N. 외. The Secret Sharer: Evaluating and Testing Unintended Memorization in Neural Networks. USENIX Security 2019.
+- [Carlini 2021] Carlini, N. 외. Extracting Training Data from Large Language Models. USENIX Security 2021.
+- [Carlini 2022] Carlini, N. 외. Quantifying Memorization Across Neural Language Models. ICLR 2023.
+- [Nasr 2023] Nasr, M. 외. Scalable Extraction of Training Data from (Production) Language Models. arXiv:2311.17035, 2023.
+- [Fredrikson 2015] Fredrikson, M., Jha, S., Ristenpart, T. Model Inversion Attacks that Exploit Confidence Information. CCS 2015.
+- [McMahan 2017] McMahan, H. B. 외. Communication-Efficient Learning of Deep Networks from Decentralized Data. AISTATS 2017.
+- [Bourtoule 2021] Bourtoule, L. 외. Machine Unlearning. IEEE S&P 2021.
+- [Szegedy 2013] Szegedy, C. 외. Intriguing Properties of Neural Networks. ICLR 2014.
+- [Goodfellow 2014b] Goodfellow, I., Shlens, J., Szegedy, C. Explaining and Harnessing Adversarial Examples. ICLR 2015.
+- [Madry 2017] Madry, A. 외. Towards Deep Learning Models Resistant to Adversarial Attacks. ICLR 2018.
+- [Carlini 2017] Carlini, N., Wagner, D. Towards Evaluating the Robustness of Neural Networks. IEEE S&P 2017.
+- [Athalye 2018] Athalye, A., Carlini, N., Wagner, D. Obfuscated Gradients Give a False Sense of Security. ICML 2018.
+- [Cohen 2019] Cohen, J., Rosenfeld, E., Kolter, Z. Certified Adversarial Robustness via Randomized Smoothing. ICML 2019.
+- [Croce 2020] Croce, F., Hein, M. Reliable Evaluation of Adversarial Robustness with an Ensemble of Diverse Parameter-free Attacks (AutoAttack). ICML 2020.
+- [Hendrycks 2019] Hendrycks, D., Dietterich, T. Benchmarking Neural Network Robustness to Common Corruptions and Perturbations. ICLR 2019.
+- [Koh 2021] Koh, P. W. 외. WILDS: A Benchmark of in-the-Wild Distribution Shifts. ICML 2021.
+- [Hardt 2016] Hardt, M., Price, E., Srebro, N. Equality of Opportunity in Supervised Learning. NeurIPS 2016.
+- [Bolukbasi 2016] Bolukbasi, T. 외. Man is to Computer Programmer as Woman is to Homemaker? Debiasing Word Embeddings. NeurIPS 2016.
+- [Buolamwini 2018] Buolamwini, J., Gebru, T. Gender Shades. FAccT 2018.
+- [Bender 2021] Bender, E. M. 외. On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? FAccT 2021.
+- [Weidinger 2021] Weidinger, L. 외. Ethical and Social Risks of Harm from Language Models. arXiv:2112.04359, 2021.
+- [Parrish 2021] Parrish, A. 외. BBQ: A Hand-Built Bias Benchmark for Question Answering. Findings of ACL 2022.
+- [Lin 2021] Lin, S., Hilton, J., Evans, O. TruthfulQA: Measuring How Models Mimic Human Falsehoods. ACL 2022.
+- [Ji 2022] Ji, Z. 외. Survey of Hallucination in Natural Language Generation. *ACM Computing Surveys* 55, 2023.
+- [Kalai 2025] Kalai, A. T. 외. Why Language Models Hallucinate. arXiv:2509.04664, 2025.
+- [Guo 2017] Guo, C. 외. On Calibration of Modern Neural Networks. ICML 2017.
+- [Kadavath 2022] Kadavath, S. 외. Language Models (Mostly) Know What They Know. arXiv:2207.05221, 2022.
+- [Kirchenbauer 2023] Kirchenbauer, J. 외. A Watermark for Large Language Models. ICML 2023.
+- [Dathathri 2024] Dathathri, S. 외. Scalable Watermarking for Identifying Large Language Model Outputs (SynthID-Text). *Nature* 634, 2024.
+- [Lewis 2020] Lewis, P. 외. Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks. NeurIPS 2020.
+- [Karpukhin 2020] Karpukhin, V. 외. Dense Passage Retrieval for Open-Domain Question Answering. EMNLP 2020.
+- [Robertson 2009] Robertson, S., Zaragoza, H. The Probabilistic Relevance Framework: BM25 and Beyond. *Foundations and Trends in IR* 3, 2009.
+- [Malkov 2016] Malkov, Y. A., Yashunin, D. A. Efficient and Robust Approximate Nearest Neighbor Search Using HNSW Graphs. *IEEE TPAMI* 42, 2020.
+- [EU 2024] European Union. Regulation (EU) 2024/1689 (Artificial Intelligence Act). *Official Journal of the EU*, 2024.7.12.
+- [대한민국 2025] 대한민국. 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」. 2026.1.22 시행. 국가법령정보센터.
+- [NIST 2023] NIST. Artificial Intelligence Risk Management Framework (AI RMF 1.0). NIST AI 100-1, 2023.
+- [NIST 2024] NIST. AI RMF: Generative Artificial Intelligence Profile. NIST AI 600-1, 2024.
+- [ISO 2023] ISO/IEC 42001:2023. Information technology — Artificial intelligence — Management system.
+- [Bengio 2025] Bengio, Y. 외. International AI Safety Report. 2025.1.
+- [OpenAI 2023b] OpenAI. Preparedness Framework (Beta). 2023.12 (이후 개정).
+- [GoogleDeepMind 2024] Google DeepMind. Frontier Safety Framework. 2024.5 (이후 개정).
+
+## E.11 AI 에이전트와 보안 (67~73장)
+
+- [Yao 2022] Yao, S. 외. ReAct: Synergizing Reasoning and Acting in Language Models. ICLR 2023.
+- [Schick 2023] Schick, T. 외. Toolformer: Language Models Can Teach Themselves to Use Tools. NeurIPS 2023.
+- [Nakano 2021] Nakano, R. 외. WebGPT: Browser-assisted Question-answering with Human Feedback. arXiv:2112.09332, 2021.
+- [Shinn 2023] Shinn, N. 외. Reflexion: Language Agents with Verbal Reinforcement Learning. NeurIPS 2023.
+- [Wang 2023b] Wang, G. 외. Voyager: An Open-Ended Embodied Agent with Large Language Models. *TMLR*, 2024.
+- [Park 2023c] Park, J. S. 외. Generative Agents: Interactive Simulacra of Human Behavior. UIST 2023.
+- [Packer 2023] Packer, C. 외. MemGPT: Towards LLMs as Operating Systems. arXiv:2310.08560, 2023.
+- [Wu 2023] Wu, Q. 외. AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation. COLM 2024.
+- [Wang 2024] Wang, L. 외. A Survey on Large Language Model based Autonomous Agents. *Frontiers of Computer Science* 18, 2024.
+- [Anthropic 2024b] Anthropic. Introducing the Model Context Protocol. 2024.11.
+- [Anthropic 2024c] Anthropic. Building Effective Agents. 2024.12.
+- [Yang 2024] Yang, J. 외. SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering. NeurIPS 2024.
+- [Wang 2024c] Wang, X. 외. OpenHands: An Open Platform for AI Software Developers as Generalist Agents. ICLR 2025.
+- [Xie 2024] Xie, T. 외. OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments. NeurIPS 2024.
+- [Zhou 2023b] Zhou, S. 외. WebArena: A Realistic Web Environment for Building Autonomous Agents. ICLR 2024.
+- [Liu 2023d] Liu, X. 외. AgentBench: Evaluating LLMs as Agents. ICLR 2024.
+- [Yao 2024] Yao, S. 외. τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains. arXiv:2406.12045, 2024.
+- [Chen 2023d] Chen, B. 외. FireAct: Toward Language Agent Fine-tuning. arXiv:2310.05915, 2023.
+- [Qin 2023] Qin, Y. 외. ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs. ICLR 2024.
+- [Patil 2023] Patil, S. G. 외. Gorilla: Large Language Model Connected with Massive APIs. NeurIPS 2024.
+- [OWASP 2024] OWASP Foundation. OWASP Top 10 for LLM Applications 2025. 2024.11.
+- [MITRE 2023] MITRE. ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems. 온라인 지식베이스.
+- [Shostack 2014] Shostack, A. *Threat Modeling: Designing for Security.* Wiley, 2014.
+- [Perez 2022c] Perez, F., Ribeiro, I. Ignore Previous Prompt: Attack Techniques For Language Models. NeurIPS 2022 ML Safety Workshop.
+- [Greshake 2023] Greshake, K. 외. Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection. AISec 2023.
+- [Liu 2023e] Liu, Y. 외. Prompt Injection Attack against LLM-integrated Applications. arXiv:2306.05499, 2023.
+- [Hines 2024] Hines, K. 외. Defending Against Indirect Prompt Injection Attacks With Spotlighting. arXiv:2403.14720, 2024.
+- [Wallace 2024] Wallace, E. 외. The Instruction Hierarchy: Training LLMs to Prioritize Privileged Instructions. arXiv:2404.13208, 2024.
+- [Chen 2024] Chen, S. 외. StruQ: Defending Against Prompt Injection with Structured Queries. USENIX Security 2025.
+- [Debenedetti 2024] Debenedetti, E. 외. AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents. NeurIPS 2024 Datasets and Benchmarks.
+- [Debenedetti 2025] Debenedetti, E. 외. Defeating Prompt Injections by Design (CaMeL). arXiv:2503.18813, 2025.
+- [Willison 2023] Willison, S. The Dual LLM Pattern for Building AI Assistants That Can Resist Prompt Injection. 블로그, 2023.4.
+- [Zhan 2024] Zhan, Q. 외. InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated LLM Agents. Findings of ACL 2024.
+- [Wei 2023] Wei, A., Haghtalab, N., Steinhardt, J. Jailbroken: How Does LLM Safety Training Fail? NeurIPS 2023.
+- [Zou 2023] Zou, A. 외. Universal and Transferable Adversarial Attacks on Aligned Language Models. arXiv:2307.15043, 2023.
+- [Chao 2023] Chao, P. 외. Jailbreaking Black Box Large Language Models in Twenty Queries (PAIR). arXiv:2310.08419, 2023.
+- [Anil 2024] Anil, C. 외. Many-shot Jailbreaking. NeurIPS 2024.
+- [Russinovich 2024] Russinovich, M., Salem, A., Eldan, R. Great, Now Write an Article About That: The Crescendo Multi-Turn LLM Jailbreak Attack. USENIX Security 2025.
+- [Yong 2023] Yong, Z.-X., Menghini, C., Bach, S. H. Low-Resource Languages Jailbreak GPT-4. arXiv:2310.02446, 2023.
+- [Mazeika 2024] Mazeika, M. 외. HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal. ICML 2024.
+- [Inan 2023] Inan, H. 외. Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations. arXiv:2312.06674, 2023.
+- [Sharma 2025] Sharma, M. 외. Constitutional Classifiers: Defending against Universal Jailbreaks across Thousands of Hours of Red Teaming. arXiv:2501.18837, 2025.
+- [Rottger 2023] Röttger, P. 외. XSTest: A Test Suite for Identifying Exaggerated Safety Behaviours in Large Language Models. NAACL 2024.
+- [Qi 2023] Qi, X. 외. Fine-tuning Aligned Language Models Compromises Safety, Even When Users Do Not Intend To! ICLR 2024.
+- [Tramer 2016] Tramèr, F. 외. Stealing Machine Learning Models via Prediction APIs. USENIX Security 2016.
+- [Carlini 2024] Carlini, N. 외. Stealing Part of a Production Language Model. ICML 2024.
+- [Nevo 2024] Nevo, S. 외. Securing AI Model Weights: Preventing Theft and Misuse of Frontier Models. RAND, 2024.
+- [Saltzer 1975] Saltzer, J. H., Schroeder, M. D. The Protection of Information in Computer Systems. *Proc. IEEE* 63, 1975.
+- [Rose 2020] Rose, S. 외. Zero Trust Architecture. NIST SP 800-207, 2020.
+- [Kenton 2021] Kenton, Z. 외. Alignment of Language Agents. arXiv:2103.14659, 2021.
+- [Ruan 2023] Ruan, Y. 외. Identifying the Risks of LM Agents with an LM-Emulated Sandbox (ToolEmu). ICLR 2024.
+- [Shavit 2023] Shavit, Y. 외. Practices for Governing Agentic AI Systems. OpenAI 백서, 2023.
+
+## E.12 미래 (74~76장)
+
+- [Parisi 2019] Parisi, G. I. 외. Continual Lifelong Learning with Neural Networks: A Review. *Neural Networks* 113, 2019.
+- [Rolnick 2019] Rolnick, D. 외. Experience Replay for Continual Learning. NeurIPS 2019.
+- [Finn 2017] Finn, C., Abbeel, P., Levine, S. Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks. ICML 2017.
+- [Zoph 2016] Zoph, B., Le, Q. V. Neural Architecture Search with Reinforcement Learning. ICLR 2017.
+- [Real 2020] Real, E. 외. AutoML-Zero: Evolving Machine Learning Algorithms From Scratch. ICML 2020.
+- [Lu 2024] Lu, C. 외. The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery. arXiv:2408.06292, 2024.
+- [Romera-Paredes 2024] Romera-Paredes, B. 외. Mathematical Discoveries from Program Search with Large Language Models (FunSearch). *Nature* 625, 2024.
+- [Novikov 2025] Novikov, A. 외. AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery. arXiv:2506.13131, 2025.
+- [Kwa 2025] Kwa, T. 외. Measuring AI Ability to Complete Long Tasks. arXiv:2503.14499, 2025.
+- [Maass 1997] Maass, W. Networks of Spiking Neurons: The Third Generation of Neural Network Models. *Neural Networks* 10, 1997.
+- [Merolla 2014] Merolla, P. A. 외. A Million Spiking-Neuron Integrated Circuit with a Scalable Communication Network and Interface (TrueNorth). *Science* 345, 2014.
+- [Davies 2018] Davies, M. 외. Loihi: A Neuromorphic Manycore Processor with On-Chip Learning. *IEEE Micro* 38, 2018.
+- [Shen 2017] Shen, Y. 외. Deep Learning with Coherent Nanophotonic Circuits. *Nature Photonics* 11, 2017.
+- [Ambrogio 2018] Ambrogio, S. 외. Equivalent-Accuracy Accelerated Neural-Network Training Using Analogue Memory. *Nature* 558, 2018.
+- [Biamonte 2017] Biamonte, J. 외. Quantum Machine Learning. *Nature* 549, 2017.
+- [Sutton 2019] Sutton, R. S. The Bitter Lesson. 에세이, 2019.
+- [Bostrom 2014] Bostrom, N. *Superintelligence: Paths, Dangers, Strategies.* Oxford University Press, 2014.
+- [Russell 2019] Russell, S. *Human Compatible: Artificial Intelligence and the Problem of Control.* Viking, 2019.
+- [Bubeck 2023] Bubeck, S. 외. Sparks of Artificial General Intelligence: Early Experiments with GPT-4. arXiv:2303.12712, 2023.
+- [Morris 2023] Morris, M. R. 외. Levels of AGI for Operationalizing Progress on the Path to AGI. ICML 2024.
+- [Mitchell 2021] Mitchell, M. Why AI is Harder Than We Think. arXiv:2104.12803, 2021.
+- [LeCun 2022] LeCun, Y. A Path Towards Autonomous Machine Intelligence. OpenReview, 2022.
+- [Bengio 2024] Bengio, Y. 외. Managing Extreme AI Risks amid Rapid Progress. *Science* 384, 2024.
+- [Eloundou 2023] Eloundou, T. 외. GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models. *Science* 384, 2024.
+- [LeCun 2015] LeCun, Y., Bengio, Y., Hinton, G. Deep Learning. *Nature* 521, 2015.
+- [Schmidhuber 2015] Schmidhuber, J. Deep Learning in Neural Networks: An Overview. *Neural Networks* 61, 2015.
+- [Bommasani 2021] Bommasani, R. 외. On the Opportunities and Risks of Foundation Models. arXiv:2108.07258, 2021.
+- [Zhao 2023b] Zhao, W. X. 외. A Survey of Large Language Models. arXiv:2303.18223, 2023.

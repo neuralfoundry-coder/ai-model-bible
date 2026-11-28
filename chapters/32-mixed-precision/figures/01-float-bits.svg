@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">부동소수점 형식의 비트 배치: 부호 · 지수 · 가수</text>
+<text x="20" y="79" font-size="14" font-weight="700">FP32</text>
+<rect x="120" y="60" width="17" height="26" rx="3" fill="#DC2626" opacity="0.85"/>
+<rect x="139" y="60" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="158" y="60" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="177" y="60" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="196" y="60" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="215" y="60" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="234" y="60" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="253" y="60" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="272" y="60" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="291" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="310" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="329" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="348" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="367" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="386" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="405" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="424" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="443" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="462" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="481" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="500" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="519" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="538" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="557" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="576" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="595" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="614" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="633" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="652" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="671" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="690" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="709" y="60" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<text x="120" y="104" font-size="12" fill="#475569">범위 ±3.4e38 · 유효숫자 약 7자리  (지수 8비트, 가수 23비트)</text>
+<text x="20" y="135" font-size="14" font-weight="700">FP16</text>
+<rect x="120" y="116" width="17" height="26" rx="3" fill="#DC2626" opacity="0.85"/>
+<rect x="139" y="116" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="158" y="116" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="177" y="116" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="196" y="116" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="215" y="116" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="234" y="116" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="253" y="116" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="272" y="116" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="291" y="116" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="310" y="116" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="329" y="116" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="348" y="116" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="367" y="116" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="386" y="116" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="405" y="116" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<text x="120" y="160" font-size="12" fill="#475569">범위 ±65504 · 유효숫자 약 3자리  (지수 5비트, 가수 10비트)</text>
+<text x="20" y="191" font-size="14" font-weight="700">BF16</text>
+<rect x="120" y="172" width="17" height="26" rx="3" fill="#DC2626" opacity="0.85"/>
+<rect x="139" y="172" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="158" y="172" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="177" y="172" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="196" y="172" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="215" y="172" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="234" y="172" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="253" y="172" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="272" y="172" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="291" y="172" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="310" y="172" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="329" y="172" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="348" y="172" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="367" y="172" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="386" y="172" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="405" y="172" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<text x="120" y="216" font-size="12" fill="#475569">FP32와 같은 범위 · 유효숫자 약 2자리  (지수 8비트, 가수 7비트)</text>
+<text x="20" y="247" font-size="14" font-weight="700">FP8 E4M3</text>
+<rect x="120" y="228" width="17" height="26" rx="3" fill="#DC2626" opacity="0.85"/>
+<rect x="139" y="228" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="158" y="228" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="177" y="228" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="196" y="228" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="215" y="228" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="234" y="228" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="253" y="228" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<text x="120" y="272" font-size="12" fill="#475569">최대 448 · 순전파 가중치·활성화  (지수 4비트, 가수 3비트)</text>
+<text x="20" y="303" font-size="14" font-weight="700">FP8 E5M2</text>
+<rect x="120" y="284" width="17" height="26" rx="3" fill="#DC2626" opacity="0.85"/>
+<rect x="139" y="284" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="158" y="284" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="177" y="284" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="196" y="284" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="215" y="284" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="234" y="284" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<rect x="253" y="284" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<text x="120" y="328" font-size="12" fill="#475569">최대 57344 · 기울기(범위 우선)  (지수 5비트, 가수 2비트)</text>
+<text x="20" y="359" font-size="14" font-weight="700">FP4 E2M1</text>
+<rect x="120" y="340" width="17" height="26" rx="3" fill="#DC2626" opacity="0.85"/>
+<rect x="139" y="340" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="158" y="340" width="17" height="26" rx="3" fill="#2563EB" opacity="0.85"/>
+<rect x="177" y="340" width="17" height="26" rx="3" fill="#10B981" opacity="0.85"/>
+<text x="120" y="384" font-size="12" fill="#475569">4비트 · MXFP4는 32개마다 공유 스케일(E8M0)  (지수 2비트, 가수 1비트)</text>
+<g font-size="13"><rect x="120" y="398" width="14" height="14" fill="#DC2626"/><text x="140" y="410">부호</text><rect x="200" y="398" width="14" height="14" fill="#2563EB"/><text x="220" y="410">지수: 범위를 정한다</text><rect x="370" y="398" width="14" height="14" fill="#10B981"/><text x="390" y="410">가수: 정밀도를 정한다</text></g>
+</svg>

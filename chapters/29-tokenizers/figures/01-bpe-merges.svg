@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">BPE 학습: 가장 자주 붙어 나오는 쌍을 반복해서 합친다</text>
+<g font-size="15">
+<text x="20" y="75" font-weight="700">시작</text>
+<text x="20" y="130" font-weight="700">병합 1</text>
+<text x="20" y="185" font-weight="700">병합 2</text>
+<text x="20" y="240" font-weight="700">병합 3</text>
+</g>
+<g font-size="15" text-anchor="middle">
+<!-- row 0 -->
+<g transform="translate(100,52)">
+<rect x="0" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="15" y="22">l</text>
+<rect x="34" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="49" y="22">o</text>
+<rect x="68" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="83" y="22">w</text>
+<rect x="130" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="145" y="22">l</text>
+<rect x="164" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="179" y="22">o</text>
+<rect x="198" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="213" y="22">w</text>
+<rect x="232" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="247" y="22">e</text>
+<rect x="266" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="281" y="22">r</text>
+<rect x="328" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="343" y="22">n</text>
+<rect x="362" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="377" y="22">e</text>
+<rect x="396" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="411" y="22">w</text>
+</g>
+<!-- row 1 -->
+<g transform="translate(100,107)">
+<rect x="0" width="64" height="32" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="32" y="22">lo</text>
+<rect x="68" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="83" y="22">w</text>
+<rect x="130" width="64" height="32" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="162" y="22">lo</text>
+<rect x="198" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="213" y="22">w</text>
+<rect x="232" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="247" y="22">e</text>
+<rect x="266" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="281" y="22">r</text>
+<rect x="328" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="343" y="22">n</text>
+<rect x="362" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="377" y="22">e</text>
+<rect x="396" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="411" y="22">w</text>
+</g>
+<!-- row 2 -->
+<g transform="translate(100,162)">
+<rect x="0" width="98" height="32" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="49" y="22">low</text>
+<rect x="130" width="98" height="32" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="179" y="22">low</text>
+<rect x="232" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="247" y="22">e</text>
+<rect x="266" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="281" y="22">r</text>
+<rect x="328" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="343" y="22">n</text>
+<rect x="362" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="377" y="22">e</text><rect x="396" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="411" y="22">w</text>
+</g>
+<!-- row 3 -->
+<g transform="translate(100,217)">
+<rect x="0" width="98" height="32" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="49" y="22">low</text>
+<rect x="130" width="98" height="32" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="179" y="22">low</text>
+<rect x="232" width="64" height="32" rx="6" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="264" y="22">er</text>
+<rect x="328" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="343" y="22">n</text>
+<rect x="362" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="377" y="22">e</text><rect x="396" width="30" height="32" rx="6" fill="#E2E8F0" stroke="#64748B"/><text x="411" y="22">w</text>
+</g>
+</g>
+<g font-size="14" fill="#334155">
+<text x="560" y="128">(l, o) 빈도 최고 → lo</text>
+<text x="560" y="183">(lo, w) → low</text>
+<text x="560" y="238">(e, r) → er</text>
+</g>
+<text x="380" y="292" text-anchor="middle" font-size="14" fill="#475569">병합 규칙은 배운 순서대로 저장된다. 인코딩할 때도 같은 순서로 적용한다.</text>
+<text x="380" y="314" text-anchor="middle" font-size="14" fill="#475569">바이트 수준 BPE는 시작 어휘가 256개 바이트라 어떤 문자열도 표현할 수 있다(미등록어 없음).</text>
+</svg>

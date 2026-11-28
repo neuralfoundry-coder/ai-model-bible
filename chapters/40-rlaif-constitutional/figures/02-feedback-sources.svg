@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">피드백은 어디서 오는가: 사람 → AI → 규칙</text>
+<g font-size="13" text-anchor="middle">
+<rect x="30" y="60" width="220" height="190" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="140" y="88" font-size="16" font-weight="700" fill="#1D4ED8">사람 (RLHF)</text>
+<text x="140" y="118">비용: 쌍당 수천 원 수준</text><text x="140" y="140">속도: 느림 (주~월)</text><text x="140" y="162">강점: 실제 가치 반영</text><text x="140" y="184">약점: 잡음·피로·편향</text><text x="140" y="206">감독 한계: 전문 영역</text>
+<rect x="270" y="60" width="220" height="190" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380" y="88" font-size="16" font-weight="700" fill="#B45309">AI 판정 (RLAIF)</text>
+<text x="380" y="118">비용: 추론 비용뿐</text><text x="380" y="140">속도: 빠름, 대량</text><text x="380" y="162">강점: 원칙 명시·일관성</text><text x="380" y="184">약점: 판정자 편향 승계</text><text x="380" y="206">위치·길이·자기 선호</text>
+<rect x="510" y="60" width="220" height="190" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="620" y="88" font-size="16" font-weight="700" fill="#047857">규칙·검증기 (RLVR)</text>
+<text x="620" y="118">비용: 거의 0</text><text x="620" y="140">속도: 즉시</text><text x="620" y="162">강점: 해킹 어려움</text><text x="620" y="184">약점: 정답 있는 영역만</text><text x="620" y="206">수학·코드·형식 (41장)</text>
+</g>
+<text x="380" y="282" text-anchor="middle" font-size="13" fill="#475569">현대 사후학습은 세 가지를 섞는다. 비용 수치는 대략적 감각이며 과제·지역에 따라 크게 다르다</text>
+</svg>

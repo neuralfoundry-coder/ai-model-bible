@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">신뢰성 체크리스트</text>
+<g font-size="13" text-anchor="middle" font-weight="700">
+<rect x="130" y="50" width="150" height="36" rx="8" fill="#E2E8F0"/><text x="205" y="73">데이터</text>
+<rect x="285" y="50" width="150" height="36" rx="8" fill="#E2E8F0"/><text x="360" y="73">학습</text>
+<rect x="440" y="50" width="150" height="36" rx="8" fill="#E2E8F0"/><text x="515" y="73">평가</text>
+<rect x="595" y="50" width="150" height="36" rx="8" fill="#E2E8F0"/><text x="670" y="73">배포</text>
+<rect x="15" y="95" width="110" height="90" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="70" y="145" fill="#1D4ED8">공정성</text>
+<rect x="15" y="195" width="110" height="90" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="70" y="245" fill="#047857">사실성</text>
+<rect x="15" y="295" width="110" height="90" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="70" y="345" fill="#B45309">출처 표시</text>
+</g>
+<g font-size="12">
+<g fill="#fff" stroke="#CBD5E1"><rect x="130" y="95" width="150" height="90" rx="8"/><rect x="285" y="95" width="150" height="90" rx="8"/><rect x="440" y="95" width="150" height="90" rx="8"/><rect x="595" y="95" width="150" height="90" rx="8"/>
+<rect x="130" y="195" width="150" height="90" rx="8"/><rect x="285" y="195" width="150" height="90" rx="8"/><rect x="440" y="195" width="150" height="90" rx="8"/><rect x="595" y="195" width="150" height="90" rx="8"/>
+<rect x="130" y="295" width="150" height="90" rx="8"/><rect x="285" y="295" width="150" height="90" rx="8"/><rect x="440" y="295" width="150" height="90" rx="8"/><rect x="595" y="295" width="150" height="90" rx="8"/></g>
+<text x="140" y="120">☐ 집단·언어별 대표성</text><text x="140" y="142">☐ 라벨러 지침·다양성</text><text x="140" y="164">☐ 데이터 카드</text>
+<text x="295" y="120">☐ 집단별 손실 감시</text><text x="295" y="142">☐ 반사실적 보강</text><text x="295" y="164">☐ Group DRO 검토</text>
+<text x="450" y="120">☐ 교차 집단별 지표</text><text x="450" y="142">☐ KoBBQ 등 지역화</text><text x="450" y="164">☐ 기준 선택 문서화</text>
+<text x="605" y="120">☐ 영향 평가</text><text x="605" y="142">☐ 이의 제기 경로</text><text x="605" y="164">☐ 배포 후 격차 감시</text>
+<text x="140" y="220">☐ 오류·중복 정리</text><text x="140" y="242">☐ 지식 기준 시점 기록</text><text x="140" y="264">☐ 출처 신뢰도</text>
+<text x="295" y="220">☐ 기권 보상</text><text x="295" y="242">☐ 보정(calibration)</text><text x="295" y="264">☐ 도구 사용 학습</text>
+<text x="450" y="220">☐ 기권 허용 채점</text><text x="450" y="242">☐ 원자적 사실 검증</text><text x="450" y="264">☐ 환각률+기권률 보고</text>
+<text x="605" y="220">☐ RAG 출처 링크</text><text x="605" y="242">☐ 불확실성 표시</text><text x="605" y="264">☐ 고위험 확인 안내</text>
+<text x="140" y="320">☐ 학습 데이터 출처</text><text x="140" y="342">☐ 라이선스 기록</text>
+<text x="295" y="320">☐ 워터마크 내장</text><text x="295" y="342">☐ 키 관리</text>
+<text x="450" y="320">☐ 의역 견고성</text><text x="450" y="342">☐ 위양성률 측정</text>
+<text x="605" y="320">☐ 워터마크 + C2PA</text><text x="605" y="342">☐ 탐지 결과 신중 사용</text><text x="605" y="364">☐ 법적 표시 의무</text>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">KL 페널티와 과최적화: 프록시 보상은 오르는데 진짜 품질은 꺾인다</text>
+<g font-size="13">
+<line x1="80" y1="280" x2="700" y2="280" stroke="#334155" stroke-width="2"/>
+<line x1="80" y1="280" x2="80" y2="60" stroke="#334155" stroke-width="2"/>
+<text x="390" y="310" text-anchor="middle">참조 모델에서 멀어진 정도  KL(π_θ ‖ π_ref) →</text>
+<text x="40" y="170" text-anchor="middle" transform="rotate(-90 40 170)">보상</text>
+<path d="M80,260 C200,180 400,110 690,70" fill="none" stroke="#F59E0B" stroke-width="3"/>
+<text x="600" y="66" fill="#B45309" font-weight="700">RM 점수(프록시)</text>
+<path d="M80,260 C180,170 260,140 340,140 C440,140 560,190 690,250" fill="none" stroke="#10B981" stroke-width="3"/>
+<text x="560" y="236" fill="#047857" font-weight="700">실제 사람 선호(골드)</text>
+<line x1="330" y1="280" x2="330" y2="132" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="330" y="125" text-anchor="middle" fill="#5B21B6" font-weight="700">적절한 β가 멈추게 하는 지점</text>
+<rect x="470" y="120" width="210" height="58" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="575" y="143" text-anchor="middle" fill="#B91C1C" font-weight="700">보상 해킹 구간</text>
+<text x="575" y="163" text-anchor="middle" fill="#B91C1C">장황함·아첨·형식 꼼수</text>
+<text x="200" y="275" fill="#64748B">β 큼 → 여기 머묾</text>
+</g>
+<text x="380" y="333" text-anchor="middle" font-size="12" fill="#64748B">개념도. 모양은 Gao 외(2023)의 합성 실험에서 보고된 경향을 단순화한 것</text>
+</svg>

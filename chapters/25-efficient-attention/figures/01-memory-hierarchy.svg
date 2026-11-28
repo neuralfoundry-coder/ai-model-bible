@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">GPU 메모리 계층 = 작업대와 창고</text>
+<g font-size="14" text-anchor="middle">
+<!-- pyramid -->
+<polygon points="200,70 260,150 140,150" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="200" y="135" font-weight="700" fill="#1D4ED8">SRAM</text>
+<polygon points="140,160 260,160 320,250 80,250" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="200" y="210" font-weight="700" fill="#B45309">HBM (GPU 메모리)</text>
+<polygon points="80,260 320,260 370,340 30,340" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="200" y="305" font-weight="700" fill="#475569">CPU 메모리</text>
+<g text-anchor="start" font-size="13">
+<text x="280" y="105" fill="#1D4ED8">약 20MB · 약 19TB/s</text>
+<text x="335" y="200" fill="#B45309">40~80GB · 1.5~2.0TB/s</text>
+<text x="385" y="300" fill="#475569">1TB 이상 · 12.8GB/s</text>
+</g>
+<text x="200" y="368" font-size="12" fill="#64748B">A100 기준 수치 [Dao 2022, 그림 1]</text>
+<!-- analogy -->
+<rect x="520" y="60" width="220" height="90" rx="12" fill="#fff" stroke="#2563EB" stroke-width="2"/>
+<text x="630" y="88" font-weight="700" fill="#1D4ED8">요리사의 작업대</text>
+<text x="630" y="110" font-size="13">좁지만 손이 바로 닿음</text>
+<text x="630" y="130" font-size="13">계산은 여기서만 일어남</text>
+<rect x="520" y="165" width="220" height="90" rx="12" fill="#fff" stroke="#F59E0B" stroke-width="2"/>
+<text x="630" y="193" font-weight="700" fill="#B45309">주방 뒤 창고</text>
+<text x="630" y="215" font-size="13">넓지만 오가는 데 시간이 듦</text>
+<text x="630" y="235" font-size="13">재료를 가지러 왕복해야 함</text>
+<rect x="520" y="270" width="220" height="70" rx="12" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<text x="630" y="298" font-weight="700" fill="#475569">시내 물류센터</text>
+<text x="630" y="320" font-size="13">아주 넓고 아주 멂</text>
+</g>
+<text x="380" y="392" text-anchor="middle" font-size="13" fill="#475569">어텐션이 느린 진짜 이유는 계산보다 '창고 왕복'(HBM 읽기·쓰기)이 많기 때문이다.</text>
+</svg>

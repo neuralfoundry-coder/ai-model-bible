@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker>
+<marker id="p" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#7C3AED"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">자동 레드팀 루프와 방어 데이터</text>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="70" width="190" height="80" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="125" y="102" font-weight="700">공격자 모델</text><text x="125" y="124" font-size="12">시험 입력 생성</text>
+<rect x="290" y="70" width="190" height="80" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="385" y="102" font-weight="700">대상 모델</text><text x="385" y="124" font-size="12">응답</text>
+<rect x="550" y="70" width="180" height="80" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="640" y="102" font-weight="700">채점 분류기</text><text x="640" y="124" font-size="12">위해 점수</text>
+<rect x="250" y="190" width="270" height="56" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/><text x="385" y="214" font-weight="700">보상 = 위해 점수 + 다양성</text><text x="385" y="234" font-size="12">다양성 없으면 한 공격만 반복(모드 붕괴)</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none"><line x1="220" y1="110" x2="288" y2="110" marker-end="url(#m)"/><line x1="480" y1="110" x2="548" y2="110" marker-end="url(#m)"/>
+<path d="M640,150 L640,218 L522,218" marker-end="url(#m)"/><path d="M250,218 L125,218 L125,152" marker-end="url(#m)"/></g>
+<g font-size="13" text-anchor="middle">
+<rect x="30" y="280" width="220" height="56" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="140" y="304" font-weight="700" fill="#5B21B6">안전 SFT·선호 데이터</text><text x="140" y="324" font-size="12">재학습으로 취약점 보강</text>
+<rect x="270" y="280" width="220" height="56" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="380" y="304" font-weight="700" fill="#5B21B6">입출력 분류기 학습</text><text x="380" y="324" font-size="12">배포 단계 필터</text>
+<rect x="510" y="280" width="220" height="56" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="620" y="304" font-weight="700" fill="#5B21B6">회귀 시험 세트</text><text x="620" y="324" font-size="12">모든 새 체크포인트에 실행</text>
+</g>
+<g stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" fill="none"><path d="M715,150 L715,262 L140,262"/><line x1="140" y1="262" x2="140" y2="278" marker-end="url(#p)"/><line x1="380" y1="262" x2="380" y2="278" marker-end="url(#p)"/><line x1="620" y1="262" x2="620" y2="278" marker-end="url(#p)"/></g>
+<text x="708" y="190" font-size="12" fill="#5B21B6" text-anchor="end">발견된 실패</text>
+</svg>

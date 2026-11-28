@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">사후학습의 첫 단계: 사전학습 모델 → SFT 모델</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="70" width="160" height="90" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="100" y="100" font-weight="700">사전학습 모델</text><text x="100" y="124">"다음 글자 잇기"</text><text x="100" y="144" font-size="12" fill="#475569">질문에 질문으로 답하기도</text>
+<rect x="230" y="60" width="200" height="110" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="330" y="88" font-weight="700" fill="#1D4ED8">지시 데이터</text>
+<text x="330" y="112" font-size="12">사람 작성 (InstructGPT ~1.3만)</text>
+<text x="330" y="130" font-size="12">공개 과제 변환 (FLAN 1,800+ 과제)</text>
+<text x="330" y="148" font-size="12">합성 (Self-Instruct, Alpaca)</text>
+<rect x="480" y="70" width="110" height="90" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="535" y="104" font-weight="700">SFT</text><text x="535" y="126" font-size="12">답변 토큰</text><text x="535" y="142" font-size="12">교차엔트로피</text>
+<rect x="630" y="70" width="110" height="90" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="685" y="104" font-weight="700">SFT 모델</text><text x="685" y="126" font-size="12">지시를 따름</text><text x="685" y="142" font-size="12">형식·말투</text>
+<line x1="180" y1="115" x2="226" y2="115" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<line x1="430" y1="115" x2="476" y2="115" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<line x1="590" y1="115" x2="626" y2="115" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<path d="M685,160 L685,215 L535,215" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<rect x="280" y="195" width="250" height="44" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="405" y="215" fill="#5B21B6" font-weight="700">다음 단계: 선호 학습</text><text x="405" y="232" font-size="12" fill="#5B21B6">RLHF(38장) · DPO(39장) · RL(41장)</text>
+<text x="380" y="275" font-size="13" fill="#475569">SFT는 '능력'을 새로 만들기보다 사전학습에서 얻은 능력을 '꺼내 쓰는 형식'을 가르친다 (표면 정렬 가설, LIMA)</text>
+</g>
+</svg>

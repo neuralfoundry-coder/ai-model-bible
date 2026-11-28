@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="Pretendard, sans-serif">
+<rect width="760" height="390" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">이중 하강: 모델이 커질수록 나빠졌다가 다시 좋아진다</text>
+<rect x="90" y="60" width="620" height="260" fill="#fff" stroke="#CBD5E1"/>
+<line x1="90" x2="710" y1="320.0" y2="320.0" stroke="#E2E8F0"/><text x="82" y="324.0" text-anchor="end" font-size="12" fill="#64748B">0.3</text>
+<line x1="90" x2="710" y1="282.9" y2="282.9" stroke="#E2E8F0"/><text x="82" y="286.9" text-anchor="end" font-size="12" fill="#64748B">1</text>
+<line x1="90" x2="710" y1="208.6" y2="208.6" stroke="#E2E8F0"/><text x="82" y="212.6" text-anchor="end" font-size="12" fill="#64748B">10</text>
+<line x1="90" x2="710" y1="134.3" y2="134.3" stroke="#E2E8F0"/><text x="82" y="138.3" text-anchor="end" font-size="12" fill="#64748B">100</text>
+<line x1="90" x2="710" y1="60.0" y2="60.0" stroke="#E2E8F0"/><text x="82" y="64.0" text-anchor="end" font-size="12" fill="#64748B">1000</text>
+<text x="112.3" y="338" text-anchor="middle" font-size="12" fill="#64748B">5</text>
+<text x="181.4" y="338" text-anchor="middle" font-size="12" fill="#64748B">10</text>
+<text x="319.7" y="338" text-anchor="middle" font-size="12" fill="#64748B">40</text>
+<text x="411.1" y="338" text-anchor="middle" font-size="12" fill="#64748B">100</text>
+<text x="549.4" y="338" text-anchor="middle" font-size="12" fill="#64748B">400</text>
+<text x="687.7" y="338" text-anchor="middle" font-size="12" fill="#64748B">1600</text>
+<rect x="90" y="60" width="229.7" height="260" fill="#DBEAFE" opacity=".35"/><rect x="319.7" y="60" width="390.3" height="260" fill="#D1FAE5" opacity=".35"/>
+<line x1="319.7" x2="319.7" y1="60" y2="320" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M112.3 302.0 L181.4 292.6 L250.6 275.8 L291.0 251.1 L309.2 226.4 L319.7 56.6 L329.2 217.0 L342.0 235.6 L388.9 258.2 L458.0 266.0 L549.4 268.2 L687.7 269.7" fill="none" stroke="#2563EB" stroke-width="3"/>
+<circle cx="112.3" cy="302.0" r="4" fill="#2563EB"/>
+<circle cx="181.4" cy="292.6" r="4" fill="#2563EB"/>
+<circle cx="250.6" cy="275.8" r="4" fill="#2563EB"/>
+<circle cx="291.0" cy="251.1" r="4" fill="#2563EB"/>
+<circle cx="309.2" cy="226.4" r="4" fill="#2563EB"/>
+<circle cx="319.7" cy="56.6" r="4" fill="#2563EB"/>
+<circle cx="329.2" cy="217.0" r="4" fill="#2563EB"/>
+<circle cx="342.0" cy="235.6" r="4" fill="#2563EB"/>
+<circle cx="388.9" cy="258.2" r="4" fill="#2563EB"/>
+<circle cx="458.0" cy="266.0" r="4" fill="#2563EB"/>
+<circle cx="549.4" cy="268.2" r="4" fill="#2563EB"/>
+<circle cx="687.7" cy="269.7" r="4" fill="#2563EB"/>
+<text x="327.7" y="80" font-size="13" fill="#991B1B">보간 임계점 p = n = 40 (MSE 1110)</text>
+<text x="102" y="80" font-size="13" fill="#1E3A8A">고전 영역: U자</text><text x="698" y="308" text-anchor="end" font-size="13" fill="#065F46">과매개변수 영역: 다시 하강</text>
+<text x="400.0" y="362" text-anchor="middle" font-size="13" fill="#475569">랜덤 ReLU 특징 수 p (로그 축)</text>
+<text x="28" y="190.0" font-size="13" fill="#475569" transform="rotate(-90 28 190.0)" text-anchor="middle">테스트 MSE (로그 축)</text>
+<text x="380" y="380" text-anchor="middle" font-size="13" fill="#475569">훈련 40개, 최소 노름 최소제곱, 10회 평균. 실제 실행 결과(code/generalization_lab.py).</text></svg>

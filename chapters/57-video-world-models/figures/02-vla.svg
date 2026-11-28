@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif">
+<rect width="760" height="320" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">VLA: 보고(Vision) 이해하고(Language) 움직인다(Action)</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="60" width="150" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="95" y="82">카메라 영상</text><text x="95" y="100" font-size="11">손목·머리 카메라</text>
+<rect x="20" y="125" width="150" height="50" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="95" y="147">지시문</text><text x="95" y="165" font-size="11">"빨래를 개 줘"</text>
+<rect x="20" y="190" width="150" height="50" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="95" y="212">로봇 상태</text><text x="95" y="230" font-size="11">관절 각도</text>
+<rect x="220" y="80" width="220" height="140" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="330" y="115" font-size="15" font-weight="700">사전학습 VLM 백본</text><text x="330" y="140">웹 이미지·텍스트 지식</text><text x="330" y="162">+ 로봇 시연 데이터</text><text x="330" y="190" font-size="11" fill="#475569">"무엇을·어디를" 이해</text>
+<rect x="490" y="60" width="250" height="70" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<text x="615" y="85" font-weight="700" fill="#6D28D9">ⓐ 이산 행동 토큰 (RT-2·OpenVLA)</text><text x="615" y="107" font-size="12">각 관절 값을 256구간 → 텍스트처럼 생성</text>
+<rect x="490" y="150" width="250" height="70" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<text x="615" y="175" font-weight="700" fill="#6D28D9">ⓑ 행동 전문가 + 플로 매칭 (π0)</text><text x="615" y="197" font-size="12">연속 행동 덩어리(50스텝)를 한 번에 생성</text>
+<rect x="540" y="245" width="150" height="45" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="615" y="273">로봇 제어 명령</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#a)">
+<line x1="170" y1="85" x2="218" y2="115"/><line x1="170" y1="150" x2="218" y2="150"/><line x1="170" y1="215" x2="218" y2="185"/>
+<line x1="440" y1="125" x2="488" y2="100"/><line x1="440" y1="170" x2="488" y2="182"/>
+<line x1="615" y1="220" x2="615" y2="243"/>
+</g>
+<text x="270" y="275" font-size="13" fill="#475569" text-anchor="middle">초당 수~수십 회 반복 (폐루프 제어)</text>
+</svg>

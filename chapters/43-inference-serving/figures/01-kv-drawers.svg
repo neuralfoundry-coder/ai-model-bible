@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">KV 캐시 서랍: 통째로 예약 vs 블록 단위 대여(PagedAttention)</text>
+<g font-size="13">
+<text x="30" y="66" font-weight="700" fill="#DC2626">① 기존: 요청마다 최대 길이만큼 연속 공간을 미리 예약</text>
+<g stroke="#64748B" stroke-width="2">
+<rect x="30" y="80" width="330" height="34" rx="6" fill="#FFF"/><rect x="30" y="80" width="110" height="34" rx="6" fill="#F59E0B"/>
+<rect x="30" y="122" width="330" height="34" rx="6" fill="#FFF"/><rect x="30" y="122" width="200" height="34" rx="6" fill="#10B981"/>
+<rect x="30" y="164" width="330" height="34" rx="6" fill="#FFF"/><rect x="30" y="164" width="60" height="34" rx="6" fill="#2563EB"/>
+</g>
+<text x="370" y="102">요청 A</text><text x="370" y="144">요청 B</text><text x="370" y="186">요청 C</text>
+<text x="195" y="222" text-anchor="middle" fill="#B91C1C">흰 칸 = 예약됐지만 쓰지 않는 낭비(내부 단편화)</text>
+
+<text x="430" y="66" font-weight="700" fill="#7C3AED">② vLLM: 고정 크기 블록(예: 16토큰)을 필요할 때 대여</text>
+<g stroke="#64748B" stroke-width="2">
+<rect x="440" y="80" width="50" height="34" rx="6" fill="#F59E0B"/><rect x="500" y="80" width="50" height="34" rx="6" fill="#10B981"/><rect x="560" y="80" width="50" height="34" rx="6" fill="#2563EB"/><rect x="620" y="80" width="50" height="34" rx="6" fill="#10B981"/><rect x="680" y="80" width="50" height="34" rx="6" fill="#F59E0B"/>
+<rect x="440" y="122" width="50" height="34" rx="6" fill="#10B981"/><rect x="500" y="122" width="50" height="34" rx="6" fill="#10B981"/><rect x="560" y="122" width="50" height="34" rx="6" fill="#FFF"/><rect x="620" y="122" width="50" height="34" rx="6" fill="#FFF"/><rect x="680" y="122" width="50" height="34" rx="6" fill="#FFF"/>
+<rect x="440" y="164" width="50" height="34" rx="6" fill="#FFF"/><rect x="500" y="164" width="50" height="34" rx="6" fill="#FFF"/><rect x="560" y="164" width="50" height="34" rx="6" fill="#FFF"/><rect x="620" y="164" width="50" height="34" rx="6" fill="#FFF"/><rect x="680" y="164" width="50" height="34" rx="6" fill="#FFF"/>
+</g>
+<text x="585" y="222" text-anchor="middle" fill="#5B21B6">흰 칸은 누구에게나 빌려줄 수 있는 빈 서랍</text>
+
+<rect x="30" y="245" width="700" height="115" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="50" y="270" font-weight="700">블록 테이블 (운영체제의 페이지 테이블과 같은 역할)</text>
+<text x="50" y="294">요청 A: 논리 블록 0 → 물리 0번, 1 → 물리 4번</text>
+<text x="50" y="316">요청 B: 0 → 1번, 1 → 3번, 2 → 5번, 3 → 6번</text>
+<text x="50" y="338">요청 C: 0 → 2번</text>
+<text x="420" y="294" fill="#047857">✓ 낭비는 마지막 블록의 빈자리뿐</text>
+<text x="420" y="316" fill="#047857">✓ 같은 프롬프트 접두사 블록은 공유</text>
+<text x="420" y="338" fill="#047857">✓ 더 많은 요청을 동시에 배치</text>
+</g>
+</svg>

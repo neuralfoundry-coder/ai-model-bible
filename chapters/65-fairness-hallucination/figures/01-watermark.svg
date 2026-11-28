@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">초록 목록 텍스트 워터마크</text>
+<text x="40" y="62" font-size="14" font-weight="700" fill="#475569">생성 (비밀 키 보유)</text>
+<g font-size="13" text-anchor="middle">
+<rect x="40" y="76" width="130" height="56" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="105" y="100">직전 토큰</text><text x="105" y="120" font-size="12">+ 비밀 키 → 시드</text>
+<rect x="200" y="76" width="220" height="56" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/>
+<rect x="210" y="86" width="60" height="36" rx="6" fill="#D1FAE5" stroke="#10B981"/><text x="240" y="109" font-size="12">초록 γ</text>
+<rect x="276" y="86" width="134" height="36" rx="6" fill="#FEE2E2" stroke="#DC2626"/><text x="343" y="109" font-size="12">빨강 1−γ</text>
+<rect x="450" y="76" width="130" height="56" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="515" y="100">초록 로짓 +δ</text><text x="515" y="120" font-size="12">후 샘플링</text>
+<rect x="610" y="76" width="120" height="56" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="670" y="108">다음 토큰</text>
+</g>
+<g stroke="#334155" stroke-width="2"><line x1="170" y1="104" x2="198" y2="104" marker-end="url(#m)"/><line x1="420" y1="104" x2="448" y2="104" marker-end="url(#m)"/><line x1="580" y1="104" x2="608" y2="104" marker-end="url(#m)"/></g>
+<text x="40" y="180" font-size="14" font-weight="700" fill="#475569">탐지 (같은 키로 다시 계산)</text>
+<g font-size="12" text-anchor="middle">
+<g transform="translate(40,195)">
+<rect x="0" y="0" width="58" height="30" rx="6" fill="#D1FAE5" stroke="#10B981"/><text x="29" y="20">토큰1</text>
+<rect x="64" y="0" width="58" height="30" rx="6" fill="#D1FAE5" stroke="#10B981"/><text x="93" y="20">토큰2</text>
+<rect x="128" y="0" width="58" height="30" rx="6" fill="#FEE2E2" stroke="#DC2626"/><text x="157" y="20">토큰3</text>
+<rect x="192" y="0" width="58" height="30" rx="6" fill="#D1FAE5" stroke="#10B981"/><text x="221" y="20">토큰4</text>
+<rect x="256" y="0" width="58" height="30" rx="6" fill="#D1FAE5" stroke="#10B981"/><text x="285" y="20">토큰5</text>
+<rect x="320" y="0" width="58" height="30" rx="6" fill="#D1FAE5" stroke="#10B981"/><text x="349" y="20">토큰6</text>
+<text x="400" y="20" text-anchor="start">⋯ T개</text>
+</g>
+</g>
+<rect x="40" y="245" width="330" height="90" rx="10" fill="#fff" stroke="#CBD5E1"/>
+<text x="55" y="270" font-size="13">초록 개수 |s|_G 를 센다</text>
+<text x="55" y="295" font-size="13">z = (|s|_G − γT) / √(Tγ(1−γ))</text>
+<text x="55" y="320" font-size="13">z 가 크면 → 워터마크 있음</text>
+<rect x="400" y="245" width="330" height="90" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="415" y="270" font-size="13" font-weight="700" fill="#B91C1C">약점</text>
+<text x="415" y="295" font-size="12">의역 · 짧은 텍스트 · 저엔트로피(코드)</text>
+<text x="415" y="318" font-size="12">공개 가중치 모델은 워터마크 없이 생성 가능</text>
+</svg>

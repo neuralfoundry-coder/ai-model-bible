@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">이 책의 여정과, 각 단계에 남는 사람의 자리</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="70" width="130" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="85" y="100" font-weight="700">기초·구조</text><text x="85" y="122" font-size="12">1–4부</text>
+<rect x="170" y="70" width="130" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="235" y="100" font-weight="700">사전학습</text><text x="235" y="122" font-size="12">5부</text>
+<rect x="320" y="70" width="130" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="385" y="100" font-weight="700">사후학습·정렬</text><text x="385" y="122" font-size="12">6부</text>
+<rect x="470" y="70" width="130" height="70" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="535" y="100" font-weight="700">모델·멀티모달</text><text x="535" y="122" font-size="12">7–8부</text>
+<rect x="612" y="70" width="136" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="680" y="100" font-weight="700">안전·에이전트·미래</text><text x="680" y="122" font-size="12">9–11부</text>
+</g>
+<g stroke="#64748B" stroke-width="2" marker-end="url(#a)"><line x1="150" y1="105" x2="166" y2="105"/><line x1="300" y1="105" x2="316" y2="105"/><line x1="450" y1="105" x2="466" y2="105"/><line x1="600" y1="105" x2="608" y2="105"/></g>
+<g font-size="13" text-anchor="middle" fill="#334155">
+<line x1="20" y1="175" x2="740" y2="175" stroke="#CBD5E1" stroke-width="2"/>
+<text x="380" y="200" font-size="15" font-weight="700" fill="#0F172A">사람이 결정하는 것</text>
+<text x="85" y="232">무엇을 풀 것인가</text><text x="85" y="252">(문제 정의)</text>
+<text x="235" y="232">무엇을 보여 줄 것인가</text><text x="235" y="252">(데이터·동의·저작권)</text>
+<text x="385" y="232">무엇이 좋은가</text><text x="385" y="252">(가치·선호·원칙)</text>
+<text x="535" y="232">충분히 좋은가</text><text x="535" y="252">(평가 기준·책임)</text>
+<text x="680" y="232">어디까지 맡길까</text><text x="680" y="252">(권한·통제·제도)</text>
+</g>
+<rect x="120" y="300" width="520" height="62" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<text x="380" y="327" text-anchor="middle" font-size="15" fill="#5B21B6" font-weight="700">모델은 '어떻게'를 점점 더 잘하게 된다.</text>
+<text x="380" y="349" text-anchor="middle" font-size="14" fill="#5B21B6">'무엇을·왜·어디까지'는 끝까지 사람의 몫으로 남겨야 할 질문이다.</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#334155"/></marker></defs>
+<rect width="760" height="280" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">Seq2Seq: 문장 전체를 벡터 하나로 압축했다가 풀어낸다</text>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="60" width="330" height="170" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/><text x="195" y="80" fill="#1D4ED8" font-weight="700">인코더 RNN</text>
+<rect x="400" y="60" width="330" height="170" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/><text x="565" y="80" fill="#047857" font-weight="700">디코더 RNN</text>
+<g fill="#fff" stroke="#2563EB" stroke-width="2"><rect x="50" y="120" width="70" height="40" rx="10"/><rect x="155" y="120" width="70" height="40" rx="10"/><rect x="260" y="120" width="70" height="40" rx="10"/></g>
+<g fill="#fff" stroke="#10B981" stroke-width="2"><rect x="420" y="120" width="70" height="40" rx="10"/><rect x="525" y="120" width="70" height="40" rx="10"/><rect x="630" y="120" width="70" height="40" rx="10"/></g>
+<text x="85" y="145">h₁</text><text x="190" y="145">h₂</text><text x="295" y="145">h₃</text><text x="455" y="145">s₁</text><text x="560" y="145">s₂</text><text x="665" y="145">s₃</text>
+<text x="85" y="210">나는</text><text x="190" y="210">학생</text><text x="295" y="210">이다</text>
+<text x="455" y="105">I</text><text x="560" y="105">am</text><text x="665" y="105">a student</text>
+<text x="455" y="210" font-size="12">&lt;시작&gt;</text><text x="560" y="210" font-size="12">I</text><text x="665" y="210" font-size="12">am</text>
+<rect x="335" y="236" width="90" height="30" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="380" y="256" font-size="13">문맥 벡터 c</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M120,140H153"/><path d="M225,140H258"/><path d="M330,140H418"/><path d="M490,140H523"/><path d="M595,140H628"/>
+<path d="M85,195V162"/><path d="M190,195V162"/><path d="M295,195V162"/><path d="M455,195V162"/><path d="M560,195V162"/><path d="M665,195V162"/>
+<path d="M455,120V110"/><path d="M560,120V110"/><path d="M665,120V110"/></g>
+<path d="M375,140 L380,236" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 4"/>
+</svg>

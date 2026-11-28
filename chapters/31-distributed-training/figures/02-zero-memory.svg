@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">ZeRO 단계별 GPU 1장당 모델 상태 메모리 (7.5B 모델, GPU 64장)</text>
+<g font-size="14">
+<text x="20" y="82">DDP (복제)</text>
+<text x="20" y="137">ZeRO-1 (옵티마이저)</text>
+<text x="20" y="192">ZeRO-2 (+기울기)</text>
+<text x="20" y="247">ZeRO-3 / FSDP (+파라미터)</text>
+</g>
+<!-- scale: 120GB -> 450px ; P=15GB(56px) G=15GB(56px) O=90GB(338px) -->
+<g>
+<rect x="230" y="62" width="56" height="30" fill="#2563EB"/><rect x="286" y="62" width="56" height="30" fill="#F59E0B"/><rect x="342" y="62" width="338" height="30" fill="#10B981"/>
+<text x="690" y="83" font-size="14" font-weight="700">120 GB</text>
+<rect x="230" y="117" width="56" height="30" fill="#2563EB"/><rect x="286" y="117" width="56" height="30" fill="#F59E0B"/><rect x="342" y="117" width="5" height="30" fill="#10B981"/>
+<text x="357" y="138" font-size="14" font-weight="700">31.4 GB</text>
+<rect x="230" y="172" width="56" height="30" fill="#2563EB"/><rect x="286" y="172" width="2" height="30" fill="#F59E0B"/><rect x="288" y="172" width="5" height="30" fill="#10B981"/>
+<text x="303" y="193" font-size="14" font-weight="700">16.6 GB</text>
+<rect x="230" y="227" width="7" height="30" fill="#2563EB"/>
+<text x="247" y="248" font-size="14" font-weight="700">1.9 GB</text>
+</g>
+<g font-size="13">
+<rect x="230" y="280" width="16" height="14" fill="#2563EB"/><text x="252" y="292">파라미터 FP16 (2Ψ)</text>
+<rect x="400" y="280" width="16" height="14" fill="#F59E0B"/><text x="422" y="292">기울기 FP16 (2Ψ)</text>
+<rect x="560" y="280" width="16" height="14" fill="#10B981"/><text x="582" y="292">Adam 상태 FP32 (12Ψ)</text>
+</g>
+<text x="380" y="320" text-anchor="middle" font-size="12" fill="#475569">Ψ=7.5B, N_d=64 일 때 [Rajbhandari 2020]의 계산. 활성화·임시 버퍼는 제외. 대가는 통신량 증가(ZeRO-3은 DDP의 약 1.5배).</text>
+</svg>

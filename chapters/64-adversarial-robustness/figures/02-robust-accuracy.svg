@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif"><rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">PGD-20 공격하 정확도 (실습 실측값)</text>
+<line x1="90" y1="280" x2="720" y2="280" stroke="#E2E8F0"/><text x="82" y="284" text-anchor="end" font-size="12" fill="#64748B">0.00</text>
+<line x1="90" y1="228" x2="720" y2="228" stroke="#E2E8F0"/><text x="82" y="232" text-anchor="end" font-size="12" fill="#64748B">0.25</text>
+<line x1="90" y1="175" x2="720" y2="175" stroke="#E2E8F0"/><text x="82" y="179" text-anchor="end" font-size="12" fill="#64748B">0.50</text>
+<line x1="90" y1="122" x2="720" y2="122" stroke="#E2E8F0"/><text x="82" y="126" text-anchor="end" font-size="12" fill="#64748B">0.75</text>
+<line x1="90" y1="70" x2="720" y2="70" stroke="#E2E8F0"/><text x="82" y="74" text-anchor="end" font-size="12" fill="#64748B">1.00</text>
+<polyline points="110,73 307,116 503,227 700,276" fill="none" stroke="#DC2626" stroke-width="3"/>
+<circle cx="110" cy="73" r="5" fill="#DC2626"/><text x="124" y="91" text-anchor="middle" font-size="12" fill="#DC2626">0.987</text>
+<circle cx="307" cy="116" r="5" fill="#DC2626"/><text x="307" y="134" text-anchor="middle" font-size="12" fill="#DC2626">0.779</text>
+<circle cx="503" cy="227" r="5" fill="#DC2626"/><text x="503" y="245" text-anchor="middle" font-size="12" fill="#DC2626">0.251</text>
+<circle cx="700" cy="276" r="5" fill="#DC2626"/><text x="700" y="294" text-anchor="middle" font-size="12" fill="#DC2626">0.019</text>
+<polyline points="110,76 307,107 503,196 700,260" fill="none" stroke="#7C3AED" stroke-width="3"/>
+<circle cx="110" cy="76" r="5" fill="#7C3AED"/><text x="124" y="66" text-anchor="middle" font-size="12" fill="#7C3AED">0.973</text>
+<circle cx="307" cy="107" r="5" fill="#7C3AED"/><text x="307" y="97" text-anchor="middle" font-size="12" fill="#7C3AED">0.823</text>
+<circle cx="503" cy="196" r="5" fill="#7C3AED"/><text x="503" y="186" text-anchor="middle" font-size="12" fill="#7C3AED">0.401</text>
+<circle cx="700" cy="260" r="5" fill="#7C3AED"/><text x="700" y="250" text-anchor="middle" font-size="12" fill="#7C3AED">0.095</text>
+<text x="110" y="305" text-anchor="middle" font-size="13">ε = 0</text>
+<text x="307" y="305" text-anchor="middle" font-size="13">ε = 0.02</text>
+<text x="503" y="305" text-anchor="middle" font-size="13">ε = 0.04</text>
+<text x="700" y="305" text-anchor="middle" font-size="13">ε = 0.06</text>
+<line x1="503" y1="70" x2="503" y2="280" stroke="#64748B" stroke-dasharray="4 4"/><text x="509" y="80" font-size="11" fill="#475569">적대적 학습 ε</text>
+<rect x="120" y="190" width="210" height="50" rx="10" fill="#fff" stroke="#CBD5E1"/><line x1="135" y1="208" x2="160" y2="208" stroke="#DC2626" stroke-width="3"/><text x="168" y="213" font-size="12">일반 학습</text><line x1="135" y1="228" x2="160" y2="228" stroke="#7C3AED" stroke-width="3"/><text x="168" y="233" font-size="12">PGD 적대적 학습</text>
+<text x="380" y="328" text-anchor="middle" font-size="12" fill="#475569">L∞ 섭동 예산 ε (픽셀 값 범위 [0,1])</text></svg>

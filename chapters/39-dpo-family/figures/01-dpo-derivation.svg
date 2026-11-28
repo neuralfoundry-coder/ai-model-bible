@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Pretendard, sans-serif">
+<rect width="760" height="430" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">DPO 유도: 보상 모델을 '정책 안으로' 접어 넣기</text>
+<g font-size="14">
+<rect x="30" y="55" width="700" height="58" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="50" y="78" font-weight="700" fill="#1D4ED8">① RLHF 목적</text>
+<text x="50" y="101">max_π  E[ r(x,y) ]  −  β · KL( π(·|x) ‖ π_ref(·|x) )</text>
+<line x1="380" y1="113" x2="380" y2="133" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="137" width="700" height="58" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="50" y="160" font-weight="700">② 닫힌 형태 최적해</text>
+<text x="50" y="183">π*(y|x) = π_ref(y|x) · exp( r(x,y) / β ) / Z(x)</text>
+<line x1="380" y1="195" x2="380" y2="215" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="219" width="700" height="58" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="50" y="242" font-weight="700" fill="#B45309">③ 뒤집기: 보상을 정책으로 표현</text>
+<text x="50" y="265">r(x,y) = β · log( π*(y|x) / π_ref(y|x) )  +  β · log Z(x)</text>
+<line x1="380" y1="277" x2="380" y2="297" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="301" width="700" height="58" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="50" y="324" font-weight="700">④ 브래들리-테리에 대입 → Z(x)가 상쇄된다</text>
+<text x="50" y="347">P(y_w ≻ y_l) = σ( r(x,y_w) − r(x,y_l) )   ← 같은 x이므로 β·log Z(x) 소거</text>
+<line x1="380" y1="359" x2="380" y2="373" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="376" width="700" height="46" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="50" y="405" font-weight="700" fill="#047857">⑤ L_DPO = − log σ( β·log[π_θ(y_w)/π_ref(y_w)] − β·log[π_θ(y_l)/π_ref(y_l)] )</text>
+</g>
+</svg>

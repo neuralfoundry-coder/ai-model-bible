@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">벤치마크 오염: 어떻게 새고, 어떻게 막는가</text>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="60" width="180" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="120" y="88" font-weight="700">벤치마크 공개</text><text x="120" y="110" font-size="12">GitHub · 논문 · 블로그</text>
+<rect x="290" y="60" width="180" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="380" y="88" font-weight="700">웹에 복제·해설</text><text x="380" y="110" font-size="12">문제집 사이트 · 포럼</text>
+<rect x="550" y="60" width="180" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="640" y="88" font-weight="700">크롤 → 학습 데이터</text><text x="640" y="110" font-size="12">모델이 정답을 '기억'</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#m)"><line x1="210" y1="95" x2="287" y2="95"/><line x1="470" y1="95" x2="547" y2="95"/></g>
+<g font-size="13">
+<rect x="30" y="160" width="700" height="120" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="50" y="186" font-weight="700" fill="#5B21B6">방어</text>
+<text x="50" y="210">① 학습 데이터에서 벤치마크 n-gram 제거(13-gram 등) · 카나리 문자열 검색</text>
+<text x="50" y="232">② 비공개 테스트셋·주기적 갱신(LiveCodeBench, SWE-bench 신규 이슈) · 모델 컷오프 이후 문제만 사용</text>
+<text x="50" y="254">③ 탐지: 문항 변형 시 성능 급락 여부, 선택지 순서 바꾸기, 정답 그대로 생성 가능 여부(멤버십 추론)</text>
+<text x="50" y="274" fill="#475569">→ 보고서에 오염 분석 결과를 함께 공개하는 것이 좋은 관행</text>
+</g>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="440" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">OpenAI 학습 파이프라인의 세 세대</text>
+<text x="16" y="86" font-size="13" font-weight="700" fill="#334155">① GPT-3 (2020)</text>
+<rect x="16.0" y="96" width="357.0" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="194.5" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">사전학습</text>
+<text x="194.5" y="137" text-anchor="middle" font-size="10.5" fill="#334155">다음 토큰 예측</text>
+<text x="194.5" y="151" text-anchor="middle" font-size="10.5" fill="#334155">약 300B 토큰</text>
+<line x1="374.0" y1="132" x2="386.0" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="96" width="357.0" height="72" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="565.5" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">프롬프트</text>
+<text x="565.5" y="137" text-anchor="middle" font-size="10.5" fill="#334155">퓨샷 예시만</text>
+<text x="565.5" y="151" text-anchor="middle" font-size="10.5" fill="#334155">가중치 갱신 없음</text>
+<text x="16" y="196" font-size="13" font-weight="700" fill="#334155">② InstructGPT·ChatGPT (2022)</text>
+<rect x="16.0" y="206" width="171.5" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="101.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">사전학습</text>
+<text x="101.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">GPT-3 계열</text>
+<line x1="188.5" y1="242" x2="200.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="206" width="171.5" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="287.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">SFT</text>
+<text x="287.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">라벨러 시연</text>
+<text x="287.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">약 1.3만 개</text>
+<line x1="374.0" y1="242" x2="386.0" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="206" width="171.5" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="472.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">보상 모델</text>
+<text x="472.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">답변 순위 비교</text>
+<line x1="559.5" y1="242" x2="571.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="206" width="171.5" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="658.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">PPO</text>
+<text x="658.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">RM 보상 −</text>
+<text x="658.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">β·KL(π‖SFT)</text>
+<text x="16" y="306" font-size="13" font-weight="700" fill="#334155">③ o-시리즈·GPT-5 (2024–)</text>
+<rect x="16.0" y="316" width="171.5" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="101.8" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">사전학습</text>
+<text x="101.8" y="357" text-anchor="middle" font-size="10.5" fill="#334155">세부 비공개</text>
+<line x1="188.5" y1="352" x2="200.5" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="316" width="171.5" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="287.2" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">SFT</text>
+<text x="287.2" y="357" text-anchor="middle" font-size="10.5" fill="#334155">추론 형식·도구</text>
+<line x1="374.0" y1="352" x2="386.0" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="316" width="171.5" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="472.8" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">추론 RL</text>
+<text x="472.8" y="357" text-anchor="middle" font-size="10.5" fill="#334155">검증 가능한 보상</text>
+<text x="472.8" y="371" text-anchor="middle" font-size="10.5" fill="#334155">긴 사고 사슬</text>
+<line x1="559.5" y1="352" x2="571.5" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="316" width="171.5" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="658.2" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">안전 학습</text>
+<text x="658.2" y="357" text-anchor="middle" font-size="10.5" fill="#334155">safe completions</text>
+<text x="658.2" y="371" text-anchor="middle" font-size="10.5" fill="#334155">라우터</text>
+<text x="380" y="426" text-anchor="middle" font-size="11" fill="#64748B">③의 구체 알고리즘·데이터는 공개되지 않음. 단계 구성은 시스템 카드·블로그의 서술 수준</text>
+</svg>

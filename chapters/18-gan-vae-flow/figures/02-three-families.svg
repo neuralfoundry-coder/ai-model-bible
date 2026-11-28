@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">생성 모델 세 가족: 무엇을 계산할 수 있느냐가 다르다</text>
+<g font-size="13.5" text-anchor="middle">
+<rect x="30" y="55" width="225" height="225" rx="10" fill="#fff" stroke="#DC2626" stroke-width="2"/><text x="142" y="82" font-weight="700" fill="#B91C1C" font-size="15">GAN</text>
+<text x="142" y="112">z → G → x̂ → D</text><text x="142" y="145">✓ 선명한 샘플</text><text x="142" y="168">✗ 가능도 p(x) 없음</text><text x="142" y="191">✗ 학습 불안정·모드 붕괴</text><text x="142" y="240" fill="#64748B" font-size="12.5">StyleGAN, BigGAN</text>
+<rect x="268" y="55" width="225" height="225" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="380" y="82" font-weight="700" fill="#1D4ED8" font-size="15">VAE</text>
+<text x="380" y="112">x → 인코더 → μ,σ → z → 디코더</text><text x="380" y="145">✓ 안정적, 잠재공간 매끈</text><text x="380" y="168">✓ 가능도 하한(ELBO)</text><text x="380" y="191">✗ 샘플이 흐릿한 경향</text><text x="380" y="240" fill="#64748B" font-size="12.5">VQ-VAE, LDM의 오토인코더</text>
+<rect x="506" y="55" width="225" height="225" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/><text x="618" y="82" font-weight="700" fill="#047857" font-size="15">정규화 흐름</text>
+<text x="618" y="112">z ⇄ f₁ ⇄ f₂ ⇄ … ⇄ x (가역)</text><text x="618" y="145">✓ 정확한 log p(x)</text><text x="618" y="168">✓ 정확한 역변환</text><text x="618" y="191">✗ 구조 제약, 큰 모델 필요</text><text x="618" y="240" fill="#64748B" font-size="12.5">RealNVP, Glow → Flow Matching</text>
+</g></svg>

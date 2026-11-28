@@ -1,7 +1,18 @@
 torch>=2.4
+torchvision
 transformers>=4.45
 peft>=0.13
+trl
 datasets
 accelerate
-trl          # 37장 SFTTrainer 예시
-# bitsandbytes  # GPU에서 --qlora 사용 시
+scikit-learn
+xgboost
+lightgbm
+catboost
+gymnasium
+umap-learn
+pymc
+opacus
+lm-eval
+numpy
+# bitsandbytes  # NVIDIA GPU에서 37장 --qlora 사용 시

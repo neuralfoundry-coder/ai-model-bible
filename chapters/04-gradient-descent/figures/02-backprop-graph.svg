@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<defs>
+<marker id="k" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12z" fill="#64748B"/></marker>
+<marker id="r" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12z" fill="#DC2626"/></marker>
+</defs>
+<text x="380" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">계산 그래프: 값은 앞으로(회색), 기울기는 뒤로(빨강)</text>
+<text x="380" y="54" text-anchor="middle" font-size="15" fill="#334155">L = (a·b + sin a)²,   a = 2,  b = −3</text>
+<g font-size="15">
+<!-- nodes -->
+<rect x="30" y="100" width="110" height="56" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="85" y="125" text-anchor="middle" font-weight="700">a = 2</text><text x="85" y="146" text-anchor="middle" font-size="13" fill="#DC2626">∂L/∂a = 34.78</text>
+<rect x="30" y="250" width="110" height="56" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="85" y="275" text-anchor="middle" font-weight="700">b = −3</text><text x="85" y="296" text-anchor="middle" font-size="13" fill="#DC2626">∂L/∂b = −20.36</text>
+<rect x="230" y="190" width="120" height="56" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="290" y="215" text-anchor="middle" font-weight="700">c = a·b = −6</text><text x="290" y="236" text-anchor="middle" font-size="13" fill="#DC2626">∂L/∂c = −10.18</text>
+<rect x="230" y="80" width="120" height="56" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="290" y="105" text-anchor="middle" font-weight="700">s = sin a = 0.91</text><text x="290" y="126" text-anchor="middle" font-size="13" fill="#DC2626">∂L/∂s = −10.18</text>
+<rect x="440" y="140" width="130" height="56" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="505" y="165" text-anchor="middle" font-weight="700">d = c + s = −5.09</text><text x="505" y="186" text-anchor="middle" font-size="13" fill="#DC2626">∂L/∂d = 2d = −10.18</text>
+<rect x="620" y="140" width="120" height="56" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="680" y="165" text-anchor="middle" font-weight="700">L = d² = 25.92</text><text x="680" y="186" text-anchor="middle" font-size="13" fill="#DC2626">∂L/∂L = 1</text>
+</g>
+<!-- forward edges -->
+<g stroke="#64748B" stroke-width="2" fill="none" marker-end="url(#k)">
+<path d="M140 120 L228 110"/><path d="M140 136 L228 206"/><path d="M140 270 L228 230"/>
+<path d="M350 108 L438 156"/><path d="M350 218 L438 180"/><path d="M570 168 L618 168"/>
+</g>
+<!-- backward edges (offset) -->
+<g stroke="#DC2626" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#r)">
+<path d="M618 190 L572 190"/><path d="M438 196 L352 238"/><path d="M438 146 L352 96"/>
+<path d="M228 126 L142 146"/><path d="M228 244 L142 290"/><path d="M228 196 L142 156"/>
+</g>
+<g font-size="13" fill="#991B1B">
+<text x="150" y="336">곱셈 노드: 상대편 값을 곱해 돌려준다 → ∂c/∂a = b,  ∂c/∂b = a</text>
+<text x="150" y="356">덧셈 노드: 기울기를 그대로 나눠 준다 → ∂d/∂c = ∂d/∂s = 1</text>
+<text x="150" y="376">a는 두 길(c, s)로 L에 영향 → 두 길의 기울기를 더한다: (−10.18)(−3) + (−10.18)·cos 2 = 34.78</text>
+</g>
+</svg>

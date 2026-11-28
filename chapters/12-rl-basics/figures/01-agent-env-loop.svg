@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">강화학습의 기본 루프: 관찰 → 행동 → 보상과 다음 상태 → 다시 관찰</text>
+<g font-size="15" text-anchor="middle">
+<rect x="60" y="120" width="220" height="110" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="170" y="155" font-size="18" font-weight="700" fill="#1D4ED8">에이전트</text>
+<text x="170" y="182">정책 π(a | s)</text>
+<text x="170" y="206" font-size="13" fill="#475569">가치 V(s), Q(s, a)</text>
+<rect x="480" y="120" width="220" height="110" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="590" y="155" font-size="18" font-weight="700" fill="#047857">환경</text>
+<text x="590" y="182">전이 P(s′ | s, a)</text>
+<text x="590" y="206" font-size="13" fill="#475569">보상 R(s, a)</text>
+<path d="M170,120 C170,60 590,60 590,118" fill="none" stroke="#F59E0B" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="320" y="58" width="120" height="30" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="380" y="79">행동 aₜ</text>
+<path d="M590,230 C590,300 170,300 170,232" fill="none" stroke="#7C3AED" stroke-width="3" marker-end="url(#ar)"/>
+<rect x="285" y="276" width="190" height="30" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="380" y="297">다음 상태 sₜ₊₁, 보상 rₜ₊₁</text>
+<text x="380" y="180" font-size="13" fill="#334155">목표: 누적 할인 보상</text>
+<text x="380" y="202" font-size="14" fill="#B91C1C" font-weight="700">Gₜ = rₜ₊₁ + γ rₜ₊₂ + γ² rₜ₊₃ + …</text>
+<text x="380" y="340" font-size="13" fill="#475569">지도학습과 달리 정답 행동은 주어지지 않는다. 보상은 늦게, 드물게, 잡음과 함께 온다.</text>
+</g>
+</svg>

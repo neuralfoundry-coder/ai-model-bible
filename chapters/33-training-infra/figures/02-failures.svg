@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">Llama 3 405B 사전학습 54일 동안의 작업 중단 466회</text>
+<g font-size="14">
+<text x="20" y="82">계획된 중단</text><rect x="200" y="62" width="44" height="30" fill="#64748B"/><text x="252" y="83">47 (펌웨어 업그레이드·설정 변경 등)</text>
+<text x="20" y="137">예기치 않은 중단</text><rect x="200" y="117" width="524" height="30" fill="#E2E8F0"/><text x="714" y="138" text-anchor="end" font-weight="700">419</text>
+<text x="20" y="182" fill="#475569">  └ 결함 GPU</text><rect x="200" y="162" width="185" height="26" fill="#DC2626"/><text x="393" y="181">148</text>
+<text x="20" y="222" fill="#475569">  └ GPU HBM3 메모리</text><rect x="200" y="202" width="90" height="26" fill="#F59E0B"/><text x="298" y="221">72</text>
+<text x="20" y="262" fill="#475569">  └ 그 밖의 원인</text><rect x="200" y="242" width="249" height="26" fill="#94A3B8"/><text x="457" y="261">199 (소프트웨어, 네트워크, 호스트 등)</text>
+</g>
+<text x="380" y="292" text-anchor="middle" font-size="12" fill="#475569">출처: [Grattafiori 2024]. 예기치 않은 중단의 약 78%가 하드웨어 문제로 확인 또는 추정, 평균 약 3시간에 한 번.</text>
+</svg>

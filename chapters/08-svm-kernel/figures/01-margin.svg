@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">최대 마진: 가장 넓은 '도로'의 한가운데에 경계를 긋는다</text>
+<g font-size="14">
+<rect x="40" y="55" width="440" height="300" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<!-- margin band: lines y = x*0.6 + c -->
+<polygon points="60,250 460,10 460,130 60,370" fill="#EDE9FE" opacity="0.0"/>
+<line x1="60" y1="290" x2="460" y2="90" stroke="#7C3AED" stroke-width="2" stroke-dasharray="7 5"/>
+<line x1="60" y1="330" x2="460" y2="130" stroke="#10B981" stroke-width="3"/>
+<line x1="90" y1="355" x2="460" y2="170" stroke="#7C3AED" stroke-width="2" stroke-dasharray="7 5"/>
+
+<!-- class A (blue circles) upper-left -->
+<g fill="#2563EB"><circle cx="100" cy="150" r="8"/><circle cx="150" cy="110" r="8"/><circle cx="90" cy="210" r="8"/><circle cx="200" cy="150" r="8"/><circle cx="250" cy="100" r="8"/><circle cx="140" cy="190" r="8"/></g>
+<circle cx="220" cy="210" r="8" fill="#2563EB" stroke="#7C3AED" stroke-width="4"/>
+<circle cx="340" cy="150" r="8" fill="#2563EB" stroke="#7C3AED" stroke-width="4"/>
+<!-- class B (orange squares) lower-right -->
+<g fill="#F59E0B"><rect x="352" y="252" width="16" height="16"/><rect x="412" y="222" width="16" height="16"/><rect x="302" y="302" width="16" height="16"/><rect x="422" y="282" width="16" height="16"/><rect x="372" y="312" width="16" height="16"/></g>
+<rect x="272" y="252" width="16" height="16" fill="#F59E0B" stroke="#7C3AED" stroke-width="4"/>
+<text x="370" y="128" fill="#5B21B6" transform="rotate(-26.57 370 128)">w·x + b = +1</text>
+<text x="80" y="312" fill="#047857" font-weight="700" transform="rotate(-26.57 80 312)">w·x + b = 0</text>
+<text x="120" y="332" fill="#5B21B6" transform="rotate(-26.57 120 332)">w·x + b = −1</text>
+<line x1="306" y1="167" x2="338" y2="231" stroke="#DC2626" stroke-width="2"/>
+<text x="335" y="190" fill="#DC2626" font-weight="700">2/‖w‖</text>
+</g>
+<g font-size="14">
+<rect x="505" y="55" width="225" height="300" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="617" y="85" text-anchor="middle" font-weight="700">읽는 법</text>
+<line x1="525" y1="112" x2="560" y2="112" stroke="#10B981" stroke-width="3"/><text x="570" y="117">결정 경계</text>
+<line x1="525" y1="142" x2="560" y2="142" stroke="#7C3AED" stroke-width="2" stroke-dasharray="7 5"/><text x="570" y="147">마진 경계</text>
+<circle cx="542" cy="172" r="8" fill="#2563EB" stroke="#7C3AED" stroke-width="4"/><text x="570" y="177">서포트 벡터</text>
+<text x="525" y="215" font-size="13" fill="#334155">경계는 서포트 벡터</text>
+<text x="525" y="235" font-size="13" fill="#334155">세 점만으로 결정된다.</text>
+<text x="525" y="260" font-size="13" fill="#334155">나머지 점을 지우거나</text>
+<text x="525" y="280" font-size="13" fill="#334155">옮겨도(마진 밖이면)</text>
+<text x="525" y="300" font-size="13" fill="#334155">경계는 그대로다.</text>
+<text x="525" y="335" font-size="13" fill="#64748B">목표: min ½‖w‖²</text>
+</g>
+</svg>

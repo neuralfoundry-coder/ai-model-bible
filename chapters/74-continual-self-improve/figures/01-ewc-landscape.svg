@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">파라미터 공간에서 본 망각과 EWC</text>
+<ellipse cx="270" cy="200" rx="200" ry="55" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<ellipse cx="270" cy="200" rx="110" ry="28" fill="#BFDBFE" stroke="#2563EB" stroke-width="2"/>
+<text x="120" y="275" font-size="14" fill="#1D4ED8">과제 A의 저손실 영역 (가로로 길다 = 그 방향은 덜 중요)</text>
+<ellipse cx="470" cy="160" rx="55" ry="120" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" fill-opacity="0.7"/>
+<text x="520" y="62" font-size="14" fill="#B45309">과제 B의 저손실 영역</text>
+<circle cx="270" cy="200" r="7" fill="#2563EB"/><text x="250" y="190" font-size="14" text-anchor="end">θ*A</text>
+<circle cx="470" cy="120" r="7" fill="#DC2626"/>
+<line x1="277" y1="196" x2="462" y2="124" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="560" y="115" font-size="14" fill="#DC2626">일반 SGD: B만 보고 이동</text><text x="560" y="135" font-size="14" fill="#DC2626">→ A 영역 이탈 (망각)</text>
+<circle cx="440" cy="200" r="7" fill="#10B981"/>
+<line x1="278" y1="200" x2="432" y2="200" stroke="#10B981" stroke-width="2.5"/>
+<text x="560" y="205" font-size="14" fill="#047857">EWC: 중요하지 않은 방향으로만</text><text x="560" y="225" font-size="14" fill="#047857">이동 → A·B 겹치는 곳</text>
+<text x="380" y="330" text-anchor="middle" font-size="14" fill="#475569">손실 = L_B(θ) + (λ/2) Σ F_i (θ_i − θ*A,i)²  — 피셔 F_i가 큰 방향일수록 강하게 묶는다</text>
+</svg>

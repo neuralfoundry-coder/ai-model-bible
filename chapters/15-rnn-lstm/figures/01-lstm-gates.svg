@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#334155"/></marker></defs>
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">LSTM 셀: 세 개의 게이트가 기억의 '컨베이어 벨트'를 조절한다</text>
+<rect x="120" y="60" width="520" height="240" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<line x1="40" y1="100" x2="720" y2="100" stroke="#10B981" stroke-width="4" marker-end="url(#a)"/>
+<text x="60" y="88" font-size="14" fill="#047857" font-weight="700">c₍ₜ₋₁₎</text><text x="690" y="88" font-size="14" fill="#047857" font-weight="700">cₜ</text>
+<text x="380" y="82" text-anchor="middle" font-size="12.5" fill="#047857">셀 상태(장기 기억) — 곱셈·덧셈만 거쳐 기울기가 잘 흐른다</text>
+<g font-size="15" text-anchor="middle">
+<circle cx="250" cy="100" r="16" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="250" y="106">×</text>
+<circle cx="400" cy="100" r="16" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="400" y="106">+</text>
+<rect x="215" y="200" width="70" height="40" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="250" y="226">f 망각</text>
+<rect x="315" y="200" width="70" height="40" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="350" y="226">i 입력</text>
+<rect x="415" y="200" width="70" height="40" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="450" y="226">c̃ 후보</text>
+<rect x="515" y="200" width="70" height="40" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="550" y="226">o 출력</text>
+<circle cx="400" cy="160" r="14" fill="#fff" stroke="#334155" stroke-width="2"/><text x="400" y="166">×</text>
+<circle cx="580" cy="150" r="14" fill="#fff" stroke="#334155" stroke-width="2"/><text x="580" y="156">×</text>
+<rect x="545" y="110" width="70" height="26" rx="8" fill="#F1F5F9" stroke="#64748B" stroke-width="1.5"/><text x="580" y="128" font-size="13">tanh</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M250,200 V118"/><path d="M350,200 V172 L386,164"/><path d="M450,200 V172 L414,164"/><path d="M400,146 V118"/>
+<path d="M580,104 V108"/><path d="M550,200 V180 L568,160"/><path d="M580,164 V300 V320 H720"/></g>
+<path d="M40,280 H560 V242 M450,280 V242 M350,280 V242 M250,280 V242" stroke="#64748B" stroke-width="2" fill="none"/>
+<g font-size="14"><text x="40" y="272" fill="#334155">h₍ₜ₋₁₎, xₜ</text><text x="660" y="314" fill="#7C3AED" font-weight="700">hₜ</text></g>
+<text x="380" y="345" text-anchor="middle" font-size="13" fill="#475569">게이트 = σ(W[h,x]+b) ∈ (0,1): 0이면 닫힘, 1이면 열림.  cₜ = f⊙c₍ₜ₋₁₎ + i⊙c̃,  hₜ = o⊙tanh(cₜ)</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">투기적 디코딩: 작은 모델이 초안, 큰 모델이 한 번에 검증</text>
+<g font-size="13" text-anchor="middle">
+<text x="80" y="80" font-weight="700" fill="#B45309">초안 모델</text><text x="80" y="98" fill="#B45309">(작고 빠름)</text>
+<rect x="160" y="62" width="90" height="40" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="205" y="87">The</text>
+<rect x="260" y="62" width="90" height="40" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="305" y="87">sky</text>
+<rect x="360" y="62" width="90" height="40" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="405" y="87">looks</text>
+<rect x="460" y="62" width="90" height="40" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="505" y="87">green</text>
+<text x="640" y="87" fill="#B45309">k=4 토큰 순차 생성</text>
+<text x="80" y="160" font-weight="700" fill="#1D4ED8">목표 모델</text><text x="80" y="178" fill="#1D4ED8">(크고 느림)</text>
+<rect x="160" y="140" width="390" height="44" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="355" y="167">한 번의 순전파로 4개 위치의 확률을 동시에 계산</text>
+<text x="640" y="167" fill="#1D4ED8">병렬 검증 1회</text>
+<rect x="160" y="215" width="90" height="40" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="205" y="240">The ✓</text>
+<rect x="260" y="215" width="90" height="40" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="305" y="240">sky ✓</text>
+<rect x="360" y="215" width="90" height="40" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="405" y="240">looks ✓</text>
+<rect x="460" y="215" width="90" height="40" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="505" y="240">green ✗→blue</text>
+<text x="640" y="232" fill="#047857">3개 수락 + 1개 교정</text><text x="640" y="250" fill="#047857">= 목표 모델 1회에 4토큰</text>
+</g>
+<text x="380" y="288" text-anchor="middle" font-size="12" fill="#64748B">수락-거절 규칙 덕분에 출력 분포는 목표 모델 단독과 정확히 같다 (greedy면 출력 문자열도 같다)</text>
+</svg>

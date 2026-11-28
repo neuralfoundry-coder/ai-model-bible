@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">하이브리드: 일기장 층 여러 개 + 가끔 서재 층</text>
+<g font-size="13" text-anchor="middle">
+<text x="140" y="66" font-size="15" font-weight="700">순수 트랜스포머</text>
+<text x="380" y="66" font-size="15" font-weight="700">Jamba (1 : 7)</text>
+<text x="620" y="66" font-size="15" font-weight="700">Qwen3-Next (1 : 3)</text>
+<g>
+<rect x="80" y="80" width="120" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB"/><rect x="80" y="108" width="120" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB"/><rect x="80" y="136" width="120" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB"/><rect x="80" y="164" width="120" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB"/><rect x="80" y="192" width="120" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB"/><rect x="80" y="220" width="120" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB"/><rect x="80" y="248" width="120" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB"/><rect x="80" y="276" width="120" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB"/>
+</g>
+<g fill="#D1FAE5" stroke="#10B981">
+<rect x="320" y="80" width="120" height="24" rx="5"/><rect x="320" y="108" width="120" height="24" rx="5"/><rect x="320" y="136" width="120" height="24" rx="5"/><rect x="320" y="192" width="120" height="24" rx="5"/><rect x="320" y="220" width="120" height="24" rx="5"/><rect x="320" y="248" width="120" height="24" rx="5"/><rect x="320" y="276" width="120" height="24" rx="5"/></g>
+<rect x="320" y="164" width="120" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<g fill="#FEF3C7" stroke="#F59E0B">
+<rect x="560" y="80" width="120" height="24" rx="5"/><rect x="560" y="108" width="120" height="24" rx="5"/><rect x="560" y="136" width="120" height="24" rx="5"/><rect x="560" y="192" width="120" height="24" rx="5"/><rect x="560" y="220" width="120" height="24" rx="5"/><rect x="560" y="248" width="120" height="24" rx="5"/></g>
+<rect x="560" y="164" width="120" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><rect x="560" y="276" width="120" height="24" rx="5" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<g font-size="11"><text x="140" y="96">어텐션</text><text x="380" y="96">Mamba</text><text x="380" y="180" fill="#1D4ED8">어텐션</text><text x="620" y="96">Gated DeltaNet</text><text x="620" y="180" fill="#1D4ED8">게이트 어텐션</text><text x="620" y="292" fill="#1D4ED8">게이트 어텐션</text></g>
+<text x="140" y="322" fill="#475569">KV 캐시: 8층 모두</text>
+<text x="380" y="322" fill="#475569">KV 캐시: 8층 중 1층</text>
+<text x="620" y="322" fill="#475569">KV 캐시: 4층 중 1층</text>
+</g>
+<text x="380" y="350" text-anchor="middle" font-size="13" fill="#475569">일기장 층이 대부분의 흐름을 싸게 처리하고, 드문드문 놓인 어텐션 층이 '정확히 다시 찾아보기'를 맡는다. (MoE 등 세부 생략)</text>
+</svg>

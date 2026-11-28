@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Pretendard, sans-serif">
+<rect width="760" height="440" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">트랜스포머 가족 나무 (대표 모델만)</text>
+<g font-size="13" text-anchor="middle">
+<rect x="300" y="50" width="160" height="40" rx="10" fill="#0F172A"/><text x="380" y="75" fill="#fff" font-weight="700">Transformer 2017</text>
+<g stroke="#64748B" stroke-width="2" fill="none"><path d="M380 90 V110 H130 V125"/><path d="M380 90 V125"/><path d="M380 110 H630 V125"/></g>
+<rect x="40" y="125" width="180" height="36" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="130" y="148" font-weight="700" fill="#B45309">인코더 전용</text>
+<rect x="290" y="125" width="180" height="36" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="380" y="148" font-weight="700" fill="#047857">인코더-디코더</text>
+<rect x="540" y="125" width="180" height="36" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="630" y="148" font-weight="700" fill="#1D4ED8">디코더 전용</text>
+<g fill="#fff" stroke-width="2">
+<rect x="50" y="180" width="160" height="30" rx="8" stroke="#F59E0B"/><rect x="50" y="220" width="160" height="30" rx="8" stroke="#F59E0B"/><rect x="50" y="260" width="160" height="30" rx="8" stroke="#F59E0B"/><rect x="50" y="300" width="160" height="30" rx="8" stroke="#F59E0B"/><rect x="50" y="340" width="160" height="30" rx="8" stroke="#F59E0B"/>
+<rect x="300" y="180" width="160" height="30" rx="8" stroke="#10B981"/><rect x="300" y="220" width="160" height="30" rx="8" stroke="#10B981"/><rect x="300" y="260" width="160" height="30" rx="8" stroke="#10B981"/><rect x="300" y="300" width="160" height="30" rx="8" stroke="#10B981"/><rect x="300" y="340" width="160" height="30" rx="8" stroke="#10B981"/>
+<rect x="550" y="180" width="160" height="30" rx="8" stroke="#2563EB"/><rect x="550" y="220" width="160" height="30" rx="8" stroke="#2563EB"/><rect x="550" y="260" width="160" height="30" rx="8" stroke="#2563EB"/><rect x="550" y="300" width="160" height="30" rx="8" stroke="#2563EB"/><rect x="550" y="340" width="160" height="30" rx="8" stroke="#2563EB"/>
+</g>
+<text x="130" y="200">BERT 2018</text><text x="130" y="240">RoBERTa · ALBERT 2019</text><text x="130" y="280">ELECTRA 2020</text><text x="130" y="320">DeBERTa 2020</text><text x="130" y="360">ModernBERT 2024</text>
+<text x="380" y="200">T5 2019</text><text x="380" y="240">BART 2019</text><text x="380" y="280">mT5 2020</text><text x="380" y="320">Flan-T5 2022</text><text x="380" y="360">Whisper 2022 (음성)</text>
+<text x="630" y="200">GPT 2018 · GPT-2 2019</text><text x="630" y="240">GPT-3 2020</text><text x="630" y="280">PaLM 2022 · LLaMA 2023</text><text x="630" y="320">GPT-4 · Claude · Gemini</text><text x="630" y="360">Qwen·DeepSeek·EXAONE</text>
+<text x="130" y="398" fill="#B45309">검색 임베딩·분류에서 현역</text>
+<text x="380" y="398" fill="#047857">번역·음성 인식에서 현역</text>
+<text x="630" y="398" fill="#1D4ED8">거대 언어 모델의 주류</text>
+</g>
+<text x="380" y="428" text-anchor="middle" font-size="12" fill="#64748B">연도는 논문·발표 기준. 상용 모델 일부는 구조가 공개되지 않았으나 디코더 전용으로 널리 알려져 있다.</text>
+</svg>

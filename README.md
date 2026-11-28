@@ -4,8 +4,8 @@
 
 고전 머신러닝에서 트랜스포머, 거대 언어 모델, AI 에이전트 보안까지 다루는 **2,000쪽 규모 한국어 AI 모델 학습서**의 원고 저장소입니다.
 
-- 지은이: **neuralfoundry-coder** (YATAV CPO)
-- 상태: 미리보기판. 목차 전체와 샘플 3개 장(20·37·70장)을 수록했습니다.
+- 지은이: **neuralfoundry-coder** ([YATAV](https://www.yatavai.com/) CPO)
+- 상태: 초판 원고 1.0 — 11부 76장 + 부록 A–E, 도식 188개, 실행 예제 57개 (B5 약 800쪽)
 - 전체 목차: [TOC.md](TOC.md) · 집필 규칙: [STYLE.md](STYLE.md)
 
 ## 구성

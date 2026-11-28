@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#64748B"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">어떤 실습 환경을 고를까?</text>
+<rect x="290" y="52" width="180" height="46" rx="10" fill="#fff" stroke="#0F172A" stroke-width="2"/><text x="380" y="81" text-anchor="middle" font-size="16" font-weight="700">실습 시작</text>
+<g stroke="#64748B" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="380" y1="98" x2="380" y2="128"/>
+<line x1="290" y1="152" x2="140" y2="152"/><line x1="140" y1="152" x2="140" y2="258"/>
+<line x1="380" y1="176" x2="380" y2="206"/>
+<line x1="470" y1="230" x2="620" y2="230"/><line x1="620" y1="230" x2="620" y2="258"/>
+<line x1="380" y1="254" x2="380" y2="284"/>
+<line x1="290" y1="230" x2="260" y2="230"/>
+</g>
+<rect x="290" y="128" width="180" height="48" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="380" y="149" text-anchor="middle" font-size="14">CPU에서 몇 분 안에</text><text x="380" y="167" text-anchor="middle" font-size="14">끝나는 실습인가?</text>
+<text x="215" y="144" text-anchor="middle" font-size="13" fill="#2563EB">예</text>
+<text x="392" y="196" font-size="13" fill="#F59E0B">아니오</text>
+<rect x="290" y="206" width="180" height="48" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="380" y="227" text-anchor="middle" font-size="14">NVIDIA GPU나</text><text x="380" y="245" text-anchor="middle" font-size="14">Apple 실리콘 보유?</text>
+<text x="545" y="222" text-anchor="middle" font-size="13" fill="#10B981">NVIDIA</text>
+<text x="252" y="222" text-anchor="end" font-size="13" fill="#7C3AED">Apple</text>
+<text x="392" y="275" font-size="13" fill="#64748B">없음</text>
+<rect x="50" y="260" width="180" height="70" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="140" y="288" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">노트북 CPU</text><text x="140" y="310" text-anchor="middle" font-size="13" fill="#475569">venv/uv + requirements</text>
+<rect x="180" y="336" width="160" height="50" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2"/><text x="260" y="358" text-anchor="middle" font-size="14" font-weight="700" fill="#6D28D9">Apple MPS</text><text x="260" y="376" text-anchor="middle" font-size="12" fill="#475569">bitsandbytes 제외</text>
+<line x1="260" y1="230" x2="260" y2="334" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="530" y="260" width="180" height="70" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/><text x="620" y="288" text-anchor="middle" font-size="15" font-weight="700" fill="#047857">로컬 CUDA</text><text x="620" y="310" text-anchor="middle" font-size="13" fill="#475569">드라이버 + PyTorch 휠</text>
+<rect x="360" y="286" width="150" height="100" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="435" y="312" text-anchor="middle" font-size="15" font-weight="700">Colab / 클라우드</text><text x="435" y="336" text-anchor="middle" font-size="12" fill="#475569">짧은 실험: Colab</text><text x="435" y="356" text-anchor="middle" font-size="12" fill="#475569">다중 GPU: 클라우드</text><text x="435" y="376" text-anchor="middle" font-size="12" fill="#DC2626">비용 알림 필수</text>
+</svg>

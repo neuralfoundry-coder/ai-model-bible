@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">LLM 벤치마크 지도: 능력 영역 × 포화 정도</text>
+<text x="285" y="62" font-size="14" font-weight="700" text-anchor="middle" fill="#334155">포화(변별력 낮음)</text>
+<text x="475" y="62" font-size="14" font-weight="700" text-anchor="middle" fill="#334155">진행 중</text>
+<text x="665" y="62" font-size="14" font-weight="700" text-anchor="middle" fill="#334155">최전선(낮은 점수)</text>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#94A3B8"/></marker></defs><line x1="200" y1="72" x2="745" y2="72" stroke="#94A3B8" stroke-width="2" marker-end="url(#m)"/>
+<rect x="15" y="84" width="170" height="42" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="100" y="111" font-size="14" font-weight="700" text-anchor="middle">지식</text>
+<rect x="200" y="89" width="82" height="32" rx="8" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="241" y="110" font-size="12" text-anchor="middle">MMLU</text>
+<rect x="288" y="89" width="82" height="32" rx="8" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="329" y="110" font-size="12" text-anchor="middle">MMLU-Pro</text>
+<rect x="390" y="89" width="82" height="32" rx="8" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="431" y="110" font-size="12" text-anchor="middle">KMMLU</text>
+<rect x="478" y="89" width="82" height="32" rx="8" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="519" y="110" font-size="12" text-anchor="middle">CLIcK</text>
+<rect x="15" y="136" width="170" height="42" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="100" y="163" font-size="14" font-weight="700" text-anchor="middle">추론·과학</text>
+<rect x="200" y="141" width="82" height="32" rx="8" fill="#fff" stroke="#7C3AED" stroke-width="2"/><text x="241" y="162" font-size="12" text-anchor="middle">ARC</text>
+<rect x="390" y="141" width="82" height="32" rx="8" fill="#fff" stroke="#7C3AED" stroke-width="2"/><text x="431" y="162" font-size="12" text-anchor="middle">GPQA</text>
+<rect x="580" y="141" width="82" height="32" rx="8" fill="#fff" stroke="#7C3AED" stroke-width="2"/><text x="621" y="162" font-size="12" text-anchor="middle">HLE</text>
+<rect x="288" y="141" width="82" height="32" rx="8" fill="#fff" stroke="#7C3AED" stroke-width="2"/><text x="329" y="162" font-size="12" text-anchor="middle">BBH</text>
+<rect x="15" y="188" width="170" height="42" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="100" y="215" font-size="14" font-weight="700" text-anchor="middle">수학</text>
+<rect x="200" y="193" width="82" height="32" rx="8" fill="#fff" stroke="#F59E0B" stroke-width="2"/><text x="241" y="214" font-size="12" text-anchor="middle">GSM8K</text>
+<rect x="288" y="193" width="82" height="32" rx="8" fill="#fff" stroke="#F59E0B" stroke-width="2"/><text x="329" y="214" font-size="12" text-anchor="middle">MATH</text>
+<rect x="390" y="193" width="82" height="32" rx="8" fill="#fff" stroke="#F59E0B" stroke-width="2"/><text x="431" y="214" font-size="12" text-anchor="middle">AIME</text>
+<rect x="580" y="193" width="82" height="32" rx="8" fill="#fff" stroke="#F59E0B" stroke-width="2"/><text x="621" y="214" font-size="11" text-anchor="middle">FrontierMath</text>
+<rect x="15" y="240" width="170" height="42" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="100" y="267" font-size="14" font-weight="700" text-anchor="middle">코드·에이전트</text>
+<rect x="200" y="245" width="82" height="32" rx="8" fill="#fff" stroke="#10B981" stroke-width="2"/><text x="241" y="266" font-size="12" text-anchor="middle">HumanEval</text>
+<rect x="390" y="245" width="82" height="32" rx="8" fill="#fff" stroke="#10B981" stroke-width="2"/><text x="431" y="266" font-size="11" text-anchor="middle">LiveCodeBench</text>
+<rect x="478" y="245" width="82" height="32" rx="8" fill="#fff" stroke="#10B981" stroke-width="2"/><text x="519" y="266" font-size="11" text-anchor="middle">SWE-bench V.</text>
+<rect x="580" y="245" width="82" height="32" rx="8" fill="#fff" stroke="#10B981" stroke-width="2"/><text x="621" y="266" font-size="11" text-anchor="middle">Terminal-Bench</text>
+<rect x="15" y="292" width="170" height="42" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="100" y="319" font-size="14" font-weight="700" text-anchor="middle">언어 이해·상식</text>
+<rect x="200" y="297" width="82" height="32" rx="8" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="241" y="318" font-size="12" text-anchor="middle">HellaSwag</text>
+<rect x="288" y="297" width="82" height="32" rx="8" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="329" y="318" font-size="12" text-anchor="middle">KoBEST</text>
+<rect x="390" y="297" width="82" height="32" rx="8" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="431" y="318" font-size="12" text-anchor="middle">HAE-RAE</text>
+<rect x="15" y="344" width="170" height="42" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="100" y="371" font-size="14" font-weight="700" text-anchor="middle">대화·선호</text>
+<rect x="200" y="349" width="82" height="32" rx="8" fill="#fff" stroke="#DC2626" stroke-width="2"/><text x="241" y="370" font-size="12" text-anchor="middle">MT-Bench</text>
+<rect x="390" y="349" width="82" height="32" rx="8" fill="#fff" stroke="#DC2626" stroke-width="2"/><text x="431" y="370" font-size="12" text-anchor="middle">Arena</text>
+<rect x="288" y="349" width="82" height="32" rx="8" fill="#fff" stroke="#DC2626" stroke-width="2"/><text x="329" y="370" font-size="12" text-anchor="middle">IFEval</text>
+<rect x="478" y="349" width="82" height="32" rx="8" fill="#fff" stroke="#DC2626" stroke-width="2"/><text x="519" y="370" font-size="12" text-anchor="middle">LogicKor</text>
+<text x="380" y="408" text-anchor="middle" font-size="12" fill="#475569">위치는 2025년 말 프런티어 모델 기준의 대략적 분류(저자 판단). 벤치마크는 시간이 지나면 오른쪽에서 왼쪽으로 이동한다.</text></svg>

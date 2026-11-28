@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">문맥 늘리기: 자를 늘일까, 눈금을 촘촘히 할까</text>
+<g font-size="14">
+<text x="40" y="78" font-weight="700">① 학습 때의 자 (0 ~ 4K)</text>
+<rect x="40" y="88" width="340" height="26" rx="6" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<g stroke="#10B981" stroke-width="2"><line x1="125" y1="88" x2="125" y2="114"/><line x1="210" y1="88" x2="210" y2="114"/><line x1="295" y1="88" x2="295" y2="114"/></g>
+<text x="40" y="150" font-weight="700">② 외삽: 자를 그대로 이어 붙임 (0 ~ 8K)</text>
+<rect x="40" y="160" width="340" height="26" rx="6" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<rect x="380" y="160" width="340" height="26" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="550" y="179" text-anchor="middle" fill="#B91C1C" font-size="13">처음 보는 각도 → 성능 붕괴</text>
+<text x="40" y="222" font-weight="700">③ 위치 보간(PI): 8K 를 4K 자에 눌러 담음</text>
+<rect x="40" y="232" width="340" height="26" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<g stroke="#2563EB" stroke-width="1.5"><line x1="82" y1="232" x2="82" y2="258"/><line x1="125" y1="232" x2="125" y2="258"/><line x1="167" y1="232" x2="167" y2="258"/><line x1="210" y1="232" x2="210" y2="258"/><line x1="252" y1="232" x2="252" y2="258"/><line x1="295" y1="232" x2="295" y2="258"/><line x1="337" y1="232" x2="337" y2="258"/></g>
+<text x="400" y="250" fill="#1D4ED8" font-size="13">눈금 2배 촘촘 — 빠른 바늘의 해상도가 떨어짐</text>
+<text x="40" y="294" font-weight="700">④ NTK-aware / YaRN: 바늘마다 다르게</text>
+<rect x="40" y="304" width="110" height="26" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="95" y="322" text-anchor="middle" font-size="12">빠른 바늘: 그대로</text>
+<rect x="155" y="304" width="110" height="26" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="210" y="322" text-anchor="middle" font-size="12">중간: 조금</text>
+<rect x="270" y="304" width="110" height="26" rx="6" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="325" y="322" text-anchor="middle" font-size="12">느린 바늘: 보간</text>
+<text x="400" y="322" fill="#475569" font-size="13">+ 어텐션 온도 보정(YaRN)</text>
+<text x="380" y="362" text-anchor="middle" fill="#475569">가까운 거리 구분(빠른 바늘)은 지키고, 먼 거리(느린 바늘)만 늘려 짧은 추가 학습으로 문맥을 확장한다.</text>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">에이전트 해부도: 모델 + 루프 + 도구 + 메모리 + 통제</text>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="170" width="120" height="60" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="80" y="198">사용자 목표</text><text x="80" y="217" font-size="12">작업·제약</text>
+<rect x="190" y="70" width="380" height="260" rx="14" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="380" y="95" font-weight="700">오케스트레이터(에이전트 루프)</text>
+<rect x="215" y="115" width="150" height="60" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/><text x="290" y="141" font-weight="700">LLM</text><text x="290" y="160" font-size="12">추론·다음 행동 선택</text>
+<rect x="395" y="115" width="150" height="60" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="470" y="141" font-weight="700">계획</text><text x="470" y="160" font-size="12">분해·체크리스트</text>
+<rect x="215" y="200" width="150" height="60" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="290" y="226" font-weight="700">메모리</text><text x="290" y="245" font-size="12">컨텍스트·장기 저장</text>
+<rect x="395" y="200" width="150" height="60" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="470" y="226" font-weight="700">정책·검증</text><text x="470" y="245" font-size="12">스키마·권한·승인</text>
+<text x="380" y="300" font-size="12" fill="#475569">생각 → 행동 → 관찰을 종료 조건까지 반복</text>
+<rect x="620" y="70" width="120" height="50" rx="10" fill="#E2E8F0" stroke="#64748B"/><text x="680" y="100">검색·브라우저</text>
+<rect x="620" y="140" width="120" height="50" rx="10" fill="#E2E8F0" stroke="#64748B"/><text x="680" y="170">코드 실행</text>
+<rect x="620" y="210" width="120" height="50" rx="10" fill="#E2E8F0" stroke="#64748B"/><text x="680" y="240">파일·DB·API</text>
+<rect x="620" y="280" width="120" height="50" rx="10" fill="#E2E8F0" stroke="#64748B"/><text x="680" y="310">MCP 서버</text>
+<rect x="190" y="355" width="380" height="45" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-dasharray="6 4"/><text x="380" y="383" font-size="13">관측: 추적 로그·비용·단계 수·이상 탐지</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none">
+<line x1="140" y1="200" x2="188" y2="200" marker-end="url(#m)"/>
+<line x1="545" y1="180" x2="618" y2="98" marker-end="url(#m)"/><line x1="545" y1="190" x2="618" y2="165" marker-end="url(#m)"/>
+<line x1="545" y1="220" x2="618" y2="235" marker-end="url(#m)"/><line x1="545" y1="240" x2="618" y2="300" marker-end="url(#m)"/>
+<line x1="365" y1="145" x2="393" y2="145" marker-end="url(#m)"/><line x1="290" y1="175" x2="290" y2="198" marker-end="url(#m)"/>
+<line x1="380" y1="330" x2="380" y2="353" marker-end="url(#m)"/>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">공개된 학습 GPU 시간 비교 (단위: 백만 GPU 시간)</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">DeepSeek-V3는 &#x27;최종 학습 실행&#x27;만 포함 — 사전 연구·소거 실험 비용 제외 (보고서 명시)</text>
+<text x="188" y="116" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">DeepSeek-V3 (H800)</text>
+<rect x="200" y="90" width="43.6" height="40" rx="6" fill="#2563EB"/>
+<text x="251.6" y="116" font-size="14" font-weight="700" fill="#0F172A">2.788M</text>
+<text x="200" y="150" font-size="11" fill="#475569">사전학습 2.664 + 장문맥 0.119 + 사후학습 0.005</text>
+<text x="188" y="211" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">Llama 3.1 405B (H100)</text>
+<rect x="200" y="185" width="481.9" height="40" rx="6" fill="#F59E0B"/>
+<text x="689.9" y="211" font-size="14" font-weight="700" fill="#0F172A">30.84M</text>
+<text x="200" y="245" font-size="11" fill="#475569">모델 카드 기준, 학습 전체</text>
+<line x1="200.0" y1="80" x2="200.0" y2="270" stroke="#E2E8F0"/><text x="200.0" y="288" text-anchor="middle" font-size="10" fill="#64748B">0</text>
+<line x1="278.1" y1="80" x2="278.1" y2="270" stroke="#E2E8F0"/><text x="278.1" y="288" text-anchor="middle" font-size="10" fill="#64748B">5</text>
+<line x1="356.2" y1="80" x2="356.2" y2="270" stroke="#E2E8F0"/><text x="356.2" y="288" text-anchor="middle" font-size="10" fill="#64748B">10</text>
+<line x1="434.4" y1="80" x2="434.4" y2="270" stroke="#E2E8F0"/><text x="434.4" y="288" text-anchor="middle" font-size="10" fill="#64748B">15</text>
+<line x1="512.5" y1="80" x2="512.5" y2="270" stroke="#E2E8F0"/><text x="512.5" y="288" text-anchor="middle" font-size="10" fill="#64748B">20</text>
+<line x1="590.6" y1="80" x2="590.6" y2="270" stroke="#E2E8F0"/><text x="590.6" y="288" text-anchor="middle" font-size="10" fill="#64748B">25</text>
+<line x1="668.8" y1="80" x2="668.8" y2="270" stroke="#E2E8F0"/><text x="668.8" y="288" text-anchor="middle" font-size="10" fill="#64748B">30</text>
+<text x="380" y="315" text-anchor="middle" font-size="11.5" fill="#334155">V3: 2.788M × $2/시간 ≈ $5.576M (보고서 환산). R1 단계 RL은 Nature 보충자료 기준 약 $0.29M 추가</text>
+</svg>

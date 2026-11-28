@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">MinHash + LSH: 모든 쌍을 비교하지 않고 비슷한 문서 찾기</text>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="60" width="160" height="110" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="100" y="85" font-weight="700">① 셔글</text><text x="100" y="108" font-size="12">"오늘 서울 날씨 맑음 …"</text><text x="100" y="128" font-size="12">→ 5-gram 집합</text><text x="100" y="148" font-size="12">{오늘 서울 날씨…, …}</text>
+<rect x="210" y="60" width="160" height="110" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="290" y="85" font-weight="700">② MinHash</text><text x="290" y="108" font-size="12">해시 함수 128개마다</text><text x="290" y="128" font-size="12">집합의 최솟값 기록</text><text x="290" y="148" font-size="12">→ 길이 128 서명</text>
+<rect x="400" y="60" width="160" height="110" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="480" y="85" font-weight="700">③ 밴드 나누기</text><text x="480" y="108" font-size="12">서명을 b=32 밴드 ×</text><text x="480" y="128" font-size="12">r=4 행으로 자름</text><text x="480" y="148" font-size="12">밴드별 버킷 해시</text>
+<rect x="590" y="60" width="150" height="110" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="665" y="85" font-weight="700">④ 후보 → 검증</text><text x="665" y="108" font-size="12">한 밴드라도 같으면</text><text x="665" y="128" font-size="12">후보쌍, 추정 자카드</text><text x="665" y="148" font-size="12">≥ 임계값이면 제거</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#m)"><line x1="180" y1="115" x2="207" y2="115"/><line x1="370" y1="115" x2="397" y2="115"/><line x1="560" y1="115" x2="587" y2="115"/></g>
+<text x="190" y="205" font-size="15" font-weight="700">핵심 성질</text>
+<text x="190" y="230" font-size="14">P[min h(A) = min h(B)] = |A∩B| / |A∪B| (자카드 유사도)</text>
+<text x="190" y="255" font-size="14">유사도 s 인 쌍이 후보가 될 확률 = 1 − (1 − sʳ)ᵇ  (S자 곡선)</text>
+<g transform="translate(30,190)">
+<rect width="140" height="130" fill="#fff" stroke="#64748B"/>
+<path d="M10,120 C60,119 62,118 75,70 C85,25 95,12 130,10" fill="none" stroke="#2563EB" stroke-width="2"/>
+<line x1="72" y1="5" x2="72" y2="125" stroke="#DC2626" stroke-dasharray="4 3"/>
+<text x="70" y="145" font-size="12" text-anchor="middle">유사도 s →</text>
+</g>
+<text x="190" y="290" font-size="13" fill="#475569">비용: n² 쌍 비교 대신 문서당 O(K) 해시 + 버킷 충돌만 확인 → 수십억 문서에 적용 가능</text>
+</svg>

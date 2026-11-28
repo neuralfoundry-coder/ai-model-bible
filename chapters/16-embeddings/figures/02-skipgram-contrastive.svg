@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">같은 원리, 두 무대: 가까워야 할 쌍은 당기고 나머지는 민다</text>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="55" width="340" height="220" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="200" y="80" font-weight="700" fill="#1D4ED8">word2vec 스킵그램 + 네거티브 샘플링</text>
+<text x="200" y="115">"... 고양이 는 <tspan fill="#2563EB" font-weight="700">창가</tspan> 에서 낮잠 ..."</text>
+<rect x="150" y="135" width="100" height="34" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="200" y="157">중심: 창가</text>
+<text x="85" y="215" fill="#047857">⊕ 고양이, 에서</text><text x="85" y="235" fill="#047857" font-size="12.5">(실제 이웃 → 당김)</text>
+<text x="290" y="215" fill="#DC2626">⊖ 우주선, 세금</text><text x="290" y="235" fill="#DC2626" font-size="12.5">(무작위 k개 → 밂)</text>
+<path d="M170,170L110,198" stroke="#10B981" stroke-width="2"/><path d="M230,170L285,198" stroke="#DC2626" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="200" y="262" font-size="12.5" fill="#475569">σ(u·v)↑ for 이웃,  σ(−u·v)↑ for 노이즈</text>
+<rect x="390" y="55" width="340" height="220" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2"/><text x="560" y="80" font-weight="700" fill="#5B21B6">SimCLR 대조학습</text>
+<rect x="525" y="95" width="70" height="40" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="560" y="120">사진 x</text>
+<rect x="430" y="160" width="80" height="34" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="470" y="182">자르기</text>
+<rect x="610" y="160" width="80" height="34" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="650" y="182">색 변형</text>
+<path d="M545,135L480,160M575,135L640,160" stroke="#64748B" stroke-width="2"/>
+<path d="M510,177H610" stroke="#10B981" stroke-width="2.5"/><text x="560" y="170" fill="#047857" font-size="12.5">⊕ 같은 사진</text>
+<text x="560" y="225" fill="#DC2626">⊖ 배치 안 다른 사진 2N−2장</text>
+<text x="560" y="262" font-size="12.5" fill="#475569">InfoNCE: 양성 쌍 유사도의 softmax 확률↑</text>
+</g></svg>

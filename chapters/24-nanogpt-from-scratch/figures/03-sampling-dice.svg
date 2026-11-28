@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">글 생성 = 모양이 조절된 주사위 굴리기</text>
+<g font-size="13" text-anchor="middle">
+<text x="130" y="68" font-size="15" font-weight="700">온도 1.5 (뜨거움)</text>
+<text x="380" y="68" font-size="15" font-weight="700">온도 0.8 (기본)</text>
+<text x="630" y="68" font-size="15" font-weight="700">온도 0.8 + top-k</text>
+<g fill="#F59E0B">
+<rect x="45" y="164" width="30" height="76"/><rect x="85" y="178" width="30" height="62"/><rect x="125" y="190" width="30" height="50"/><rect x="165" y="200" width="30" height="40"/><rect x="205" y="208" width="30" height="32"/>
+</g>
+<g fill="#2563EB">
+<rect x="295" y="110" width="30" height="130"/><rect x="335" y="170" width="30" height="70"/><rect x="375" y="205" width="30" height="35"/><rect x="415" y="222" width="30" height="18"/><rect x="455" y="230" width="30" height="10"/>
+</g>
+<g fill="#10B981">
+<rect x="545" y="100" width="30" height="140"/><rect x="585" y="164" width="30" height="76"/><rect x="625" y="200" width="30" height="40"/>
+<rect x="665" y="238" width="30" height="2" fill="#CBD5E1"/><rect x="705" y="238" width="30" height="2" fill="#CBD5E1"/>
+</g>
+<g fill="#475569">
+<text x="60" y="258">a</text><text x="100" y="258">t</text><text x="140" y="258">s</text><text x="180" y="258">x</text><text x="220" y="258">#</text>
+<text x="310" y="258">a</text><text x="350" y="258">t</text><text x="390" y="258">s</text><text x="430" y="258">x</text><text x="470" y="258">#</text>
+<text x="560" y="258">a</text><text x="600" y="258">t</text><text x="640" y="258">s</text><text x="680" y="258">x</text><text x="720" y="258">#</text>
+</g>
+<line x1="40" y1="240" x2="240" y2="240" stroke="#64748B" stroke-width="2"/><line x1="290" y1="240" x2="490" y2="240" stroke="#64748B" stroke-width="2"/><line x1="540" y1="240" x2="740" y2="240" stroke="#64748B" stroke-width="2"/>
+<text x="130" y="285" fill="#B45309">평평한 주사위: 엉뚱한 글자 자주</text>
+<text x="380" y="285" fill="#1D4ED8">그럴듯한 글자 위주, 약간의 변주</text>
+<text x="630" y="285" fill="#047857">상위 k개 밖은 아예 지움</text>
+</g>
+<text x="380" y="322" text-anchor="middle" font-size="14" fill="#475569">확률 = softmax(점수 ÷ 온도). 온도가 0에 가까우면 늘 1등만 고르는 '탐욕 디코딩'이 된다.</text>
+<text x="380" y="344" text-anchor="middle" font-size="12" fill="#64748B">막대 높이는 설명용 예시</text>
+</svg>

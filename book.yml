@@ -4,8 +4,4 @@ author: "neuralfoundry-coder"
 repo: "https://github.com/neuralfoundry-coder/ai-model-bible"
 lang: ko-KR
 target_pages: 2000
-chapters:            # 빌드 순서 (집필 완료된 장만 나열)
-  - chapters/00-front
-  - chapters/20-attention-visual
-  - chapters/37-lora-qlora
-  - chapters/70-prompt-injection
+chapters: auto   # scripts/build.sh 가 chapters/NN-* 를 번호순으로 모은다 (parts.tsv = 부 속표지)

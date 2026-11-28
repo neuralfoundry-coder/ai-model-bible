@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<defs><marker id="k" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10z" fill="#64748B"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">옵티마이저 계보: 세 가지 아이디어의 조합</text>
+<g font-size="14" font-weight="700">
+<text x="40" y="70" fill="#2563EB">① 관성 (방향을 평균)</text>
+<text x="290" y="70" fill="#F59E0B">② 적응형 보폭 (좌표별 크기 조절)</text>
+<text x="560" y="70" fill="#7C3AED">③ 기하 (행렬 구조·일정)</text>
+</g>
+<g font-size="14" text-anchor="middle">
+<rect x="300" y="90" width="160" height="44" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="380" y="117">SGD (1951)</text>
+<rect x="40" y="160" width="190" height="44" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="135" y="187">Momentum (1964) / Nesterov</text>
+<rect x="290" y="160" width="180" height="44" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="380" y="187">AdaGrad (2011) → RMSProp</text>
+<rect x="190" y="235" width="160" height="44" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="270" y="262">Adam (2014)</text>
+<rect x="190" y="310" width="160" height="44" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="3"/><text x="270" y="337" font-weight="700">AdamW (2017) 표준</text>
+<rect x="30" y="310" width="140" height="44" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="100" y="337">Lion (2023) 부호</text>
+<rect x="380" y="310" width="170" height="44" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="465" y="337">Schedule-Free (2024)</text>
+<rect x="560" y="160" width="170" height="44" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="645" y="187">Shampoo (2018) / SOAP</text>
+<rect x="560" y="235" width="170" height="44" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="645" y="262">Muon (2024) 직교화</text>
+<rect x="560" y="310" width="170" height="44" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="645" y="337">MuonClip (Kimi K2, 2025)</text>
+</g>
+<g stroke="#64748B" stroke-width="2" fill="none" marker-end="url(#k)">
+<path d="M340 134 L160 158"/><path d="M380 134 L380 158"/><path d="M430 134 L620 158"/>
+<path d="M135 204 L240 233"/><path d="M380 204 L300 233"/><path d="M270 279 L270 308"/>
+<path d="M200 279 L120 308"/><path d="M330 279 L440 308"/><path d="M645 204 L645 233"/><path d="M645 279 L645 308"/>
+<path d="M150 204 C 450 220, 520 230, 580 245" stroke-dasharray="5 4"/>
+</g>
+<text x="380" y="392" text-anchor="middle" font-size="12.5" fill="#475569">점선: Muon도 모멘텀 버퍼를 쓴다. Lion은 프로그램 탐색으로 발견된 '부호' 업데이트, Schedule-Free는 학습률 일정 대신 평균을 쓴다.</text>
+</svg>

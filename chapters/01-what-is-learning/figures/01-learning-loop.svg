@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Pretendard, sans-serif">
+<rect width="760" height="440" fill="#F8FAFC"/>
+<defs><marker id="ar" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="14" refX="7" refY="7" orient="auto"><path d="M0,0 L14,7 L0,14z" fill="#64748B"/></marker></defs>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">학습 루프: 예측 → 채점 → 원인 찾기 → 고치기</text>
+<rect x="290" y="62" width="180" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="380" y="92" text-anchor="middle" font-size="17" font-weight="700" fill="#1E3A8A">① 예측 (순전파)</text>
+<text x="380" y="116" text-anchor="middle" font-size="14" fill="#1E3A8A">모델 f(x; θ) → ŷ</text>
+<rect x="530" y="190" width="200" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="630" y="220" text-anchor="middle" font-size="17" font-weight="700" fill="#92400E">② 채점 (손실)</text>
+<text x="630" y="244" text-anchor="middle" font-size="14" fill="#92400E">L(ŷ, y): 얼마나 틀렸나</text>
+<rect x="290" y="318" width="180" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="380" y="348" text-anchor="middle" font-size="17" font-weight="700" fill="#991B1B">③ 원인 찾기 (역전파)</text>
+<text x="380" y="372" text-anchor="middle" font-size="14" fill="#991B1B">기울기 ∂L/∂θ</text>
+<rect x="30" y="190" width="200" height="70" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="130" y="220" text-anchor="middle" font-size="17" font-weight="700" fill="#065F46">④ 고치기 (최적화)</text>
+<text x="130" y="244" text-anchor="middle" font-size="14" fill="#065F46">θ ← θ − η·∂L/∂θ</text>
+<path d="M472 110 C 560 120, 610 150, 622 186" fill="none" stroke="#64748B" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M622 264 C 610 310, 560 340, 476 348" fill="none" stroke="#64748B" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M288 348 C 200 340, 150 310, 138 266" fill="none" stroke="#64748B" stroke-width="2" marker-end="url(#ar)"/>
+<path d="M138 186 C 150 150, 200 120, 286 110" fill="none" stroke="#64748B" stroke-width="2" marker-end="url(#ar)"/>
+<circle cx="380" cy="225" r="62" fill="#fff" stroke="#7C3AED" stroke-width="2"/>
+<text x="380" y="218" text-anchor="middle" font-size="16" font-weight="700" fill="#5B21B6">데이터</text>
+<text x="380" y="240" text-anchor="middle" font-size="14" fill="#5B21B6">(x, y) 묶음</text>
+<text x="590" y="140" font-size="13" fill="#475569">정답 y와 비교</text>
+<text x="610" y="318" font-size="13" fill="#475569">거꾸로 추적</text>
+<text x="130" y="372" text-anchor="middle" font-size="13" fill="#475569">학습률 η만큼</text>
+<text x="175" y="168" font-size="13" fill="#475569">다음 묶음으로</text>
+<text x="380" y="422" text-anchor="middle" font-size="14" fill="#475569">이 원을 수천~수백만 번 돈다. 한 바퀴 = 한 스텝, 데이터 전체를 한 번 다 보면 = 한 에폭.</text>
+</svg>

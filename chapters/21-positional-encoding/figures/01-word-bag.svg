@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">어텐션은 '단어 주머니'만 본다</text>
+<g font-size="15" text-anchor="middle">
+<rect x="30" y="60" width="330" height="70" rx="12" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="195" y="90" font-weight="700">개가 사람을 물었다</text><text x="195" y="114" font-size="13" fill="#475569">흔한 뉴스</text>
+<rect x="400" y="60" width="330" height="70" rx="12" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+<text x="565" y="90" font-weight="700">사람이 개를 물었다</text><text x="565" y="114" font-size="13" fill="#DC2626">특종!</text>
+<path d="M195 135 L330 185" stroke="#64748B" stroke-width="2" fill="none"/><path d="M565 135 L430 185" stroke="#64748B" stroke-width="2" fill="none"/>
+<ellipse cx="380" cy="230" rx="170" ry="55" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380" y="210" font-size="13" fill="#92400E">위치 정보가 없으면 어텐션의 눈에는</text>
+<g font-size="15"><rect x="260" y="222" width="60" height="30" rx="8" fill="#fff" stroke="#F59E0B"/><text x="290" y="243">개</text>
+<rect x="330" y="222" width="60" height="30" rx="8" fill="#fff" stroke="#F59E0B"/><text x="360" y="243">사람</text>
+<rect x="400" y="222" width="60" height="30" rx="8" fill="#fff" stroke="#F59E0B"/><text x="430" y="243">물다</text>
+<rect x="470" y="222" width="40" height="30" rx="8" fill="#fff" stroke="#F59E0B"/><text x="490" y="243">…</text></g>
+<text x="380" y="305" font-size="14" fill="#475569">셀프 어텐션은 입력 순서를 섞어도 결과가 똑같이 섞일 뿐이다(순열 등변성). 그래서 '몇 번째인지'를 따로 알려 줘야 한다.</text>
+</g>
+</svg>

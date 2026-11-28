@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">시각 정보를 LLM에 넣는 세 가지 방식</text>
+<g font-size="13" text-anchor="middle">
+<g transform="translate(15,55)">
+<rect width="235" height="230" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<text x="117" y="26" font-size="15" font-weight="700" fill="#1D4ED8">① 교차 어텐션 삽입</text>
+<text x="117" y="46" font-size="12" fill="#475569">Flamingo, Llama 3.2-Vision</text>
+<rect x="30" y="65" width="120" height="26" rx="6" fill="#D1FAE5"/><text x="90" y="83">LLM 층</text>
+<rect x="30" y="97" width="120" height="26" rx="6" fill="#DBEAFE" stroke="#2563EB"/><text x="90" y="115" font-size="12">교차어텐션 🔥</text>
+<rect x="30" y="129" width="120" height="26" rx="6" fill="#D1FAE5"/><text x="90" y="147">LLM 층</text>
+<rect x="30" y="161" width="120" height="26" rx="6" fill="#DBEAFE" stroke="#2563EB"/><text x="90" y="179" font-size="12">교차어텐션 🔥</text>
+<rect x="165" y="100" width="55" height="80" rx="6" fill="#E2E8F0"/><text x="192" y="135" font-size="12">이미지</text><text x="192" y="152" font-size="12">특징</text>
+<text x="117" y="215" font-size="12">LLM 원본 보존 · 토큰 수 부담 적음</text>
+</g>
+<g transform="translate(262,55)">
+<rect width="235" height="230" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+<text x="117" y="26" font-size="15" font-weight="700" fill="#B45309">② 프로젝터 + 토큰 연결</text>
+<text x="117" y="46" font-size="12" fill="#475569">LLaVA, Qwen-VL, InternVL</text>
+<rect x="20" y="80" width="40" height="30" rx="5" fill="#FDE68A"/><rect x="64" y="80" width="40" height="30" rx="5" fill="#FDE68A"/><rect x="108" y="80" width="40" height="30" rx="5" fill="#E2E8F0"/><rect x="152" y="80" width="40" height="30" rx="5" fill="#E2E8F0"/>
+<text x="62" y="128" font-size="12">이미지 토큰</text><text x="150" y="128" font-size="12">텍스트</text>
+<rect x="20" y="145" width="195" height="36" rx="8" fill="#D1FAE5"/><text x="117" y="168">LLM (셀프 어텐션)</text>
+<text x="117" y="215" font-size="12">단순·강력 · 고해상도면 토큰 폭증</text>
+</g>
+<g transform="translate(509,55)">
+<rect width="236" height="230" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<text x="118" y="26" font-size="15" font-weight="700" fill="#6D28D9">③ 네이티브 초기 융합</text>
+<text x="118" y="46" font-size="12" fill="#475569">Chameleon, Llama 4, Gemini류</text>
+<rect x="20" y="80" width="30" height="30" rx="5" fill="#EDE9FE" stroke="#7C3AED"/><rect x="54" y="80" width="30" height="30" rx="5" fill="#E2E8F0"/><rect x="88" y="80" width="30" height="30" rx="5" fill="#EDE9FE" stroke="#7C3AED"/><rect x="122" y="80" width="30" height="30" rx="5" fill="#E2E8F0"/><rect x="156" y="80" width="30" height="30" rx="5" fill="#FCE7F3"/><rect x="190" y="80" width="30" height="30" rx="5" fill="#E2E8F0"/>
+<text x="118" y="128" font-size="12">이미지·텍스트·오디오 섞어서</text>
+<rect x="20" y="145" width="196" height="36" rx="8" fill="#D1FAE5"/><text x="118" y="168">처음부터 함께 사전학습</text>
+<text x="118" y="215" font-size="12">모달 간 이해 깊음 · 학습 비용 큼</text>
+</g>
+</g>
+<text x="380" y="315" text-anchor="middle" font-size="13" fill="#475569">❄ 얼림 · 🔥 학습. 2025년 이후 오픈 모델의 주류는 ②, 프런티어 상용 모델은 ③ 쪽으로 이동 중.</text>
+</svg>

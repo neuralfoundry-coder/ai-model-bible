@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">정규화를 어디에 둘까: Post-LN vs Pre-LN</text>
+<g font-size="14" text-anchor="middle">
+<text x="195" y="66" font-weight="700" fill="#B91C1C">Post-LN (2017 원조)</text>
+<rect x="115" y="320" width="160" height="36" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="195" y="343">x</text>
+<rect x="115" y="250" width="160" height="36" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="195" y="273">어텐션</text>
+<circle cx="195" cy="215" r="14" fill="#fff" stroke="#0F172A" stroke-width="2"/><text x="195" y="220">+</text>
+<rect x="115" y="160" width="160" height="36" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="195" y="183">정규화</text>
+<rect x="115" y="90" width="160" height="36" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="195" y="113">다음 층</text>
+<g stroke="#64748B" stroke-width="2"><line x1="195" y1="320" x2="195" y2="286"/><line x1="195" y1="250" x2="195" y2="229"/><line x1="195" y1="201" x2="195" y2="196"/><line x1="195" y1="160" x2="195" y2="126"/></g>
+<path d="M115 338 H80 V215 H181" stroke="#DC2626" stroke-width="2.5" fill="none"/>
+<text x="195" y="380" font-size="13" fill="#B91C1C">지름길이 매 층 정규화를 통과 → 깊으면 불안정, warmup 필수</text>
+<text x="575" y="66" font-weight="700" fill="#047857">Pre-LN (GPT-2 이후 표준)</text>
+<rect x="495" y="320" width="160" height="36" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="575" y="343">x</text>
+<rect x="495" y="270" width="160" height="36" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="575" y="293">정규화</text>
+<rect x="495" y="215" width="160" height="36" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="575" y="238">어텐션</text>
+<circle cx="575" cy="175" r="14" fill="#fff" stroke="#0F172A" stroke-width="2"/><text x="575" y="180">+</text>
+<rect x="495" y="90" width="160" height="36" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="575" y="113">다음 층</text>
+<g stroke="#64748B" stroke-width="2"><line x1="575" y1="320" x2="575" y2="306"/><line x1="575" y1="270" x2="575" y2="251"/><line x1="575" y1="215" x2="575" y2="189"/><line x1="575" y1="161" x2="575" y2="126"/></g>
+<path d="M655 338 H690 V175 H589" stroke="#10B981" stroke-width="2.5" fill="none"/>
+<text x="575" y="380" font-size="13" fill="#047857">지름길은 아무것도 거치지 않음 → 깊어도 안정, 맨 끝에 최종 정규화 1번</text>
+</g>
+</svg>

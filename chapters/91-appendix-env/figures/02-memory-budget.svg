@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">파라미터 1개당 메모리 (혼합 정밀도 + AdamW)</text>
+<text x="30" y="92" font-size="15" font-weight="700">추론 (BF16)</text>
+<rect x="190" y="70" width="40" height="36" rx="6" fill="#2563EB"/><text x="240" y="94" font-size="14">2 B</text>
+<text x="30" y="162" font-size="15" font-weight="700">전체 미세조정</text>
+<rect x="190" y="140" width="40" height="36" fill="#2563EB"/>
+<rect x="230" y="140" width="40" height="36" fill="#F59E0B"/>
+<rect x="270" y="140" width="80" height="36" fill="#10B981"/>
+<rect x="350" y="140" width="160" height="36" fill="#7C3AED"/>
+<text x="520" y="164" font-size="14">≈ 16 B + 활성값</text>
+<text x="30" y="232" font-size="15" font-weight="700">LoRA (BF16 동결)</text>
+<rect x="190" y="210" width="40" height="36" fill="#2563EB"/><rect x="230" y="210" width="6" height="36" fill="#7C3AED"/>
+<text x="246" y="234" font-size="14">≈ 2 B + 어댑터(작음) + 활성값</text>
+<g font-size="13"><rect x="40" y="276" width="16" height="16" fill="#2563EB"/><text x="62" y="289">가중치 2B</text>
+<rect x="150" y="276" width="16" height="16" fill="#F59E0B"/><text x="172" y="289">그래디언트 2B</text>
+<rect x="290" y="276" width="16" height="16" fill="#10B981"/><text x="312" y="289">FP32 마스터 가중치 4B</text>
+<rect x="470" y="276" width="16" height="16" fill="#7C3AED"/><text x="492" y="289">Adam 1·2차 모멘트 8B</text></g>
+<text x="380" y="318" text-anchor="middle" font-size="13" fill="#475569">예: 1B 모델 전체 미세조정 ≈ 16GB + 활성값. 7B 모델 BF16 추론 ≈ 14GB.</text>
+</svg>
