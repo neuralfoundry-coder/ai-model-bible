@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">K-EXAONE의 KV 캐시 — 하이브리드 어텐션의 효과</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">시퀀스 1개, 256K 토큰, BF16, KV 헤드 8 × 128차원 (실습 계산 결과)</text>
+<text x="230" y="104" text-anchor="end" font-size="12" font-weight="700" fill="#334155">48층 모두 전역</text><rect x="240" y="80" width="460.8" height="36" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="706.8" y="104" font-size="12" fill="#0F172A">48.00 GiB</text>
+<text x="230" y="166" text-anchor="end" font-size="12" font-weight="700" fill="#334155">전역 12 + SWA 36 (창 4,096)</text><rect x="240" y="142" width="120.6" height="36" rx="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="366.6" y="166" font-size="12" fill="#0F172A">12.56 GiB</text>
+<text x="230" y="228" text-anchor="end" font-size="12" font-weight="700" fill="#334155">전역 12 + SWA 36 (창 128)</text><rect x="240" y="204" width="115.4" height="36" rx="8" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="361.4" y="228" font-size="12" fill="#0F172A">12.02 GiB</text>
+<text x="380" y="285" text-anchor="middle" font-size="11" fill="#64748B">전역 층 수를 1/4로 줄인 것이 대부분의 절감(75%)을 만들고, 창 축소는 남은 0.5GiB를 덜어 준다</text></svg>

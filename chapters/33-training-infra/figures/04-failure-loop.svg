@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="18" font-weight="700">자동 장애 대응 루프</text>
+<rect x="40" y="70" width="150" height="110" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="115" y="98" text-anchor="middle" font-size="15" font-weight="700">1. 탐지</text>
+<text x="115" y="122" text-anchor="middle" font-size="12">NCCL 타임아웃</text><text x="115" y="140" text-anchor="middle" font-size="12">랭크별 스텝 시간</text><text x="115" y="158" text-anchor="middle" font-size="12">ECC·XID 로그</text>
+<rect x="220" y="70" width="150" height="110" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="295" y="98" text-anchor="middle" font-size="15" font-weight="700">2. 격리</text>
+<text x="295" y="122" text-anchor="middle" font-size="12">문제 노드 차단</text><text x="295" y="140" text-anchor="middle" font-size="12">예비 노드 투입</text>
+<rect x="400" y="70" width="150" height="110" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="475" y="98" text-anchor="middle" font-size="15" font-weight="700">3. 재시작</text>
+<text x="475" y="122" text-anchor="middle" font-size="12">최근 체크포인트 로드</text><text x="475" y="140" text-anchor="middle" font-size="12">통신자 재생성</text><text x="475" y="158" text-anchor="middle" font-size="12">데이터 위치 복원</text>
+<rect x="580" y="70" width="150" height="110" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="655" y="98" text-anchor="middle" font-size="15" font-weight="700">4. 사후 분석</text>
+<text x="655" y="122" text-anchor="middle" font-size="12">반복 노드·펌웨어</text><text x="655" y="140" text-anchor="middle" font-size="12">수리 후 진단 통과</text>
+<line x1="190" y1="125" x2="218" y2="125" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<line x1="370" y1="125" x2="398" y2="125" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<line x1="550" y1="125" x2="578" y2="125" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<path d="M655,180 L655,240 L115,240 L115,182" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="385" y="232" text-anchor="middle" font-size="13" fill="#7C3AED">수리된 노드는 예비 풀로 복귀, 탐지 규칙은 갱신</text>
+<rect x="40" y="275" width="690" height="100" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="60" y="303" font-size="14" font-weight="700">탐지가 어려운 세 가지</text>
+<text x="60" y="328" font-size="13">• 행(hang): 아무도 죽지 않았는데 모두가 기다린다 — 타임아웃과 통신 기록기로 멈춘 랭크를 찾는다</text>
+<text x="60" y="348" font-size="13">• 낙오자(straggler): 한 장만 느리다 — 랭크별 스텝 시간 분포의 꼬리를 본다</text>
+<text x="60" y="368" font-size="13" fill="#DC2626">• 무증상 데이터 손상(SDC): 에러 없이 틀린 값 — 체크섬·중복 계산으로만 보인다</text>
+</svg>

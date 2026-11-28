@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">시각 인코더의 계보: 구조보다 학습 신호가 바뀌었다</text>
+<line x1="40" y1="190" x2="725" y2="190" stroke="#64748B" stroke-width="2"/>
+<g font-size="13" text-anchor="middle" fill="#334155">
+<circle cx="70" cy="190" r="6" fill="#64748B"/><text x="70" y="214">2012</text>
+<circle cx="170" cy="190" r="6" fill="#64748B"/><text x="170" y="214">2015</text>
+<circle cx="290" cy="190" r="6" fill="#2563EB"/><text x="290" y="214">2020</text>
+<circle cx="420" cy="190" r="6" fill="#2563EB"/><text x="420" y="214">2021</text>
+<circle cx="540" cy="190" r="6" fill="#64748B"/><text x="540" y="214">2022</text>
+<circle cx="660" cy="190" r="6" fill="#10B981"/><text x="660" y="214">2023–25</text>
+</g>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="80" width="100" height="56" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="70" y="104">AlexNet</text><text x="70" y="124" font-size="11" fill="#475569">CNN, 사람 라벨</text>
+<rect x="125" y="80" width="90" height="56" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="170" y="104">ResNet</text><text x="170" y="124" font-size="11" fill="#475569">잔차 연결</text>
+<rect x="235" y="80" width="110" height="56" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="290" y="104">ViT · iGPT</text><text x="290" y="124" font-size="11" fill="#475569">패치 = 단어</text>
+<rect x="355" y="60" width="130" height="96" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="420" y="82">DeiT · Swin</text><text x="420" y="102" fill="#B45309">CLIP · ALIGN</text><text x="420" y="122" fill="#047857">DINO · MAE</text><text x="420" y="142" font-size="11" fill="#475569">신호 다양화</text>
+<rect x="495" y="80" width="90" height="56" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="540" y="104">ConvNeXt</text><text x="540" y="124" font-size="11" fill="#475569">CNN의 반격</text>
+<rect x="600" y="60" width="125" height="96" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="662" y="82">SAM · DINOv2/3</text><text x="662" y="102">SigLIP 1·2</text><text x="662" y="122" font-size="11" fill="#475569">얼려 쓰는</text><text x="662" y="140" font-size="11" fill="#475569">시각 기반 모델</text>
+</g>
+<g font-size="13">
+<rect x="40" y="250" width="200" height="100" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="140" y="276" text-anchor="middle" font-weight="700">사람 라벨</text>
+<text x="140" y="300" text-anchor="middle" fill="#475569">"이 사진은 1,000개 중 몇 번"</text>
+<text x="140" y="324" text-anchor="middle" fill="#475569">수백만 장 규모</text>
+<rect x="280" y="250" width="200" height="100" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380" y="276" text-anchor="middle" font-weight="700">웹 텍스트 대조</text>
+<text x="380" y="300" text-anchor="middle" fill="#475569">이미지 ↔ 대체 텍스트</text>
+<text x="380" y="324" text-anchor="middle" fill="#475569">수억~수십억 쌍</text>
+<rect x="520" y="250" width="200" height="100" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="620" y="276" text-anchor="middle" font-weight="700">자기지도</text>
+<text x="620" y="300" text-anchor="middle" fill="#475569">다른 조각·가린 부분</text>
+<text x="620" y="324" text-anchor="middle" fill="#475569">라벨 없이 규모 확장</text>
+</g>
+</svg>

@@ -27,7 +27,7 @@ head("1. 집합 통신")
 x = torch.tensor([float(rank + 1)] * 4)
 y = x.clone(); dist.all_reduce(y, op=dist.ReduceOp.SUM)
 g = [torch.zeros(4) for _ in range(world)]; dist.all_gather(g, x)
-rs = torch.zeros(2); dist.reduce_scatter_tensor(rs, torch.arange(4.) * (rank + 1)) if hasattr(dist, "reduce_scatter_tensor") else None
+rs = torch.zeros(2); dist.reduce_scatter_tensor(rs, torch.arange(2. * world) * (rank + 1)) if hasattr(dist, "reduce_scatter_tensor") else None
 log(f"내 값 {x.tolist()} | all_reduce {y.tolist()} | all_gather {[t[0].item() for t in g]} | reduce_scatter {rs.tolist()}")
 
 def make_model():

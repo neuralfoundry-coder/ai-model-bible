@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">이미지 생성 모델의 계보</text>
+<g font-size="12" fill="#475569" text-anchor="middle">
+<text x="80" y="62">2013–2016</text><text x="250" y="62">2017–2019</text><text x="420" y="62">2020–2021</text><text x="580" y="62">2022–2023</text><text x="700" y="62">2024–</text>
+</g>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="80" width="120" height="46" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="80" y="100">VAE</text><text x="80" y="117" font-size="11" fill="#475569">흐릿하지만 안정</text>
+<rect x="20" y="160" width="120" height="46" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="80" y="180">GAN</text><text x="80" y="197" font-size="11" fill="#475569">선명, 불안정</text>
+<rect x="20" y="240" width="120" height="46" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="80" y="260">PixelCNN</text><text x="80" y="277" font-size="11" fill="#475569">자기회귀, 느림</text>
+<rect x="20" y="320" width="120" height="46" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="80" y="340">확산의 씨앗</text><text x="80" y="357" font-size="11" fill="#475569">비평형 열역학 2015</text>
+<rect x="190" y="160" width="120" height="46" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="250" y="180">StyleGAN</text><text x="250" y="197" font-size="11" fill="#475569">사실적 얼굴</text>
+<rect x="190" y="240" width="120" height="46" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="250" y="260">VQ-VAE·VQGAN</text><text x="250" y="277" font-size="11" fill="#475569">이산 토큰</text>
+<rect x="190" y="320" width="120" height="46" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="250" y="340">스코어 매칭</text><text x="250" y="357" font-size="11" fill="#475569">NCSN 2019</text>
+<rect x="360" y="300" width="120" height="66" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="420" y="322">DDPM · DDIM</text><text x="420" y="340">SDE 통합</text><text x="420" y="357" font-size="11" fill="#475569">"GAN을 이기다"</text>
+<rect x="520" y="200" width="120" height="66" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="580" y="222">잠재 확산</text><text x="580" y="240">Stable Diffusion</text><text x="580" y="257" font-size="11" fill="#475569">DALL·E 2 · Imagen</text>
+<rect x="520" y="300" width="120" height="66" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="580" y="322">DiT</text><text x="580" y="340">플로 매칭</text><text x="580" y="357" font-size="11" fill="#475569">정류 흐름</text>
+<rect x="660" y="230" width="90" height="110" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="705" y="258">MM-DiT</text><text x="705" y="278">SD3·FLUX</text><text x="705" y="298">비디오</text><text x="705" y="318" font-size="11" fill="#475569">트랜스포머</text><text x="705" y="333" font-size="11" fill="#475569">+ 플로</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="142" y1="183" x2="186" y2="183"/><line x1="142" y1="263" x2="186" y2="263"/><line x1="142" y1="343" x2="186" y2="343"/>
+<line x1="312" y1="343" x2="356" y2="333"/>
+<path d="M140,103 C330,110 470,150 518,225"/>
+<path d="M312,263 C420,262 470,240 518,236"/>
+<line x1="482" y1="333" x2="516" y2="333"/>
+<line x1="642" y1="250" x2="656" y2="260"/><line x1="642" y1="330" x2="656" y2="315"/>
+</g>
+</svg>

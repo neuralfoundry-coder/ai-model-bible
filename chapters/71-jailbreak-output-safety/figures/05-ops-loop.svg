@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">출력 안전 운영 루프: 발견 → 분류 → 갱신 → 회귀</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<rect x="300" y="55" width="180" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="390.0" y="79.0" text-anchor="middle" font-size="14" font-weight="700" fill="#991B1B">발견</text>
+<text x="390.0" y="101.0" text-anchor="middle" font-size="11" fill="#334155">버그 바운티·레드팀</text>
+<text x="390.0" y="117.0" text-anchor="middle" font-size="11" fill="#334155">사용자 신고·로그 경보</text>
+<rect x="540" y="160" width="180" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="630.0" y="184.0" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">분류·재현</text>
+<text x="630.0" y="206.0" text-anchor="middle" font-size="11" fill="#334155">범주(원인 2축)</text>
+<text x="630.0" y="222.0" text-anchor="middle" font-size="11" fill="#334155">영향·재현성 평가</text>
+<rect x="420" y="285" width="180" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="510.0" y="309.0" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">갱신</text>
+<text x="510.0" y="331.0" text-anchor="middle" font-size="11" fill="#334155">분류기 데이터·임계값</text>
+<text x="510.0" y="347.0" text-anchor="middle" font-size="11" fill="#334155">안전 학습 데이터</text>
+<rect x="130" y="285" width="180" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="220.0" y="309.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E40AF">회귀 평가</text>
+<text x="220.0" y="331.0" text-anchor="middle" font-size="11" fill="#334155">비공개 회귀 세트</text>
+<text x="220.0" y="347.0" text-anchor="middle" font-size="11" fill="#334155">과잉 거부·지연·비용</text>
+<rect x="40" y="160" width="180" height="70" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="130.0" y="184.0" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">배포·관측</text>
+<text x="130.0" y="206.0" text-anchor="middle" font-size="11" fill="#334155">단계적 배포</text>
+<text x="130.0" y="222.0" text-anchor="middle" font-size="11" fill="#334155">지표 대시보드</text>
+<line x1="480" y1="100" x2="560" y2="160" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="620" y1="230" x2="560" y2="285" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="420" y1="320" x2="310" y2="320" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="180" y1="285" x2="130" y2="230" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="140" y1="160" x2="300" y2="100" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<text x="380" y="195" text-anchor="middle" font-size="12" fill="#334155" font-weight="700">공개된 우회는</text>
+<text x="380" y="215" text-anchor="middle" font-size="12" fill="#334155">&#x27;고정 문구&#x27;가 아니라</text>
+<text x="380" y="235" text-anchor="middle" font-size="12" fill="#334155">&#x27;범주&#x27;로 학습한다</text>
+</svg>

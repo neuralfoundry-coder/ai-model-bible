@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">한 단어, 세 장의 카드: 질문·명함·선물</text>
+<rect x="300" y="60" width="160" height="56" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/>
+<text x="380" y="85" text-anchor="middle" font-size="17" font-weight="700">"고양이가"</text><text x="380" y="106" text-anchor="middle" font-size="13" fill="#64748B">임베딩 x</text>
+<path d="M340 118 L140 176" stroke="#2563EB" stroke-width="2" marker-end="url(#a)"/><path d="M380 118 L380 176" stroke="#F59E0B" stroke-width="2" marker-end="url(#a)"/><path d="M420 118 L620 176" stroke="#10B981" stroke-width="2" marker-end="url(#a)"/>
+<text x="225" y="140" font-size="14" fill="#2563EB">× W_Q</text><text x="390" y="152" font-size="14" fill="#B45309">× W_K</text><text x="510" y="140" font-size="14" fill="#047857">× W_V</text>
+<rect x="40" y="180" width="200" height="110" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="140" y="210" text-anchor="middle" font-size="17" font-weight="700" fill="#1D4ED8">Q 질문 카드</text>
+<text x="140" y="238" text-anchor="middle" font-size="14">"나는 무엇을</text><text x="140" y="258" text-anchor="middle" font-size="14">찾고 있나?"</text>
+<rect x="280" y="180" width="200" height="110" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380" y="210" text-anchor="middle" font-size="17" font-weight="700" fill="#B45309">K 명함</text>
+<text x="380" y="238" text-anchor="middle" font-size="14">"나는 이런 단어야"</text><text x="380" y="258" text-anchor="middle" font-size="14">(동물, 주어)</text>
+<rect x="520" y="180" width="200" height="110" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="620" y="210" text-anchor="middle" font-size="17" font-weight="700" fill="#047857">V 선물 상자</text>
+<text x="620" y="238" text-anchor="middle" font-size="14">"나를 고르면</text><text x="620" y="258" text-anchor="middle" font-size="14">이걸 줄게"</text>
+<text x="380" y="322" text-anchor="middle" font-size="14" fill="#475569">세 카드는 같은 단어에서 나오지만, 서로 다른 학습된 행렬로 만든다.</text>
+</svg>

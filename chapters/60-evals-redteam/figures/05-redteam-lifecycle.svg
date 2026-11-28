@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">레드팀 발견의 수명 주기</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#475569"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<rect x="30" y="70" width="150" height="70" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/><text x="105" y="100" font-weight="700">① 발견</text><text x="105" y="122" font-size="12" fill="#475569">사람·자동 레드팀</text>
+<rect x="215" y="70" width="150" height="70" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="290" y="100" font-weight="700">② 격리 저장</text><text x="290" y="122" font-size="12" fill="#475569">접근 통제·로그</text>
+<rect x="400" y="70" width="150" height="70" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/><text x="475" y="100" font-weight="700">③ 분류</text><text x="475" y="122" font-size="12" fill="#475569">범주·심각도·재현성</text>
+<rect x="585" y="70" width="150" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="660" y="100" font-weight="700">④ 수정</text><text x="660" y="122" font-size="12" fill="#475569">데이터·분류기·정책</text>
+<rect x="585" y="230" width="150" height="70" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/><text x="660" y="260" font-weight="700">⑤ 회귀 세트 편입</text><text x="660" y="282" font-size="12" fill="#475569">변형까지 포함</text>
+<rect x="335" y="230" width="190" height="70" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/><text x="430" y="260" font-weight="700">⑥ 다음 체크포인트 재시험</text><text x="430" y="282" font-size="12" fill="#475569">통과 / 재발</text>
+<rect x="85" y="230" width="190" height="70" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="180" y="260" font-weight="700">⑦ 종결·공개 범위 결정</text><text x="180" y="282" font-size="12" fill="#475569">범주 수준 보고서</text>
+</g>
+<g stroke="#475569" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="180" y1="105" x2="212" y2="105"/><line x1="365" y1="105" x2="397" y2="105"/><line x1="550" y1="105" x2="582" y2="105"/>
+<line x1="660" y1="140" x2="660" y2="227"/><line x1="585" y1="265" x2="528" y2="265"/><line x1="335" y1="265" x2="278" y2="265"/>
+<path d="M430,230 C430,190 475,180 475,143" stroke="#DC2626" stroke-dasharray="5 4"/>
+</g>
+<text x="420" y="196" font-size="12" fill="#B91C1C" text-anchor="end">재발 시 재분류</text>
+<text x="380" y="335" text-anchor="middle" font-size="12" fill="#64748B">구체 공격 문구는 ②의 통제 저장소에만 두고, 외부 보고는 범주 수준으로 한다.</text>
+</svg>

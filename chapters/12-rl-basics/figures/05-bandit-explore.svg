@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">탐험 전략 비교: 10팔 슬롯머신, 1000번째 근처 100스텝</text>
+<line x1="230" y1="70" x2="230" y2="280" stroke="#64748B" stroke-width="2"/>
+<g font-size="15" fill="#0F172A" text-anchor="end">
+<text x="220" y="112">탐욕 (ε=0)</text><text x="220" y="182">ε-탐욕 (ε=0.1)</text><text x="220" y="252">UCB (c=2)</text></g>
+<g>
+<rect x="230" y="92" width="171" height="30" rx="6" fill="#64748B"/>
+<rect x="230" y="162" width="403" height="30" rx="6" fill="#F59E0B"/>
+<rect x="230" y="232" width="425" height="30" rx="6" fill="#2563EB"/></g>
+<g font-size="14" fill="#0F172A">
+<text x="410" y="112">34.2%</text><text x="642" y="182">80.5%</text><text x="664" y="252">84.9%</text></g>
+<g font-size="13" fill="#334155">
+<text x="240" y="140">평균 보상 1.019 — 처음 운 좋았던 팔에 갇힘</text>
+<text x="240" y="210">평균 보상 1.374 — 10%는 계속 무작위</text>
+<text x="240" y="280">평균 보상 1.510 — 덜 시도한 팔에 보너스</text>
+<text x="230" y="318" fill="#64748B">막대 길이 = 최적 팔을 고른 비율 (500회 반복 평균, code/rl_extensions.py 실측)</text>
+<text x="230" y="340" fill="#64748B">UCB 점수 = 추정 평균 Q(a) + c·√(ln t / N(a))</text></g>
+</svg>

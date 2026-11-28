@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">현대 LLM 사전학습 레시피의 한 장 요약</text>
+<g font-size="13">
+<text x="20" y="85" font-weight="700">학습률</text>
+<polyline points="130,110 170,65 560,65 640,105 720,108" fill="none" stroke="#2563EB" stroke-width="3"/>
+<text x="150" y="125" fill="#2563EB">웜업</text><text x="340" y="58" fill="#2563EB">유지(stable)</text><text x="600" y="125" fill="#2563EB">감쇠</text>
+<text x="20" y="165" font-weight="700">배치</text>
+<polyline points="130,180 200,180 200,165 330,165 330,150 720,150" fill="none" stroke="#F59E0B" stroke-width="3"/>
+<text x="150" y="196" fill="#F59E0B">작게 → 점점 크게(램프업)</text>
+<text x="20" y="240" font-weight="700">데이터</text>
+<rect x="130" y="222" width="430" height="28" rx="6" fill="#94A3B8"/><text x="345" y="241" text-anchor="middle" fill="#FFFFFF">대규모 웹 혼합</text>
+<rect x="560" y="222" width="160" height="28" rx="6" fill="#10B981"/><text x="640" y="241" text-anchor="middle" fill="#FFFFFF">고품질 어닐링</text>
+<text x="20" y="300" font-weight="700">문맥 길이</text>
+<rect x="130" y="282" width="500" height="28" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="380" y="301" text-anchor="middle">4K~8K</text>
+<rect x="630" y="282" width="90" height="28" rx="6" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="675" y="301" text-anchor="middle">→128K</text>
+<line x1="130" y1="330" x2="720" y2="330" stroke="#64748B" stroke-width="2"/>
+<text x="425" y="352" text-anchor="middle" fill="#64748B">학습 진행(토큰) →   ※ 순서는 모델마다 다르며 문맥 연장이 어닐링 전후 어디에 오는지도 다르다</text>
+</g>
+</svg>

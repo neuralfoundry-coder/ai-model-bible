@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><rect width="760" height="360" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">연합학습의 세 겹 보호: 클리핑·잡음 → 마스킹 → 합만 보는 서버</text>
+<g font-size="13" text-anchor="middle">
+<rect x="30" y="60" width="180" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="120" y="88">기기 1: Δ₁ 클리핑+잡음</text><text x="120" y="112" font-size="12">전송값 Δ₁ + m₁₂ + m₁₃</text>
+<rect x="30" y="150" width="180" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="120" y="178">기기 2: Δ₂ 클리핑+잡음</text><text x="120" y="202" font-size="12">전송값 Δ₂ − m₁₂ + m₂₃</text>
+<rect x="30" y="240" width="180" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="120" y="268">기기 3: Δ₃ 클리핑+잡음</text><text x="120" y="292" font-size="12">전송값 Δ₃ − m₁₃ − m₂₃</text>
+<rect x="330" y="130" width="190" height="110" rx="14" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="425" y="165" font-weight="700">보안 집계</text><text x="425" y="190" font-size="12">쌍별 마스크 m이</text><text x="425" y="208" font-size="12">합에서 서로 상쇄된다</text>
+<line x1="210" y1="95" x2="326" y2="160" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="210" y1="185" x2="326" y2="185" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="210" y1="275" x2="326" y2="210" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="580" y="140" width="160" height="90" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/><text x="660" y="170">서버</text><text x="660" y="194" font-size="12">Δ₁+Δ₂+Δ₃ 만 봄</text><text x="660" y="214" font-size="12">→ 전역 모델 갱신</text>
+<line x1="520" y1="185" x2="576" y2="185" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+</g>
+<text x="380" y="340" text-anchor="middle" font-size="12" fill="#475569">개별 기기의 업데이트는 서버도 못 보며(마스킹), 합 자체도 DP 잡음으로 보호된다. 강건 집계는 마스킹과 충돌하므로 설계가 까다롭다.</text>
+</svg>

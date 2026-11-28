@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380.0" y="32" text-anchor="middle" font-size="18" font-weight="700">EWC λ에 따른 안정성–가소성 (실습 출력)</text>
+<line x1="80" y1="330.0" x2="560" y2="330.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="72" y="334.0" text-anchor="end" font-size="12" fill="#64748B">0</text>
+<line x1="80" y1="276.0" x2="560" y2="276.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="72" y="280.0" text-anchor="end" font-size="12" fill="#64748B">20</text>
+<line x1="80" y1="222.0" x2="560" y2="222.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="72" y="226.0" text-anchor="end" font-size="12" fill="#64748B">40</text>
+<line x1="80" y1="168.0" x2="560" y2="168.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="72" y="172.0" text-anchor="end" font-size="12" fill="#64748B">60</text>
+<line x1="80" y1="114.0" x2="560" y2="114.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="72" y="118.0" text-anchor="end" font-size="12" fill="#64748B">80</text>
+<line x1="80" y1="60.0" x2="560" y2="60.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="72" y="64.0" text-anchor="end" font-size="12" fill="#64748B">100</text>
+<text x="80.0" y="350" text-anchor="middle" font-size="12" fill="#334155">0</text>
+<text x="240.0" y="350" text-anchor="middle" font-size="12" fill="#334155">20</text>
+<text x="400.0" y="350" text-anchor="middle" font-size="12" fill="#334155">200</text>
+<text x="560.0" y="350" text-anchor="middle" font-size="12" fill="#334155">2000</text>
+<text x="320.0" y="374" text-anchor="middle" font-size="13" fill="#334155">λ (로그 눈금처럼 배치)</text>
+<text x="22" y="195.0" text-anchor="middle" font-size="13" fill="#334155" transform="rotate(-90 22 195.0)">정확도 (%)</text>
+<polyline points="80.0,271.4 240.0,207.4 400.0,173.1 560.0,306.2" fill="none" stroke="#2563EB" stroke-width="2"/>
+<circle cx="80.0" cy="271.4" r="3.5" fill="#2563EB"/>
+<circle cx="240.0" cy="207.4" r="3.5" fill="#2563EB"/>
+<circle cx="400.0" cy="173.1" r="3.5" fill="#2563EB"/>
+<circle cx="560.0" cy="306.2" r="3.5" fill="#2563EB"/>
+<line x1="578" y1="70" x2="600" y2="70" stroke="#2563EB" stroke-width="3"/>
+<text x="606" y="74" font-size="12" fill="#334155">과제0 최종(안정성)</text>
+<polyline points="80.0,75.7 240.0,81.3 400.0,104.6 560.0,306.2" fill="none" stroke="#F59E0B" stroke-width="2"/>
+<circle cx="80.0" cy="75.7" r="3.5" fill="#F59E0B"/>
+<circle cx="240.0" cy="81.3" r="3.5" fill="#F59E0B"/>
+<circle cx="400.0" cy="104.6" r="3.5" fill="#F59E0B"/>
+<circle cx="560.0" cy="306.2" r="3.5" fill="#F59E0B"/>
+<line x1="578" y1="96" x2="600" y2="96" stroke="#F59E0B" stroke-width="3"/>
+<text x="606" y="100" font-size="12" fill="#334155">과제2 최종(가소성)</text>
+<polyline points="80.0,203.9 240.0,168.8 400.0,142.9 560.0,306.2" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="80.0" cy="203.9" r="3.5" fill="#10B981"/>
+<circle cx="240.0" cy="168.8" r="3.5" fill="#10B981"/>
+<circle cx="400.0" cy="142.9" r="3.5" fill="#10B981"/>
+<circle cx="560.0" cy="306.2" r="3.5" fill="#10B981"/>
+<line x1="578" y1="122" x2="600" y2="122" stroke="#10B981" stroke-width="3"/>
+<text x="606" y="126" font-size="12" fill="#334155">평균</text>
+<text x="380.0" y="388" text-anchor="middle" font-size="12" fill="#64748B">λ=2000: SGD(lr 0.1)가 큰 벌점 곡률에서 발산해 모든 과제가 무너짐</text>
+</svg>

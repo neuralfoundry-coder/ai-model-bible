@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" viewBox="0 0 760 300"><rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">인셉션 모듈: 여러 크기의 돋보기를 나란히</text>
+<g font-size="13.5" text-anchor="middle">
+<rect x="300" y="50" width="160" height="34" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/><text x="380" y="72">이전 층</text>
+<g fill="#FFFFFF" stroke="#F59E0B" stroke-width="2">
+<rect x="70" y="130" width="130" height="34" rx="10"/><rect x="240" y="120" width="130" height="30" rx="10"/><rect x="400" y="120" width="130" height="30" rx="10"/><rect x="570" y="120" width="130" height="30" rx="10"/></g>
+<text x="135" y="152">1×1</text><text x="305" y="140">1×1 (축소)</text><text x="465" y="140">1×1 (축소)</text><text x="635" y="140">3×3 최대 풀링</text>
+<g fill="#FFFFFF" stroke="#2563EB" stroke-width="2"><rect x="240" y="175" width="130" height="30" rx="10"/><rect x="400" y="175" width="130" height="30" rx="10"/><rect x="570" y="175" width="130" height="30" rx="10"/></g>
+<text x="305" y="195">3×3</text><text x="465" y="195">5×5</text><text x="635" y="195">1×1 (축소)</text>
+<rect x="250" y="235" width="260" height="34" rx="10" fill="#10B981"/><text x="380" y="257" fill="#FFFFFF" font-weight="700">채널 방향 이어 붙이기(concat)</text>
+<g stroke="#334155" stroke-width="1.8" fill="none"><path d="M380 84L135 130M380 84L305 120M380 84L465 120M380 84L635 120M305 150V175M465 150V175M635 150V175M135 164L300 235M305 205L350 235M465 205L410 235M635 205L460 235"/></g>
+<text x="380" y="292" fill="#64748B" font-size="12.5">주황 1×1이 채널 수를 먼저 줄여 3×3·5×5의 계산량을 억제한다 [Szegedy 2015]</text>
+</g></svg>

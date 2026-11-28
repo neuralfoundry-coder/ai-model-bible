@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">내적 = 두 화살표가 얼마나 같은 쪽을 보나</text>
+<g stroke-width="5" fill="none">
+<line x1="60" y1="250" x2="200" y2="110" stroke="#2563EB" marker-end="url(#a)"/><line x1="60" y1="250" x2="210" y2="130" stroke="#F59E0B" marker-end="url(#a)"/>
+<line x1="310" y1="250" x2="450" y2="110" stroke="#2563EB" marker-end="url(#a)"/><line x1="310" y1="250" x2="480" y2="250" stroke="#F59E0B" marker-end="url(#a)"/>
+<line x1="620" y1="190" x2="700" y2="110" stroke="#2563EB" marker-end="url(#a)"/><line x1="620" y1="190" x2="540" y2="265" stroke="#F59E0B" marker-end="url(#a)"/>
+</g>
+<g font-size="16" text-anchor="middle">
+<text x="140" y="290" font-weight="700">같은 방향</text><text x="140" y="312" fill="#047857">내적 크다 → 높은 점수</text>
+<text x="400" y="290" font-weight="700">직각</text><text x="400" y="312" fill="#64748B">내적 0 → 관심 없음</text>
+<text x="640" y="290" font-weight="700">반대 방향</text><text x="640" y="312" fill="#DC2626">내적 음수 → 낮은 점수</text>
+</g>
+<text x="210" y="80" font-size="14" fill="#2563EB">파랑: Query</text><text x="210" y="100" font-size="14" fill="#B45309">주황: Key</text>
+</svg>

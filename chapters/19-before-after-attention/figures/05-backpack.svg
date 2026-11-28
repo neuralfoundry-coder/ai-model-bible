@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">메모 한 장 vs 공책 한 권</text>
+<rect x="30" y="60" width="330" height="270" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="195" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#64748B">RNN 인코더-디코더</text>
+<rect x="135" y="120" width="120" height="80" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="195" y="155" text-anchor="middle" font-size="14">메모 한 장</text><text x="195" y="178" text-anchor="middle" font-size="12" fill="#DC2626">크기 고정</text>
+<text x="195" y="240" text-anchor="middle" font-size="13">단어가 10개든 100개든</text>
+<text x="195" y="262" text-anchor="middle" font-size="13">같은 칸에 덧쓴다</text>
+<text x="195" y="300" text-anchor="middle" font-size="13" fill="#DC2626">→ 앞 내용이 지워진다</text>
+<rect x="400" y="60" width="330" height="270" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+<text x="565" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#B45309">어텐션</text>
+<g font-size="12" text-anchor="middle">
+<rect x="420" y="115" width="60" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="450" y="155">나는</text>
+<rect x="490" y="115" width="60" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="520" y="155">어제</text>
+<rect x="560" y="115" width="60" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="590" y="155">빨간</text>
+<rect x="630" y="115" width="80" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="670" y="155">우산을</text>
+</g>
+<text x="565" y="240" text-anchor="middle" font-size="13">단어마다 한 쪽씩</text>
+<text x="565" y="262" text-anchor="middle" font-size="13">공책에 따로 적어 둔다</text>
+<text x="565" y="300" text-anchor="middle" font-size="13" fill="#047857">→ 필요할 때 펼쳐 본다</text>
+</svg>

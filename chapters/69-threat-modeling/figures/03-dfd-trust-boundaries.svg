@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">데이터 흐름도(DFD)와 신뢰 경계: 사내 문서 비서</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<rect x="15" y="50" width="165" height="340" rx="12" fill="none" stroke="#DC2626" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="97" y="72" text-anchor="middle" font-size="12" fill="#DC2626" font-weight="700">TB1 인터넷·외부</text>
+<rect x="195" y="50" width="390" height="340" rx="12" fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="390" y="72" text-anchor="middle" font-size="12" fill="#2563EB" font-weight="700">TB2 서비스 내부</text>
+<rect x="600" y="50" width="145" height="340" rx="12" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="672" y="72" text-anchor="middle" font-size="12" fill="#7C3AED" font-weight="700">TB3 사내 시스템</text>
+<rect x="30" y="90" width="135" height="55" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="97.5" y="114.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">사용자</text>
+<text x="97.5" y="137.0" text-anchor="middle" font-size="12" fill="#334155">브라우저</text>
+<rect x="30" y="200" width="135" height="55" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="97.5" y="224.0" text-anchor="middle" font-size="14" font-weight="700" fill="#991B1B">외부 웹</text>
+<text x="97.5" y="247.0" text-anchor="middle" font-size="12" fill="#334155">검색 결과</text>
+<rect x="30" y="310" width="135" height="55" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="97.5" y="334.0" text-anchor="middle" font-size="14" font-weight="700" fill="#991B1B">외부 메일</text>
+<text x="97.5" y="357.0" text-anchor="middle" font-size="12" fill="#334155">첨부 포함</text>
+<rect x="215" y="90" width="160" height="55" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="295.0" y="114.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E40AF">API 게이트웨이</text>
+<text x="295.0" y="137.0" text-anchor="middle" font-size="12" fill="#334155">인증·속도 제한</text>
+<rect x="215" y="200" width="160" height="55" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="295.0" y="224.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E40AF">오케스트레이터</text>
+<text x="295.0" y="247.0" text-anchor="middle" font-size="12" fill="#334155">프롬프트 조립</text>
+<rect x="405" y="200" width="160" height="55" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="485.0" y="224.0" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">LLM</text>
+<text x="485.0" y="247.0" text-anchor="middle" font-size="12" fill="#DC2626">출력=비신뢰</text>
+<rect x="215" y="310" width="160" height="55" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="295.0" y="334.0" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">벡터 DB</text>
+<text x="295.0" y="357.0" text-anchor="middle" font-size="12" fill="#334155">권한 메타데이터</text>
+<rect x="405" y="90" width="160" height="55" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="485.0" y="114.0" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">렌더러</text>
+<text x="485.0" y="137.0" text-anchor="middle" font-size="12" fill="#334155">마크다운·링크</text>
+<rect x="405" y="310" width="160" height="55" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="485.0" y="334.0" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">정책 엔진</text>
+<text x="485.0" y="357.0" text-anchor="middle" font-size="12" fill="#334155">도구 호출 검사</text>
+<rect x="612" y="120" width="120" height="55" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="672.0" y="152.5" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">문서 저장소</text>
+<rect x="612" y="280" width="120" height="55" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="672.0" y="312.5" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">메일·티켓 API</text>
+<line x1="165" y1="117" x2="215" y2="117" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="295" y1="145" x2="295" y2="200" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="165" y1="227" x2="215" y2="227" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ared)"/>
+<line x1="165" y1="337" x2="215" y2="337" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ared)"/>
+<line x1="375" y1="227" x2="405" y2="227" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="295" y1="310" x2="295" y2="255" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="485" y1="200" x2="485" y2="145" stroke="#F59E0B" stroke-width="2" marker-end="url(#aorange)"/>
+<line x1="405" y1="117" x2="165" y2="130" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aorange)"/>
+<line x1="485" y1="255" x2="485" y2="310" stroke="#F59E0B" stroke-width="2" marker-end="url(#aorange)"/>
+<line x1="565" y1="330" x2="612" y2="307" stroke="#7C3AED" stroke-width="2" marker-end="url(#apurple)"/>
+<line x1="612" y1="150" x2="375" y2="330" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#agray)"/>
+<text x="380" y="408" text-anchor="middle" font-size="12" fill="#334155">점선 화살표 = 신뢰 경계를 넘는 흐름. 각 화살표마다 STRIDE 여섯 질문을 던진다.</text>
+</svg>

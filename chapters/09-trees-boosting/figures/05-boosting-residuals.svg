@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="Pretendard, sans-serif"><rect width="760" height="390" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700">풀이 예제 9-3: 그루터기 두 그루가 잔차를 메우는 과정 (η = 0.5)</text>
+<g font-size="12" text-anchor="middle">
+<rect x="30" y="50" width="230" height="270" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><line x1="50" y1="290" x2="245" y2="290" stroke="#64748B"/>
+<rect x="275" y="50" width="230" height="270" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><line x1="295" y1="290" x2="490" y2="290" stroke="#64748B"/>
+<rect x="520" y="50" width="230" height="270" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><line x1="540" y1="290" x2="735" y2="290" stroke="#64748B"/>
+<text x="145" y="72" font-weight="700">F₀ = 평균 4</text><text x="390" y="72" font-weight="700">1라운드 후 F₁</text><text x="635" y="72" font-weight="700">2라운드 후 F₂</text>
+<circle cx="80" cy="262" r="6" fill="#10B981"/>
+<circle cx="125" cy="234" r="6" fill="#10B981"/>
+<circle cx="170" cy="122" r="6" fill="#10B981"/>
+<circle cx="215" cy="94" r="6" fill="#10B981"/>
+<circle cx="325" cy="262" r="6" fill="#10B981"/>
+<circle cx="370" cy="234" r="6" fill="#10B981"/>
+<circle cx="415" cy="122" r="6" fill="#10B981"/>
+<circle cx="460" cy="94" r="6" fill="#10B981"/>
+<circle cx="570" cy="262" r="6" fill="#10B981"/>
+<circle cx="615" cy="234" r="6" fill="#10B981"/>
+<circle cx="660" cy="122" r="6" fill="#10B981"/>
+<circle cx="705" cy="94" r="6" fill="#10B981"/>
+<line x1="60" y1="178" x2="210" y2="178" stroke="#2563EB" stroke-width="3"/>
+<line x1="305" y1="213" x2="370" y2="213" stroke="#2563EB" stroke-width="3"/><line x1="370" y1="143" x2="455" y2="143" stroke="#2563EB" stroke-width="3"/>
+<line x1="550" y1="230.5" x2="615" y2="230.5" stroke="#2563EB" stroke-width="3"/><line x1="615" y1="125.5" x2="700" y2="125.5" stroke="#2563EB" stroke-width="3"/>
+<text x="145" y="310">MSE 6.5</text><text x="145" y="340" fill="#475569">분할 x ≤ 2.5 선택</text><text x="390" y="310">MSE 1.81</text><text x="635" y="310">MSE 0.64</text>
+<text x="390" y="340" fill="#475569">학습 대상 잔차 (−3, −2, 2, 3)</text><text x="635" y="340" fill="#475569">학습 대상 잔차 (−1.75, −0.75, 0.75, 1.75)</text>
+<text x="380" y="375" fill="#475569">초록 점: 정답 y = (1, 2, 6, 7) · 파란 선: 현재 예측 F</text></g></svg>

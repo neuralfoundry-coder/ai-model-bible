@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif"><rect width="760" height="320" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">엔트로피의 벤 다이어그램: 날씨 X와 우산 Y</text>
+<circle cx="300" cy="170" r="105" fill="#2563EB" fill-opacity="0.18" stroke="#2563EB" stroke-width="2"/>
+<circle cx="460" cy="170" r="105" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-width="2"/>
+<text x="245" y="160" text-anchor="middle" font-size="15" font-weight="700" fill="#1E3A8A">H(X|Y)</text><text x="245" y="182" text-anchor="middle" font-size="13">0.556</text>
+<text x="380" y="160" text-anchor="middle" font-size="15" font-weight="700" fill="#065F46">I(X;Y)</text><text x="380" y="182" text-anchor="middle" font-size="13">0.325</text>
+<text x="515" y="160" text-anchor="middle" font-size="15" font-weight="700" fill="#92400E">H(Y|X)</text><text x="515" y="182" text-anchor="middle" font-size="13">0.609</text>
+<text x="190" y="56" text-anchor="middle" font-size="14" fill="#1E3A8A">H(X) = 0.881 bit</text>
+<text x="570" y="56" text-anchor="middle" font-size="14" fill="#92400E">H(Y) = 0.934 bit</text>
+<text x="380" y="300" text-anchor="middle" font-size="14" fill="#0F172A">두 원 전체 = H(X,Y) = 1.490 bit · 겹친 부분 = 우산을 보고 줄어든 날씨의 불확실성</text></svg>

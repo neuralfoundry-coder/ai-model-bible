@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="440" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">InstructGPT 3단계와 각 단계의 데이터 규모 [Ouyang 2022]</text>
+<text x="16" y="86" font-size="13" font-weight="700" fill="#334155">① 시연 수집 → SFT</text>
+<rect x="16.0" y="96" width="233.3" height="72" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="132.7" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">프롬프트</text>
+<text x="132.7" y="137" text-anchor="middle" font-size="10.5" fill="#334155">API 사용자·라벨러</text>
+<text x="132.7" y="151" text-anchor="middle" font-size="10.5" fill="#334155">작성 프롬프트</text>
+<line x1="250.3" y1="132" x2="262.3" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="263.3" y="96" width="233.3" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="380.0" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">라벨러 시연</text>
+<text x="380.0" y="137" text-anchor="middle" font-size="10.5" fill="#334155">약 1.3만 개 프롬프트</text>
+<line x1="497.7" y1="132" x2="509.7" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="510.7" y="96" width="233.3" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="627.3" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">SFT 모델</text>
+<text x="627.3" y="137" text-anchor="middle" font-size="10.5" fill="#334155">16 에폭</text>
+<text x="627.3" y="151" text-anchor="middle" font-size="10.5" fill="#334155">코사인 학습률</text>
+<text x="16" y="196" font-size="13" font-weight="700" fill="#334155">② 비교 수집 → 보상 모델</text>
+<rect x="16.0" y="206" width="233.3" height="72" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="132.7" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">SFT 샘플</text>
+<text x="132.7" y="247" text-anchor="middle" font-size="10.5" fill="#334155">프롬프트당</text>
+<text x="132.7" y="261" text-anchor="middle" font-size="10.5" fill="#334155">K=4~9개 답변</text>
+<line x1="250.3" y1="242" x2="262.3" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="263.3" y="206" width="233.3" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380.0" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">순위 라벨</text>
+<text x="380.0" y="247" text-anchor="middle" font-size="10.5" fill="#334155">약 3.3만 개 프롬프트</text>
+<text x="380.0" y="261" text-anchor="middle" font-size="10.5" fill="#334155">K(K−1)/2 쌍</text>
+<line x1="497.7" y1="242" x2="509.7" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="510.7" y="206" width="233.3" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="627.3" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RM 6B</text>
+<text x="627.3" y="247" text-anchor="middle" font-size="10.5" fill="#334155">스칼라 보상</text>
+<text x="627.3" y="261" text-anchor="middle" font-size="10.5" fill="#334155">쌍별 로지스틱 손실</text>
+<text x="16" y="306" font-size="13" font-weight="700" fill="#334155">③ 강화학습 → PPO(-ptx)</text>
+<rect x="16.0" y="316" width="233.3" height="72" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="132.7" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">새 프롬프트</text>
+<text x="132.7" y="357" text-anchor="middle" font-size="10.5" fill="#334155">약 3.1만 개</text>
+<text x="132.7" y="371" text-anchor="middle" font-size="10.5" fill="#334155">(라벨 없음)</text>
+<line x1="250.3" y1="352" x2="262.3" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="263.3" y="316" width="233.3" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="380.0" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">PPO</text>
+<text x="380.0" y="357" text-anchor="middle" font-size="10.5" fill="#334155">r_θ − β·KL</text>
+<text x="380.0" y="371" text-anchor="middle" font-size="10.5" fill="#334155">+ γ·사전학습 손실</text>
+<line x1="497.7" y1="352" x2="509.7" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="510.7" y="316" width="233.3" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="627.3" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">InstructGPT</text>
+<text x="627.3" y="357" text-anchor="middle" font-size="10.5" fill="#334155">1.3B·6B·175B</text>
+<text x="380" y="426" text-anchor="middle" font-size="11" fill="#64748B">데이터 수치는 논문 부록 표 6(학습 분할 기준). ptx = 사전학습 분포 혼합으로 &#x27;정렬 세금&#x27; 완화</text>
+</svg>

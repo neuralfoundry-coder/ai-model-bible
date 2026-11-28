@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">VLM 서비스의 신뢰 경계</text>
+<rect x="20" y="60" width="200" height="250" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="120" y="84" text-anchor="middle" font-size="14" font-weight="700" fill="#B91C1C">신뢰할 수 없는 입력</text>
+<g font-size="13" text-anchor="middle">
+<rect x="40" y="105" width="160" height="40" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/><text x="120" y="130">사용자 업로드 이미지</text>
+<rect x="40" y="160" width="160" height="40" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/><text x="120" y="185">웹 스크린샷</text>
+<rect x="40" y="215" width="160" height="40" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/><text x="120" y="240">첨부 문서(PDF)</text>
+<rect x="270" y="90" width="170" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="355" y="118">VLM (읽기 전용)</text><text x="355" y="140" font-size="12" fill="#475569">도구 권한 없음</text>
+<rect x="270" y="200" width="170" height="80" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/><text x="355" y="224" font-weight="700">구조화 출력</text><text x="355" y="246" font-size="12">{"설명": …,</text><text x="355" y="264" font-size="12">"이미지_속_텍스트": "…"}</text>
+<rect x="495" y="90" width="110" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="550" y="118">정책 검사</text><text x="550" y="140" font-size="12" fill="#475569">스키마·값 검증</text>
+<rect x="495" y="200" width="110" height="80" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="550" y="230">민감 행동 전</text><text x="550" y="252">사용자 확인</text>
+<rect x="640" y="140" width="105" height="80" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="692" y="174">도구 실행</text><text x="692" y="194" font-size="12" fill="#475569">(별도 권한)</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="222" y1="125" x2="266" y2="125"/><line x1="355" y1="162" x2="355" y2="196"/>
+<path d="M442,240 L470,240 L470,125 L491,125"/><line x1="550" y1="162" x2="550" y2="196"/>
+<path d="M607,240 L625,240 L625,185 L636,185"/>
+</g>
+<text x="470" y="318" text-anchor="middle" font-size="12" fill="#475569">이미지에서 읽은 글자는 '인용된 데이터' 필드로만 전달되고, 지시로 실행되지 않는다</text>
+</svg>

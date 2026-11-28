@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">스케일 공유 단위: 텐서 전체 → 블록 → 더 작은 블록</text>
+<text x="30" y="80" font-size="15" font-weight="700">텐서별</text>
+<rect x="150" y="60" width="560" height="30" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<rect x="420" y="60" width="14" height="30" fill="#DC2626"/>
+<text x="430" y="110" text-anchor="middle" font-size="12" fill="#DC2626">이상치 하나가 스케일 1개를 결정</text>
+<text x="30" y="160" font-size="15" font-weight="700">블록 128</text>
+<g stroke="#2563EB" stroke-width="2">
+<rect x="150" y="140" width="140" height="30" rx="6" fill="#DBEAFE"/><rect x="290" y="140" width="140" height="30" rx="6" fill="#FEE2E2"/>
+<rect x="430" y="140" width="140" height="30" rx="6" fill="#DBEAFE"/><rect x="570" y="140" width="140" height="30" rx="6" fill="#DBEAFE"/></g>
+<rect x="420" y="140" width="10" height="30" fill="#DC2626"/>
+<text x="360" y="190" text-anchor="middle" font-size="12" fill="#DC2626">피해가 이 블록에만</text>
+<text x="30" y="240" font-size="15" font-weight="700">블록 32 (MX)</text>
+<g stroke="#2563EB" stroke-width="1.5" fill="#DBEAFE">
+<rect x="150" y="220" width="35" height="30"/><rect x="185" y="220" width="35" height="30"/><rect x="220" y="220" width="35" height="30"/><rect x="255" y="220" width="35" height="30"/>
+<rect x="290" y="220" width="35" height="30"/><rect x="325" y="220" width="35" height="30"/><rect x="360" y="220" width="35" height="30"/><rect x="395" y="220" width="35" height="30" fill="#FEE2E2"/>
+<rect x="430" y="220" width="35" height="30"/><rect x="465" y="220" width="35" height="30"/><rect x="500" y="220" width="35" height="30"/><rect x="535" y="220" width="35" height="30"/>
+<rect x="570" y="220" width="35" height="30"/><rect x="605" y="220" width="35" height="30"/><rect x="640" y="220" width="35" height="30"/><rect x="675" y="220" width="35" height="30"/></g>
+<rect x="420" y="220" width="10" height="30" fill="#DC2626"/>
+<rect x="40" y="285" width="680" height="95" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="60" y="312" font-size="14">블록이 작을수록 → 오차·0으로 뭉개짐 감소, 스케일 저장 비용 증가</text>
+<text x="60" y="338" font-size="14">실습(FP4, 이상치 채널 포함): 블록 16 상대오차 0.128 · 32 → 0.151 · 128 → 0.218 · 256 → 0.291</text>
+<text x="60" y="364" font-size="14" fill="#7C3AED">평균 비트: 4 + 8/블록크기 → 4.5 · 4.25 · 4.06 · 4.03</text>
+</svg>

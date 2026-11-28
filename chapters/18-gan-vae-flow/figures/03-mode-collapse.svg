@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">모드 붕괴: 8개 봉우리 중 일부만 흉내 내는 생성자</text>
+<g font-size="14" text-anchor="middle">
+<text x="190" y="62" font-weight="700" fill="#047857">건강한 생성자 — 8개 모두 덮음</text>
+<text x="570" y="62" font-weight="700" fill="#B91C1C">모드 붕괴 — 2개에만 몰림</text>
+</g>
+<g stroke="#64748B" stroke-width="2" fill="none" stroke-dasharray="4 4"><circle cx="190" cy="185" r="95"/><circle cx="570" cy="185" r="95"/></g>
+<g fill="#10B981">
+<circle cx="285" cy="185" r="13"/><circle cx="257" cy="252" r="13"/><circle cx="190" cy="280" r="13"/><circle cx="123" cy="252" r="13"/>
+<circle cx="95" cy="185" r="13"/><circle cx="123" cy="118" r="13"/><circle cx="190" cy="90" r="13"/><circle cx="257" cy="118" r="13"/>
+</g>
+<g fill="none" stroke="#94A3B8" stroke-width="2">
+<circle cx="665" cy="185" r="13"/><circle cx="637" cy="252" r="13"/><circle cx="570" cy="280" r="13"/><circle cx="503" cy="252" r="13"/>
+<circle cx="475" cy="185" r="13"/><circle cx="503" cy="118" r="13"/><circle cx="570" cy="90" r="13"/><circle cx="637" cy="118" r="13"/>
+</g>
+<g fill="#DC2626"><circle cx="665" cy="185" r="16"/><circle cx="637" cy="118" r="16"/></g>
+<g font-size="12.5" fill="#334155" text-anchor="middle">
+<text x="190" y="190">진짜 봉우리 = 생성 샘플</text>
+<text x="570" y="183">빈 원: 진짜 데이터의 봉우리</text><text x="570" y="202">빨강: 생성자가 만드는 곳</text>
+<text x="380" y="318" fill="#64748B">판별자가 한 봉우리를 의심하면 생성자는 다른 봉우리로 '도망'가며 순환하기도 한다</text>
+</g></svg>

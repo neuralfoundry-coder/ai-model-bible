@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">아키텍처 패턴별 유연성과 보안 분석 난이도</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<line x1="90" y1="360" x2="690" y2="360" stroke="#64748B" stroke-width="2"/><line x1="90" y1="360" x2="90" y2="70" stroke="#64748B" stroke-width="2"/>
+<text x="390.0" y="382" text-anchor="middle" font-size="12" fill="#334155" font-weight="700">유연성(경로를 LLM이 정하는 정도) →</text>
+<text x="45" y="215.0" font-size="12" font-weight="700" fill="#334155" text-anchor="middle" transform="rotate(-90 45 215.0)">보안 분석 난이도 →</text>
+<circle cx="138" cy="331" r="9" fill="#10B981"/>
+<text x="152.0" y="335.0" text-anchor="start" font-size="12" fill="#334155" font-weight="700">프롬프트 체이닝</text>
+<circle cx="210" cy="308" r="9" fill="#10B981"/>
+<text x="224.0" y="311.8" text-anchor="start" font-size="12" fill="#334155" font-weight="700">라우팅</text>
+<circle cx="270" cy="273" r="9" fill="#2563EB"/>
+<text x="284.0" y="277.0" text-anchor="start" font-size="12" fill="#334155" font-weight="700">계획 후 실행</text>
+<circle cx="360" cy="244" r="9" fill="#2563EB"/>
+<text x="374.0" y="248.0" text-anchor="start" font-size="12" fill="#334155" font-weight="700">평가자-최적화자</text>
+<circle cx="450" cy="180" r="9" fill="#F59E0B"/>
+<text x="464.0" y="184.2" text-anchor="start" font-size="12" fill="#334155" font-weight="700">ReAct 단일 에이전트</text>
+<circle cx="540" cy="151" r="9" fill="#F59E0B"/>
+<text x="554.0" y="155.20000000000002" text-anchor="start" font-size="12" fill="#334155" font-weight="700">오케스트레이터-워커</text>
+<circle cx="630" cy="99" r="9" fill="#DC2626"/>
+<text x="616.0" y="103.0" text-anchor="end" font-size="12" fill="#334155" font-weight="700">자율 멀티에이전트</text>
+<path d="M 462 210 C 420 300, 330 290, 282 291" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#apurple)"/>
+<text x="470" y="320" text-anchor="middle" font-size="12" fill="#7C3AED" font-weight="700">필요한 곳만 왼쪽 아래로 당기기</text>
+<text x="380" y="410" text-anchor="middle" font-size="11" fill="#334155">위치는 개념적 배치(정량값 아님). 같은 시스템 안에서도 과제마다 다른 패턴을 쓸 수 있다.</text>
+</svg>

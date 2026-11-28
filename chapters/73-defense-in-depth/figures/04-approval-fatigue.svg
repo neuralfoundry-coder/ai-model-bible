@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">승인 정책별 하루 승인 요청 수와 통과한 위험 호출 (시뮬레이션)</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<text x="170" y="104" text-anchor="end" font-size="13" fill="#334155" font-weight="700">모두 승인 요청</text>
+<rect x="185" y="80" width="260" height="20" rx="4" fill="#F59E0B"/>
+<text x="450.0" y="95" text-anchor="start" font-size="11" fill="#334155">622건</text>
+<rect x="185" y="104" width="220" height="20" rx="4" fill="#DC2626"/>
+<text x="410.0" y="119" text-anchor="start" font-size="11" fill="#334155">6.12건</text>
+<text x="170" y="169" text-anchor="end" font-size="13" fill="#334155" font-weight="700">쓰기 이상 승인</text>
+<rect x="185" y="145" width="93" height="20" rx="4" fill="#F59E0B"/>
+<text x="282.7974276527331" y="160" text-anchor="start" font-size="11" fill="#334155">222건</text>
+<rect x="185" y="169" width="209" height="20" rx="4" fill="#DC2626"/>
+<text x="398.8562091503268" y="184" text-anchor="start" font-size="11" fill="#334155">5.81건</text>
+<text x="170" y="234" text-anchor="end" font-size="13" fill="#334155" font-weight="700">위험 기반</text>
+<rect x="185" y="210" width="5" height="20" rx="4" fill="#F59E0B"/>
+<text x="195.01607717041801" y="225" text-anchor="start" font-size="11" fill="#334155">12건</text>
+<rect x="185" y="234" width="94" height="20" rx="4" fill="#DC2626"/>
+<text x="283.8235294117647" y="249" text-anchor="start" font-size="11" fill="#334155">2.61건</text>
+<text x="170" y="299" text-anchor="end" font-size="13" fill="#334155" font-weight="700">위험 기반+파괴 금지</text>
+<rect x="185" y="275" width="4" height="20" rx="4" fill="#F59E0B"/>
+<text x="194.18006430868166" y="290" text-anchor="start" font-size="11" fill="#334155">10건</text>
+<rect x="185" y="299" width="74" height="20" rx="4" fill="#DC2626"/>
+<text x="263.6928104575163" y="314" text-anchor="start" font-size="11" fill="#334155">2.05건</text>
+<rect x="540" y="200" width="14" height="14" fill="#F59E0B"/>
+<text x="560" y="212" text-anchor="start" font-size="12" fill="#334155">사람이 받은 승인 요청/일</text>
+<rect x="540" y="224" width="14" height="14" fill="#DC2626"/>
+<text x="560" y="236" text-anchor="start" font-size="12" fill="#334155">통과한 위험 호출/일</text>
+<text x="380" y="355" text-anchor="middle" font-size="12" fill="#334155">요청이 많을수록 사람은 건성으로 승인한다 → &#x27;모두 묻기&#x27;가 오히려 위험 호출을 가장 많이 통과시킨다</text>
+</svg>

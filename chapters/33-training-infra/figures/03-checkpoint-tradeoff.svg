@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="Pretendard, sans-serif"><rect width="760" height="460" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="18" font-weight="700">체크포인트 주기와 유효 학습 비율 (시뮬레이션, MTBF 180분)</text>
+<line x1="110" y1="380" x2="690" y2="380" stroke="#64748B" stroke-width="2"/><line x1="110" y1="380" x2="110" y2="70" stroke="#64748B" stroke-width="2"/>
+<text x="110" y="402" text-anchor="middle" font-size="13" fill="#334155">5</text>
+<text x="222" y="402" text-anchor="middle" font-size="13" fill="#334155">10</text>
+<text x="334" y="402" text-anchor="middle" font-size="13" fill="#334155">20</text>
+<text x="446" y="402" text-anchor="middle" font-size="13" fill="#334155">40</text>
+<text x="558" y="402" text-anchor="middle" font-size="13" fill="#334155">80</text>
+<text x="670" y="402" text-anchor="middle" font-size="13" fill="#334155">160</text>
+<text x="100" y="384" text-anchor="end" font-size="13" fill="#334155">40%</text><line x1="110" y1="380" x2="690" y2="380" stroke="#E2E8F0"/>
+<text x="100" y="329" text-anchor="end" font-size="13" fill="#334155">50%</text><line x1="110" y1="325" x2="690" y2="325" stroke="#E2E8F0"/>
+<text x="100" y="275" text-anchor="end" font-size="13" fill="#334155">60%</text><line x1="110" y1="271" x2="690" y2="271" stroke="#E2E8F0"/>
+<text x="100" y="220" text-anchor="end" font-size="13" fill="#334155">70%</text><line x1="110" y1="216" x2="690" y2="216" stroke="#E2E8F0"/>
+<text x="100" y="166" text-anchor="end" font-size="13" fill="#334155">80%</text><line x1="110" y1="162" x2="690" y2="162" stroke="#E2E8F0"/>
+<text x="100" y="111" text-anchor="end" font-size="13" fill="#334155">90%</text><line x1="110" y1="107" x2="690" y2="107" stroke="#E2E8F0"/>
+<text x="400" y="430" text-anchor="middle" font-size="14">체크포인트 주기 τ (분, 로그 눈금)</text>
+<text x="40" y="225" text-anchor="middle" font-size="14" transform="rotate(-90 40 225)">유효 학습 비율</text>
+<polyline points="110,347 222,268 334,213 446,194 558,218 670,292" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+<circle cx="110" cy="347" r="4" fill="#DC2626"/>
+<circle cx="222" cy="268" r="4" fill="#DC2626"/>
+<circle cx="334" cy="213" r="4" fill="#DC2626"/>
+<circle cx="446" cy="194" r="4" fill="#DC2626"/>
+<circle cx="558" cy="218" r="4" fill="#DC2626"/>
+<circle cx="670" cy="292" r="4" fill="#DC2626"/>
+<rect x="300" y="300" width="16" height="4" fill="#DC2626"/><text x="324" y="306" font-size="13">저장 5분 (최적 τ≈42분)</text>
+<polyline points="110,175 222,143 334,134 446,149 558,195 670,281" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+<circle cx="110" cy="175" r="4" fill="#2563EB"/>
+<circle cx="222" cy="143" r="4" fill="#2563EB"/>
+<circle cx="334" cy="134" r="4" fill="#2563EB"/>
+<circle cx="446" cy="149" r="4" fill="#2563EB"/>
+<circle cx="558" cy="195" r="4" fill="#2563EB"/>
+<circle cx="670" cy="281" r="4" fill="#2563EB"/>
+<rect x="300" y="322" width="16" height="4" fill="#2563EB"/><text x="324" y="328" font-size="13">저장 1분 (최적 τ≈19분)</text>
+<polyline points="110,121 222,112 334,118 446,141 558,190 670,279" fill="none" stroke="#10B981" stroke-width="2.5"/>
+<circle cx="110" cy="121" r="4" fill="#10B981"/>
+<circle cx="222" cy="112" r="4" fill="#10B981"/>
+<circle cx="334" cy="118" r="4" fill="#10B981"/>
+<circle cx="446" cy="141" r="4" fill="#10B981"/>
+<circle cx="558" cy="190" r="4" fill="#10B981"/>
+<circle cx="670" cy="279" r="4" fill="#10B981"/>
+<rect x="300" y="344" width="16" height="4" fill="#10B981"/><text x="324" y="350" font-size="13">저장 20초 (최적 τ≈11분)</text>
+<text x="380" y="62" text-anchor="middle" font-size="12" fill="#64748B">너무 잦으면 저장 비용, 너무 드물면 고장 손실 — 저장을 싸게 만들수록 곡선 전체가 올라간다</text></svg>

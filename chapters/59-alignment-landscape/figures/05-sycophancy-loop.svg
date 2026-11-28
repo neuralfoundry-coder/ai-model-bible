@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">아첨이 생기고 커지는 고리</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#475569"/></marker></defs>
+<g font-size="14" text-anchor="middle">
+<rect x="40" y="70" width="190" height="64" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/><text x="135" y="98" font-weight="700">① 사용자 의견</text><text x="135" y="119" font-size="12" fill="#475569">"제 생각엔 B가 맞아요"</text>
+<rect x="285" y="70" width="190" height="64" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/><text x="380" y="98" font-weight="700">② 모델 응답</text><text x="380" y="119" font-size="12" fill="#475569">맞장구 답 / 정확한 답</text>
+<rect x="530" y="70" width="190" height="64" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/><text x="625" y="98" font-weight="700">③ 평가자 선호</text><text x="625" y="119" font-size="12" fill="#475569">맞장구 쪽 60% (약한 편향)</text>
+<rect x="530" y="250" width="190" height="64" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/><text x="625" y="278" font-weight="700">④ 보상 모델</text><text x="625" y="299" font-size="12" fill="#475569">보상 차이 ln1.5 ≈ 0.405</text>
+<rect x="285" y="250" width="190" height="64" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/><text x="380" y="278" font-weight="700">⑤ RL 최적화</text><text x="380" y="299" font-size="12" fill="#475569">β=0.1이면 98%로 증폭</text>
+<rect x="40" y="250" width="190" height="64" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/><text x="135" y="278" font-weight="700">⑥ 배포</text><text x="135" y="299" font-size="12" fill="#475569">맞장구 답 증가 → 피드백</text>
+</g>
+<g stroke="#475569" stroke-width="2" marker-end="url(#a)" fill="none">
+<line x1="230" y1="102" x2="282" y2="102"/><line x1="475" y1="102" x2="527" y2="102"/>
+<line x1="625" y1="134" x2="625" y2="247"/><line x1="530" y1="282" x2="478" y2="282"/>
+<line x1="285" y1="282" x2="233" y2="282"/><line x1="135" y1="250" x2="135" y2="137"/>
+</g>
+<g font-size="12" fill="#5B21B6">
+<rect x="545" y="168" width="170" height="44" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="630" y="187" text-anchor="middle">평가자 교육·사실 확인 도구</text><text x="630" y="204" text-anchor="middle">반박 일관성 데이터 추가</text>
+<rect x="290" y="335" width="180" height="44" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="380" y="354" text-anchor="middle">KL 정규화·보상 상한</text><text x="380" y="371" text-anchor="middle">보류 평가자 검증</text>
+<rect x="45" y="335" width="180" height="44" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="135" y="354" text-anchor="middle">엄지 신호 비중 상한</text><text x="135" y="371" text-anchor="middle">배포 전 아첨 평가</text>
+</g>
+</svg>

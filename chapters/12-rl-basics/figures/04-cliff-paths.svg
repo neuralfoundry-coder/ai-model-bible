@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">절벽 걷기: Q-learning은 지름길, SARSA는 안전한 길</text>
+<g stroke="#64748B" stroke-width="1.5" fill="#FFFFFF">
+<rect x="80" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="130" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="180" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="230" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="280" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="330" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="380" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="430" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="480" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="530" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="580" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="630" y="60" width="50" height="50" fill="#FFFFFF"/>
+<rect x="80" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="130" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="180" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="230" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="280" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="330" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="380" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="430" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="480" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="530" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="580" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="630" y="110" width="50" height="50" fill="#FFFFFF"/>
+<rect x="80" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="130" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="180" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="230" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="280" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="330" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="380" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="430" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="480" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="530" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="580" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="630" y="160" width="50" height="50" fill="#FFFFFF"/>
+<rect x="80" y="210" width="50" height="50" fill="#FFFFFF"/>
+<rect x="130" y="210" width="50" height="50" fill="#FEE2E2"/>
+<rect x="180" y="210" width="50" height="50" fill="#FEE2E2"/>
+<rect x="230" y="210" width="50" height="50" fill="#FEE2E2"/>
+<rect x="280" y="210" width="50" height="50" fill="#FEE2E2"/>
+<rect x="330" y="210" width="50" height="50" fill="#FEE2E2"/>
+<rect x="380" y="210" width="50" height="50" fill="#FEE2E2"/>
+<rect x="430" y="210" width="50" height="50" fill="#FEE2E2"/>
+<rect x="480" y="210" width="50" height="50" fill="#FEE2E2"/>
+<rect x="530" y="210" width="50" height="50" fill="#FEE2E2"/>
+<rect x="580" y="210" width="50" height="50" fill="#FEE2E2"/>
+<rect x="630" y="210" width="50" height="50" fill="#FFFFFF"/>
+</g>
+<text x="380" y="241" text-anchor="middle" font-size="15" fill="#B91C1C">절벽 (보상 −100, 시작으로)</text>
+<text x="105" y="241" text-anchor="middle" font-size="14" font-weight="700">S</text>
+<text x="655" y="241" text-anchor="middle" font-size="14" font-weight="700">G</text>
+<polyline points="105,229 105,189 655,189 655,229" fill="none" stroke="#2563EB" stroke-width="4"/>
+<polyline points="113,229 113,85 647,85 647,229" fill="none" stroke="#7C3AED" stroke-width="4" stroke-dasharray="8 5"/>
+<g font-size="14" fill="#334155">
+<line x1="80" y1="290" x2="120" y2="290" stroke="#2563EB" stroke-width="4"/><text x="130" y="295">Q-learning 탐욕 경로: 13걸음, 절벽 바로 위로 (학습 중 평균 보상 −49.3)</text>
+<line x1="80" y1="320" x2="120" y2="320" stroke="#7C3AED" stroke-width="4" stroke-dasharray="8 5"/><text x="130" y="325">SARSA 탐욕 경로: 17걸음, 맨 윗줄로 우회 (학습 중 평균 보상 −25.3)</text>
+<text x="80" y="356" fill="#64748B" font-size="13">ε=0.1 탐험을 계속하는 동안: 절벽 옆에서는 무작위 한 걸음이 −100이 된다. 실측값은 code/rl_extensions.py 5개 시드 평균.</text>
+</g>
+</svg>

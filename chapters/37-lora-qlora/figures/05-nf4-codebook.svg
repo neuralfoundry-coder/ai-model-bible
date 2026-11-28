@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">NF4 코드북: 0 근처에 촘촘하고, 가장자리에 듬성듬성</text>
+<path d="M60,200 C200,200 280,70 380,70 C480,70 560,200 700,200" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="560" y="95" font-size="12" fill="#64748B">가중치 분포(정규분포)</text>
+<line x1="60" y1="200" x2="700" y2="200" stroke="#0F172A" stroke-width="2"/>
+<g fill="#2563EB">
+<circle cx="60" cy="200" r="5"/><circle cx="157.4" cy="200" r="5"/><circle cx="212.0" cy="200" r="5"/><circle cx="253.6" cy="200" r="5"/><circle cx="289.0" cy="200" r="5"/><circle cx="320.9" cy="200" r="5"/><circle cx="350.8" cy="200" r="5"/><circle cx="380" cy="200" r="6" fill="#DC2626"/><circle cx="405.5" cy="200" r="5"/><circle cx="431.5" cy="200" r="5"/><circle cx="458.8" cy="200" r="5"/><circle cx="488.1" cy="200" r="5"/><circle cx="521.0" cy="200" r="5"/><circle cx="560.0" cy="200" r="5"/><circle cx="611.4" cy="200" r="5"/><circle cx="700" cy="200" r="5"/>
+</g>
+<g font-size="13" text-anchor="middle"><text x="60" y="228">−1</text><text x="380" y="228" fill="#DC2626">0 (정확히 표현)</text><text x="700" y="228">+1</text></g>
+<g fill="#F59E0B">
+<line x1="60" y1="250" x2="700" y2="250" stroke="#F59E0B" stroke-width="2"/>
+<circle cx="60" cy="250" r="4"/><circle cx="102.7" cy="250" r="4"/><circle cx="145.3" cy="250" r="4"/><circle cx="188" cy="250" r="4"/><circle cx="230.7" cy="250" r="4"/><circle cx="273.3" cy="250" r="4"/><circle cx="316" cy="250" r="4"/><circle cx="358.7" cy="250" r="4"/><circle cx="401.3" cy="250" r="4"/><circle cx="444" cy="250" r="4"/><circle cx="486.7" cy="250" r="4"/><circle cx="529.3" cy="250" r="4"/><circle cx="572" cy="250" r="4"/><circle cx="614.7" cy="250" r="4"/><circle cx="657.3" cy="250" r="4"/><circle cx="700" cy="250" r="4"/>
+</g>
+<text x="380" y="280" text-anchor="middle" font-size="13"><tspan fill="#2563EB" font-weight="700">파랑</tspan>: NF4 16값(음수 7 · 0 · 양수 8)   <tspan fill="#F59E0B" font-weight="700">주황</tspan>: 균등 INT4 16값</text>
+</svg>

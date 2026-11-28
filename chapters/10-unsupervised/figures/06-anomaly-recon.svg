@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700">복원 오차로 이상 찾기: 정상만 보고 배운 '압축기'</text>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="80" width="130" height="70" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="95" y="112">입력 x</text><text x="95" y="134" fill="#64748B" font-size="12">64차원</text>
+<rect x="215" y="80" width="130" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="280" y="112">PCA 투영</text><text x="280" y="134" fill="#64748B" font-size="12">10차원 (정상으로 학습)</text>
+<rect x="400" y="80" width="130" height="70" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/><text x="465" y="112">복원 x̂</text><text x="465" y="134" fill="#64748B" font-size="12">64차원</text>
+<rect x="585" y="80" width="150" height="70" rx="10" fill="#fff" stroke="#F59E0B" stroke-width="2"/><text x="660" y="112">‖x − x̂‖²</text><text x="660" y="134" fill="#64748B" font-size="12">이상 점수</text>
+<g stroke="#64748B" stroke-width="2"><line x1="160" y1="115" x2="213" y2="115"/><line x1="345" y1="115" x2="398" y2="115"/><line x1="530" y1="115" x2="583" y2="115"/></g>
+<rect x="90" y="190" width="260" height="70" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+<text x="220" y="220">정상(숫자 0): 잘 복원됨</text><text x="220" y="243" fill="#10B981">오차 작음</text>
+<rect x="410" y="190" width="260" height="70" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<text x="540" y="220">처음 보는 모양(다른 숫자)</text><text x="540" y="243" fill="#DC2626">오차 큼 → 경보</text>
+</g>
+</svg>

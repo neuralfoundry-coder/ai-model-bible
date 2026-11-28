@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 270" font-family="Pretendard, sans-serif">
+<rect width="760" height="270" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">실무형 저비용 RLAIF 파이프라인</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#64748B"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<rect x="15" y="70" width="125" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="77" y="98" font-weight="700">원칙 문서</text><text x="77" y="118" fill="#64748B">우선순위·예시</text>
+<rect x="160" y="70" width="125" height="70" rx="10" fill="#FFF" stroke="#64748B" stroke-width="2"/><text x="222" y="98" font-weight="700">프롬프트 수집</text><text x="222" y="118" fill="#64748B">일반·경계·레드팀</text>
+<rect x="305" y="70" width="125" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="367" y="98" font-weight="700">정책이 답 2개</text><text x="367" y="118" fill="#64748B">온도 샘플링</text>
+<rect x="450" y="70" width="135" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="517" y="98" font-weight="700">AI 판정 ×2</text><text x="517" y="118" fill="#64748B">순서 교차·CoT</text>
+<rect x="605" y="70" width="140" height="70" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="675" y="98" font-weight="700">DPO / RM+PPO</text><text x="675" y="118" fill="#64748B">선호 학습</text>
+<rect x="450" y="175" width="135" height="64" rx="10" fill="#FFF" stroke="#DC2626" stroke-width="2"/><text x="517" y="200" font-weight="700">필터</text><text x="517" y="220" fill="#64748B">불일치·저확신 제거</text>
+<rect x="260" y="175" width="170" height="64" rx="10" fill="#FFF" stroke="#7C3AED" stroke-width="2"/><text x="345" y="200" font-weight="700">사람 표본 검수(≈5%)</text><text x="345" y="220" fill="#64748B">판정자-사람 일치율</text>
+<rect x="605" y="175" width="140" height="64" rx="10" fill="#FFF" stroke="#64748B" stroke-width="2"/><text x="675" y="200" font-weight="700">평가</text><text x="675" y="220" fill="#64748B">무해성·도움됨·과잉 거절</text>
+</g>
+<g stroke="#64748B" stroke-width="2" marker-end="url(#a)" fill="none">
+<line x1="140" y1="105" x2="156" y2="105"/><line x1="285" y1="105" x2="301" y2="105"/><line x1="430" y1="105" x2="446" y2="105"/>
+<line x1="517" y1="140" x2="517" y2="171"/><path d="M585 190 L595 190 L595 157 L620 157 L620 144"/>
+<line x1="450" y1="207" x2="434" y2="207"/><line x1="675" y1="140" x2="675" y2="171"/>
+<path d="M260 207 L77 207 L77 144"/>
+</g>
+<text x="160" y="258" font-size="12" fill="#64748B">검수 결과로 원칙·판정 프롬프트를 고친다</text>
+</svg>

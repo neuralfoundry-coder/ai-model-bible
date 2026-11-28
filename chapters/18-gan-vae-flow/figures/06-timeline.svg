@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">생성 모델 연대표 (2013–2023)</text>
+<line x1="40" y1="150" x2="730" y2="150" stroke="#64748B" stroke-width="2"/>
+<g font-size="12.5" text-anchor="middle">
+<circle cx="60" cy="150" r="6" fill="#2563EB"/><text x="60" y="175" font-weight="700">2013</text><text x="60" y="193">VAE</text>
+<circle cx="120" cy="150" r="6" fill="#DC2626"/><text x="120" y="130" font-weight="700">2014</text><text x="120" y="112">GAN</text><text x="120" y="96" fill="#047857">NICE</text>
+<circle cx="190" cy="150" r="6" fill="#DC2626"/><text x="190" y="175" font-weight="700">2015</text><text x="190" y="193">DCGAN</text><text x="190" y="209">확산(초기)</text>
+<circle cx="250" cy="150" r="6" fill="#047857"/><text x="250" y="130" font-weight="700">2016</text><text x="250" y="112">RealNVP</text><text x="250" y="96">f-GAN</text>
+<circle cx="320" cy="150" r="6" fill="#DC2626"/><text x="320" y="175" font-weight="700">2017</text><text x="320" y="193">WGAN</text><text x="320" y="209">VQ-VAE·β-VAE</text><text x="320" y="225">CycleGAN</text>
+<circle cx="390" cy="150" r="6" fill="#047857"/><text x="390" y="130" font-weight="700">2018</text><text x="390" y="112">Glow·Neural ODE</text><text x="390" y="96">StyleGAN·BigGAN</text>
+<circle cx="460" cy="150" r="6" fill="#64748B"/><text x="460" y="175" font-weight="700">2019–20</text><text x="460" y="193">StyleGAN2</text><text x="460" y="209">DDPM(2020)</text>
+<circle cx="540" cy="150" r="6" fill="#64748B"/><text x="540" y="130" font-weight="700">2021</text><text x="540" y="112">확산 &gt; GAN</text><text x="540" y="96">VQGAN</text>
+<circle cx="610" cy="150" r="6" fill="#64748B"/><text x="610" y="175" font-weight="700">2022</text><text x="610" y="193">잠재 확산</text><text x="610" y="209">(Stable Diffusion)</text>
+<circle cx="690" cy="150" r="6" fill="#047857"/><text x="690" y="130" font-weight="700">2023</text><text x="690" y="112">흐름 매칭</text><text x="690" y="96">적대적 증류</text>
+</g>
+<g font-size="12" text-anchor="start"><rect x="40" y="255" width="12" height="12" fill="#DC2626"/><text x="58" y="266">GAN 계열</text>
+<rect x="150" y="255" width="12" height="12" fill="#2563EB"/><text x="168" y="266">VAE 계열</text>
+<rect x="260" y="255" width="12" height="12" fill="#047857"/><text x="278" y="266">흐름 계열</text>
+<rect x="370" y="255" width="12" height="12" fill="#64748B"/><text x="388" y="266">확산·융합 (54장)</text></g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">조기 종료: 검증 손실이 바닥인 지점에서 멈춘다 (실행 결과)</text>
+<line x1="80" x2="700" y1="310.0" y2="310.0" stroke="#E2E8F0"/><text x="72" y="314.0" text-anchor="end" font-size="11" font-weight="400" fill="#64748B">0.0</text>
+<line x1="80" x2="700" y1="238.6" y2="238.6" stroke="#E2E8F0"/><text x="72" y="242.57142857142856" text-anchor="end" font-size="11" font-weight="400" fill="#64748B">0.2</text>
+<line x1="80" x2="700" y1="167.1" y2="167.1" stroke="#E2E8F0"/><text x="72" y="171.1428571428571" text-anchor="end" font-size="11" font-weight="400" fill="#64748B">0.4</text>
+<line x1="80" x2="700" y1="95.7" y2="95.7" stroke="#E2E8F0"/><text x="72" y="99.7142857142857" text-anchor="end" font-size="11" font-weight="400" fill="#64748B">0.6</text>
+<text x="80.0" y="328" text-anchor="middle" font-size="11" font-weight="400" fill="#64748B">1</text>
+<text x="275.2084966803942" y="328" text-anchor="middle" font-size="11" font-weight="400" fill="#64748B">10</text>
+<text x="470.4169933607884" y="328" text-anchor="middle" font-size="11" font-weight="400" fill="#64748B">100</text>
+<text x="665.6254900411826" y="328" text-anchor="middle" font-size="11" font-weight="400" fill="#64748B">1000</text>
+<text x="390" y="348" text-anchor="middle" font-size="12" font-weight="400" fill="#64748B">에폭 (로그 눈금)</text>
+<polyline points="80.0,65.3 275.2,197.8 352.9,302.9 411.7,309.8 470.4,309.9 529.2,310.0 606.9,310.0 700.0,310.0" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+<circle cx="80.0" cy="65.3" r="3.5" fill="#2563EB"/><circle cx="275.2" cy="197.8" r="3.5" fill="#2563EB"/><circle cx="352.9" cy="302.9" r="3.5" fill="#2563EB"/><circle cx="411.7" cy="309.8" r="3.5" fill="#2563EB"/><circle cx="470.4" cy="309.9" r="3.5" fill="#2563EB"/><circle cx="529.2" cy="310.0" r="3.5" fill="#2563EB"/><circle cx="606.9" cy="310.0" r="3.5" fill="#2563EB"/><circle cx="700.0" cy="310.0" r="3.5" fill="#2563EB"/><polyline points="80.0,72.6 275.2,144.9 352.9,182.1 411.7,147.2 470.4,131.1 529.2,123.0 606.9,107.8 700.0,82.6" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+<circle cx="80.0" cy="72.6" r="3.5" fill="#F59E0B"/><circle cx="275.2" cy="144.9" r="3.5" fill="#F59E0B"/><circle cx="352.9" cy="182.1" r="3.5" fill="#F59E0B"/><circle cx="411.7" cy="147.2" r="3.5" fill="#F59E0B"/><circle cx="470.4" cy="131.1" r="3.5" fill="#F59E0B"/><circle cx="529.2" cy="123.0" r="3.5" fill="#F59E0B"/><circle cx="606.9" cy="107.8" r="3.5" fill="#F59E0B"/><circle cx="700.0" cy="82.6" r="3.5" fill="#F59E0B"/><line x1="345.8" x2="345.8" y1="60" y2="310" stroke="#7C3AED" stroke-width="2" stroke-dasharray="5 4"/><text x="353.82084375684065" y="76" text-anchor="start" font-size="13" font-weight="600" fill="#7C3AED">최소 검증 손실: 23 에폭 (0.356)</text>
+<text x="353.82084375684065" y="94" text-anchor="start" font-size="12" font-weight="400" fill="#7C3AED">→ 여기서 멈추면 test loss 0.326</text>
+<text x="660" y="72.57142857142856" text-anchor="end" font-size="13" font-weight="600" fill="#F59E0B">검증 손실</text>
+<text x="660" y="302.0" text-anchor="end" font-size="13" font-weight="600" fill="#2563EB">훈련 손실 → 0</text>
+</svg>

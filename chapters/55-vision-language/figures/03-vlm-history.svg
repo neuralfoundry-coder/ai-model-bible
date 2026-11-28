@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">비전-언어 모델의 다섯 단계: 답의 자유도가 커졌다</text>
+<g font-size="13" text-anchor="middle">
+<rect x="15" y="70" width="135" height="150" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="82" y="94" font-weight="700">① 캡션 기계</text><text x="82" y="114" fill="#475569">2014–2016</text><text x="82" y="144">CNN + LSTM</text><text x="82" y="164">Show and Tell</text><text x="82" y="194" font-size="12" fill="#475569">출력: 캡션 한 줄</text>
+<rect x="163" y="70" width="135" height="150" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="230" y="94" font-weight="700">② 분류형 VQA</text><text x="230" y="114" fill="#475569">2015–2020</text><text x="230" y="144">VQA 데이터셋</text><text x="230" y="164">ViLBERT 등</text><text x="230" y="194" font-size="12" fill="#475569">출력: 답 후보 중 하나</text>
+<rect x="311" y="70" width="135" height="150" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="378" y="94" font-weight="700">③ 정렬된 표현</text><text x="378" y="114" fill="#475569">2021</text><text x="378" y="144">CLIP · ALIGN</text><text x="378" y="164">(53장)</text><text x="378" y="194" font-size="12" fill="#475569">출력: 유사도</text>
+<rect x="459" y="70" width="135" height="150" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="526" y="94" font-weight="700">④ LLM에 눈</text><text x="526" y="114" fill="#475569">2022–2023</text><text x="526" y="144">Flamingo · BLIP-2</text><text x="526" y="164">LLaVA · GPT-4V</text><text x="526" y="194" font-size="12" fill="#475569">출력: 자유 문장</text>
+<rect x="607" y="70" width="138" height="150" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="676" y="94" font-weight="700">⑤ 네이티브</text><text x="676" y="114" fill="#475569">2024–</text><text x="676" y="144">GPT-4o · Gemini</text><text x="676" y="164">Qwen-VL · Llama 4</text><text x="676" y="194" font-size="12" fill="#475569">출력: 문장·행동·도구</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#a)"><line x1="150" y1="145" x2="161" y2="145"/><line x1="298" y1="145" x2="309" y2="145"/><line x1="446" y1="145" x2="457" y2="145"/><line x1="594" y1="145" x2="605" y2="145"/></g>
+<rect x="15" y="250" width="730" height="36" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+<g>
+<rect x="20" y="255" width="140" height="26" rx="6" fill="#CBD5E1"/><rect x="165" y="255" width="140" height="26" rx="6" fill="#94A3B8"/><rect x="310" y="255" width="140" height="26" rx="6" fill="#FCD34D"/><rect x="455" y="255" width="140" height="26" rx="6" fill="#60A5FA"/><rect x="600" y="255" width="140" height="26" rx="6" fill="#A78BFA"/>
+</g>
+<text x="380" y="312" text-anchor="middle" font-size="13" fill="#475569">답의 자유도 ↑ → 쓸모 ↑, 동시에 평가 난이도와 환각 위험 ↑</text>
+</svg>

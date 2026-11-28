@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 370" font-family="Pretendard, sans-serif">
+<rect width="760" height="370" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="18" font-weight="700">연산 vs 데이터 이동 에너지 (45nm, pJ, 로그 눈금)</text>
+<line x1="200.0" y1="60" x2="200.0" y2="300" stroke="#E2E8F0"/>
+<text x="200.0" y="318" text-anchor="middle" font-size="12" fill="#64748B">0.01</text>
+<line x1="296.0" y1="60" x2="296.0" y2="300" stroke="#E2E8F0"/>
+<text x="296.0" y="318" text-anchor="middle" font-size="12" fill="#64748B">0.1</text>
+<line x1="392.0" y1="60" x2="392.0" y2="300" stroke="#E2E8F0"/>
+<text x="392.0" y="318" text-anchor="middle" font-size="12" fill="#64748B">1</text>
+<line x1="488.0" y1="60" x2="488.0" y2="300" stroke="#E2E8F0"/>
+<text x="488.0" y="318" text-anchor="middle" font-size="12" fill="#64748B">10</text>
+<line x1="584.0" y1="60" x2="584.0" y2="300" stroke="#E2E8F0"/>
+<text x="584.0" y="318" text-anchor="middle" font-size="12" fill="#64748B">100</text>
+<line x1="680.0" y1="60" x2="680.0" y2="300" stroke="#E2E8F0"/>
+<text x="680.0" y="318" text-anchor="middle" font-size="12" fill="#64748B">1000</text>
+<text x="190" y="90" text-anchor="end" font-size="14" fill="#334155">8비트 정수 덧셈</text>
+<rect x="200" y="74" width="45.8" height="26" rx="6" fill="#10B981"/>
+<text x="253.8" y="92" font-size="13" font-weight="700" fill="#334155">0.03</text>
+<text x="190" y="136" text-anchor="end" font-size="14" fill="#334155">32비트 FP 덧셈</text>
+<rect x="200" y="120" width="187.6" height="26" rx="6" fill="#10B981"/>
+<text x="395.6" y="138" font-size="13" font-weight="700" fill="#334155">0.9</text>
+<text x="190" y="182" text-anchor="end" font-size="14" fill="#334155">32비트 FP 곱셈</text>
+<rect x="200" y="166" width="246.5" height="26" rx="6" fill="#10B981"/>
+<text x="454.5" y="184" font-size="13" font-weight="700" fill="#334155">3.7</text>
+<text x="190" y="228" text-anchor="end" font-size="14" fill="#334155">32비트 SRAM 읽기</text>
+<rect x="200" y="212" width="259.1" height="26" rx="6" fill="#F59E0B"/>
+<text x="467.1" y="230" font-size="13" font-weight="700" fill="#334155">5</text>
+<text x="190" y="274" text-anchor="end" font-size="14" fill="#334155">32비트 DRAM 읽기</text>
+<rect x="200" y="258" width="461.4" height="26" rx="6" fill="#DC2626"/>
+<text x="669.4" y="276" font-size="13" font-weight="700" fill="#334155">640</text>
+<text x="380" y="358" text-anchor="middle" font-size="12" fill="#64748B">초록: 계산 · 주황: 온칩 메모리 · 빨강: 오프칩 메모리. 출처: Horowitz, ISSCC 2014</text></svg>

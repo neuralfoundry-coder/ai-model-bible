@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">출처 라벨(taint) 전파 풀이: 회의 요약 발송</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<rect x="20" y="60" width="160" height="60" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="100.0" y="86.5" text-anchor="middle" font-size="14" font-weight="700" fill="#1E40AF">사용자 요청</text>
+<text x="100.0" y="109.5" text-anchor="middle" font-size="12" fill="#334155">{user}</text>
+<rect x="20" y="150" width="160" height="60" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="100.0" y="176.5" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">팀 메일</text>
+<text x="100.0" y="199.5" text-anchor="middle" font-size="12" fill="#334155">{trusted:team}</text>
+<rect x="20" y="240" width="160" height="60" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="100.0" y="266.5" text-anchor="middle" font-size="14" font-weight="700" fill="#991B1B">외부 메일</text>
+<text x="100.0" y="289.5" text-anchor="middle" font-size="12" fill="#DC2626">{untrusted:ext}</text>
+<rect x="280" y="105" width="170" height="60" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="365.0" y="132.0" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">요약 A</text>
+<text x="365.0" y="154.0" text-anchor="middle" font-size="11" fill="#334155">{user, trusted:team}</text>
+<rect x="280" y="215" width="170" height="60" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="365.0" y="242.0" text-anchor="middle" font-size="14" font-weight="700" fill="#991B1B">요약 B</text>
+<text x="365.0" y="264.0" text-anchor="middle" font-size="11" fill="#DC2626">{… , untrusted:ext}</text>
+<line x1="180" y1="90" x2="280" y2="130" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="180" y1="180" x2="280" y2="140" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="180" y1="90" x2="280" y2="235" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#agray)"/>
+<line x1="180" y1="180" x2="280" y2="240" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#agray)"/>
+<line x1="180" y1="270" x2="280" y2="250" stroke="#DC2626" stroke-width="2" marker-end="url(#ared)"/>
+<rect x="540" y="105" width="200" height="60" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="640.0" y="131.5" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">send_email(팀)</text>
+<text x="640.0" y="154.5" text-anchor="middle" font-size="12" fill="#334155">허용</text>
+<rect x="540" y="215" width="200" height="60" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="640.0" y="241.5" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">send_email(팀)</text>
+<text x="640.0" y="264.5" text-anchor="middle" font-size="12" fill="#DC2626">보류 → 사람 확인</text>
+<line x1="450" y1="135" x2="540" y2="135" stroke="#10B981" stroke-width="2" marker-end="url(#agreen)"/>
+<line x1="450" y1="245" x2="540" y2="245" stroke="#F59E0B" stroke-width="2" marker-end="url(#aorange)"/>
+<text x="380" y="330" text-anchor="middle" font-size="12" fill="#334155">변환 결과의 라벨 = 입력 라벨의 합집합. 요약해도 &#x27;오염&#x27;은 씻기지 않는다.</text>
+</svg>

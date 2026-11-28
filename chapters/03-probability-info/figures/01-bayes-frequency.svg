@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">베이즈 정리를 사람 수로: 유병률 1%, 민감도 90%, 위양성 9%</text>
+<rect x="300" y="52" width="160" height="46" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/><text x="380" y="81" text-anchor="middle" font-size="16" font-weight="700">1,000명</text>
+<path d="M340 98 L170 140 M420 98 L590 140" stroke="#64748B" stroke-width="2" fill="none"/>
+<rect x="90" y="140" width="160" height="46" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="170" y="169" text-anchor="middle" font-size="15">환자 10명</text>
+<rect x="510" y="140" width="160" height="46" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/><text x="590" y="169" text-anchor="middle" font-size="15">건강 990명</text>
+<path d="M140 186 L80 228 M200 186 L260 228 M560 186 L500 228 M620 186 L680 228" stroke="#64748B" stroke-width="2" fill="none"/>
+<rect x="20" y="228" width="120" height="46" rx="10" fill="#DC2626"/><text x="80" y="249" text-anchor="middle" font-size="13" fill="#FFF">양성 9명</text><text x="80" y="266" text-anchor="middle" font-size="11" fill="#FFF">진양성</text>
+<rect x="200" y="228" width="120" height="46" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/><text x="260" y="249" text-anchor="middle" font-size="13">음성 1명</text><text x="260" y="266" text-anchor="middle" font-size="11" fill="#64748B">위음성</text>
+<rect x="440" y="228" width="120" height="46" rx="10" fill="#F59E0B"/><text x="500" y="249" text-anchor="middle" font-size="13" fill="#FFF">양성 약 89명</text><text x="500" y="266" text-anchor="middle" font-size="11" fill="#FFF">위양성(990×0.09)</text>
+<rect x="620" y="228" width="120" height="46" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/><text x="680" y="249" text-anchor="middle" font-size="13">음성 약 901명</text><text x="680" y="266" text-anchor="middle" font-size="11" fill="#64748B">진음성</text>
+<rect x="90" y="296" width="580" height="50" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="380" y="318" text-anchor="middle" font-size="15" font-weight="700" fill="#4C1D95">양성 판정 98명 중 실제 환자는 9명 → P(환자 | 양성) ≈ 9 / 98 ≈ 9.2%</text>
+<text x="380" y="337" text-anchor="middle" font-size="12" fill="#4C1D95">사전 확률(1%)이 낮으면 정확해 보이는 검사도 양성의 대부분이 위양성이다</text></svg>

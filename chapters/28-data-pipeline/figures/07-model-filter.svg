@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380.0" y="32.0" font-size="19" font-weight="700" text-anchor="middle" fill="#0F172A">모델 기반 품질 필터: 큰 모델의 판단을 작은 분류기로 증류한다</text>
+<rect x="20.0" y="80.0" width="160.0" height="90.0" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="100.0" y="120.5" font-size="14" font-weight="700" text-anchor="middle" fill="#0F172A">웹 문서 표본</text>
+<text x="100.0" y="139.3" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">약 46만 개</text>
+<rect x="210.0" y="80.0" width="160.0" height="90.0" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="290.0" y="112.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0F172A">큰 LLM 채점</text>
+<text x="290.0" y="129.6" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">교육적 가치 0~5점</text>
+<text x="290.0" y="147.1" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">(Llama-3-70B-Inst.)</text>
+<rect x="400.0" y="80.0" width="160.0" height="90.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="480.0" y="120.5" font-size="14" font-weight="700" text-anchor="middle" fill="#0F172A">작은 분류기 학습</text>
+<text x="480.0" y="139.3" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">임베딩 + 회귀 헤드</text>
+<rect x="590.0" y="80.0" width="150.0" height="90.0" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="665.0" y="112.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0F172A">전체 15T 토큰 채점</text>
+<text x="665.0" y="129.6" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">3점 이상만 남김</text>
+<text x="665.0" y="147.1" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">→ 1.3T 토큰</text>
+<line x1="180.0" y1="125.0" x2="208.0" y2="125.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="370.0" y1="125.0" x2="398.0" y2="125.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="560.0" y1="125.0" x2="588.0" y2="125.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="20.0" y="205.0" width="720.0" height="60.0" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+<text x="380.0" y="239.9" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">비싼 판단은 수십만 문서에만, 싼 분류기는 수십억 문서에 — 대신 분류기의 &#x27;취향&#x27;이 데이터 전체의 취향이 된다</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380.0" y="32.0" font-size="19" font-weight="700" text-anchor="middle" fill="#0F172A">BPE·WordPiece는 키워 가고, Unigram은 깎아 낸다</text>
+<rect x="30.0" y="70.0" width="330.0" height="220.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="195.0" y="98.0" font-size="15" font-weight="700" text-anchor="middle" fill="#0F172A">BPE / WordPiece: 작게 → 크게</text>
+<rect x="130.0" y="120.0" width="130.0" height="28.0" rx="6" fill="#DBEAFE" stroke="#2563EB"/>
+<text x="195.0" y="139.0" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">바이트·문자 256개</text>
+<rect x="110.0" y="160.0" width="170.0" height="28.0" rx="6" fill="#DBEAFE" stroke="#2563EB"/>
+<text x="195.0" y="179.0" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">+ 병합 규칙</text>
+<rect x="85.0" y="200.0" width="220.0" height="28.0" rx="6" fill="#DBEAFE" stroke="#2563EB"/>
+<text x="195.0" y="219.0" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">+ 병합 규칙 …</text>
+<rect x="55.0" y="240.0" width="280.0" height="28.0" rx="6" fill="#DBEAFE" stroke="#2563EB"/>
+<text x="195.0" y="259.0" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">목표 어휘 V</text>
+<rect x="400.0" y="70.0" width="330.0" height="220.0" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="565.0" y="98.0" font-size="15" font-weight="700" text-anchor="middle" fill="#0F172A">Unigram: 크게 → 작게</text>
+<rect x="425.0" y="120.0" width="280.0" height="28.0" rx="6" fill="#FEF3C7" stroke="#F59E0B"/>
+<text x="565.0" y="139.0" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">큰 후보 어휘 (수십만)</text>
+<rect x="455.0" y="160.0" width="220.0" height="28.0" rx="6" fill="#FEF3C7" stroke="#F59E0B"/>
+<text x="565.0" y="179.0" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">− 가능도 손실 작은 토큰</text>
+<rect x="480.0" y="200.0" width="170.0" height="28.0" rx="6" fill="#FEF3C7" stroke="#F59E0B"/>
+<text x="565.0" y="219.0" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">− 반복 제거</text>
+<rect x="500.0" y="240.0" width="130.0" height="28.0" rx="6" fill="#FEF3C7" stroke="#F59E0B"/>
+<text x="565.0" y="259.0" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">목표 어휘 V</text>
+<text x="380.0" y="318.0" font-size="12" font-weight="400" text-anchor="middle" fill="#64748B">BPE 기준: 쌍 빈도 · WordPiece 기준: f(ab) / (f(a)·f(b)) · Unigram 기준: 제거 시 말뭉치 로그 가능도 감소량</text>
+</svg>

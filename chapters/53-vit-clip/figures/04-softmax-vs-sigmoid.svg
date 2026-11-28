@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">같은 유사도 행렬, 두 가지 손실</text>
+<g font-size="13" text-anchor="middle">
+<text x="190" y="66" font-weight="700" fill="#2563EB">소프트맥스(CLIP): 행 안에서 1등이면 된다</text>
+<text x="570" y="66" font-weight="700" fill="#7C3AED">시그모이드(SigLIP): 칸마다 문턱을 넘는가</text>
+</g>
+<g font-size="14" text-anchor="middle">
+<g transform="translate(100,90)">
+<rect x="0" y="0" width="60" height="50" fill="#BFDBFE" stroke="#2563EB" stroke-width="2"/><text x="30" y="31">0.30</text>
+<rect x="60" y="0" width="60" height="50" fill="#F1F5F9" stroke="#94A3B8"/><text x="90" y="31">0.20</text>
+<rect x="120" y="0" width="60" height="50" fill="#F1F5F9" stroke="#94A3B8"/><text x="150" y="31">0.10</text>
+<rect x="0" y="50" width="60" height="50" fill="#F1F5F9" stroke="#94A3B8"/><text x="30" y="81">0.15</text>
+<rect x="60" y="50" width="60" height="50" fill="#BFDBFE" stroke="#2563EB" stroke-width="2"/><text x="90" y="81">0.28</text>
+<rect x="120" y="50" width="60" height="50" fill="#F1F5F9" stroke="#94A3B8"/><text x="150" y="81">0.12</text>
+<rect x="0" y="100" width="60" height="50" fill="#F1F5F9" stroke="#94A3B8"/><text x="30" y="131">0.05</text>
+<rect x="60" y="100" width="60" height="50" fill="#FEF3C7" stroke="#F59E0B"/><text x="90" y="131">0.22</text>
+<rect x="120" y="100" width="60" height="50" fill="#BFDBFE" stroke="#2563EB" stroke-width="2"/><text x="150" y="131">0.25</text>
+<rect x="-6" y="-6" width="192" height="62" rx="10" fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="6 4"/>
+</g>
+<g transform="translate(480,90)">
+<rect x="0" y="0" width="60" height="50" fill="#BFDBFE" stroke="#7C3AED" stroke-width="2"/><text x="30" y="31">0.30</text>
+<rect x="60" y="0" width="60" height="50" fill="#FEE2E2" stroke="#DC2626"/><text x="90" y="31">0.20</text>
+<rect x="120" y="0" width="60" height="50" fill="#F1F5F9" stroke="#94A3B8"/><text x="150" y="31">0.10</text>
+<rect x="0" y="50" width="60" height="50" fill="#F1F5F9" stroke="#94A3B8"/><text x="30" y="81">0.15</text>
+<rect x="60" y="50" width="60" height="50" fill="#BFDBFE" stroke="#7C3AED" stroke-width="2"/><text x="90" y="81">0.28</text>
+<rect x="120" y="50" width="60" height="50" fill="#F1F5F9" stroke="#94A3B8"/><text x="150" y="81">0.12</text>
+<rect x="0" y="100" width="60" height="50" fill="#F1F5F9" stroke="#94A3B8"/><text x="30" y="131">0.05</text>
+<rect x="60" y="100" width="60" height="50" fill="#FEE2E2" stroke="#DC2626"/><text x="90" y="131">0.22</text>
+<rect x="120" y="100" width="60" height="50" fill="#BFDBFE" stroke="#7C3AED" stroke-width="2"/><text x="150" y="131">0.25</text>
+</g>
+</g>
+<g font-size="13" fill="#334155">
+<text x="40" y="275">· 점선 행: 0.30이 0.20·0.10보다 크기만 하면 손실이 작다</text>
+<text x="40" y="297">· 배율 10 → 정답 확률 0.665, 배율 100 → 1.00</text>
+<text x="40" y="319">· 두 방향(행·열)을 평균, 배치 전체 정규화 필요</text>
+<text x="420" y="275">· 문턱 t·S+b &gt; 0 이면 "짝"으로 판정</text>
+<text x="420" y="297" fill="#B91C1C">· t=100, b=−10: 빨간 칸(0.20, 0.22)도 문턱 초과</text>
+<text x="420" y="319">· 칸마다 독립 → 장치 간 통신이 적다</text>
+</g>
+</svg>

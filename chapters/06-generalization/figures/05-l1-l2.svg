@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Pretendard, sans-serif">
+<rect width="760" height="470" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">L1은 꼭짓점에서, L2는 둥근 경계에서 만난다 (개념도)</text>
+<line x1="50" x2="350" y1="280" y2="280" stroke="#64748B"/><line x1="200" x2="200" y1="400" y2="80" stroke="#64748B"/><text x="350" y="298" text-anchor="end" font-size="12" font-weight="400" fill="#64748B">w₁</text>
+<text x="190" y="92" text-anchor="end" font-size="12" font-weight="400" fill="#64748B">w₂</text>
+<circle cx="200" cy="280" r="80" fill="#7C3AED" fill-opacity="0.15" stroke="#7C3AED" stroke-width="2"/><circle cx="240" cy="140" r="21.9" fill="none" stroke="#F59E0B" stroke-width="2"/><circle cx="240" cy="140" r="43.7" fill="none" stroke="#F59E0B" stroke-width="2"/><circle cx="240" cy="140" r="65.6" fill="none" stroke="#F59E0B" stroke-width="2"/><circle cx="240" cy="140" r="4" fill="#F59E0B"/><text x="311.6021977856104" y="144" text-anchor="start" font-size="12" font-weight="400" fill="#B45309">최소제곱 해</text>
+<circle cx="222.0" cy="203.1" r="6" fill="#DC2626"/><text x="200" y="425" text-anchor="middle" font-size="14" font-weight="600" fill="#0F172A">L2: 원 → 두 좌표 모두 0이 아님</text>
+<line x1="410" x2="710" y1="280" y2="280" stroke="#64748B"/><line x1="560" x2="560" y1="400" y2="80" stroke="#64748B"/><text x="710" y="298" text-anchor="end" font-size="12" font-weight="400" fill="#64748B">w₁</text>
+<text x="550" y="92" text-anchor="end" font-size="12" font-weight="400" fill="#64748B">w₂</text>
+<polygon points="560,200 640,280 560,360 480,280" fill="#7C3AED" fill-opacity="0.15" stroke="#7C3AED" stroke-width="2" stroke-linejoin="round"/><circle cx="600" cy="140" r="24.0" fill="none" stroke="#F59E0B" stroke-width="2"/><circle cx="600" cy="140" r="48.1" fill="none" stroke="#F59E0B" stroke-width="2"/><circle cx="600" cy="140" r="72.1" fill="none" stroke="#F59E0B" stroke-width="2"/><circle cx="600" cy="140" r="4" fill="#F59E0B"/><text x="678.1110255092798" y="144" text-anchor="start" font-size="12" font-weight="400" fill="#B45309">최소제곱 해</text>
+<circle cx="560.0" cy="200.0" r="6" fill="#DC2626"/><text x="560" y="425" text-anchor="middle" font-size="14" font-weight="600" fill="#0F172A">L1: 마름모 → 꼭짓점에서 w₁ = 0</text>
+<text x="380" y="455" text-anchor="middle" font-size="12" font-weight="400" fill="#64748B">손실 등고선(주황)이 제약 영역(보라)에 처음 닿는 점(빨강)이 정규화된 해</text>
+</svg>

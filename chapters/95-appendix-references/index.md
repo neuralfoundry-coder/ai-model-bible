@@ -457,7 +457,7 @@
 - [LG 2024b] LG AI Research. EXAONE 3.5: Series of Large Language Models for Real-world Use Cases. arXiv:2412.04862, 2024.
 - [LG 2025] LG AI Research. EXAONE Deep: Reasoning Enhanced Language Models. arXiv:2503.12524, 2025.
 - [LG 2025b] LG AI Research. EXAONE 4.0: Unified Large Language Models Integrating Non-reasoning and Reasoning Modes. arXiv:2507.11407, 2025.
-- [Kakao 2025] Kakao Corp. Kanana: Compute-efficient Bilingual Language Models. arXiv:2502.18934, 2025.
+- [Kakao 2025] Kanana LLM Team (Kakao). Kanana: Compute-efficient Bilingual Language Models. arXiv:2502.18934, 2025.
 - [Kim 2023] Kim, D. 외. SOLAR 10.7B: Scaling Large Language Models with Simple yet Effective Depth Up-Scaling. NAACL 2024 Industry.
 
 ## E.9 오픈소스·멀티모달·생성 모델 (51~58장)
@@ -698,7 +698,7 @@
 - [Russell 2019] Russell, S. *Human Compatible: Artificial Intelligence and the Problem of Control.* Viking, 2019.
 - [Bubeck 2023] Bubeck, S. 외. Sparks of Artificial General Intelligence: Early Experiments with GPT-4. arXiv:2303.12712, 2023.
 - [Morris 2023] Morris, M. R. 외. Levels of AGI for Operationalizing Progress on the Path to AGI. ICML 2024.
-- [Mitchell 2021] Mitchell, M. Why AI is Harder Than We Think. arXiv:2104.12803, 2021.
+- [Mitchell 2021] Mitchell, M. Why AI is Harder Than We Think. arXiv:2104.12871, 2021.
 - [LeCun 2022] LeCun, Y. A Path Towards Autonomous Machine Intelligence. OpenReview, 2022.
 - [Bengio 2024] Bengio, Y. 외. Managing Extreme AI Risks amid Rapid Progress. *Science* 384, 2024.
 - [Eloundou 2023] Eloundou, T. 외. GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models. *Science* 384, 2024.

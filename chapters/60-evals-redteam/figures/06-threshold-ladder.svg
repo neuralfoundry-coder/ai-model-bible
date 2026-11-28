@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">역량 기준선과 안전장치의 사다리 (공통 구조)</text>
+<text x="150" y="68" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">평가로 측정한 역량</text>
+<text x="545" y="68" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">요구되는 안전장치</text>
+<g font-size="13">
+<rect x="40" y="290" width="220" height="56" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/><text x="150" y="323" text-anchor="middle">기준선 아래</text>
+<rect x="40" y="215" width="220" height="56" rx="10" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/><text x="150" y="240" text-anchor="middle">조기 경보 수준</text><text x="150" y="258" text-anchor="middle" font-size="11" fill="#475569">더 깊은 평가 착수</text>
+<rect x="40" y="140" width="220" height="56" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/><text x="150" y="165" text-anchor="middle">기준선 1 초과(또는 배제 불가)</text><text x="150" y="183" text-anchor="middle" font-size="11" fill="#475569">예: 의미 있는 위해 역량 향상</text>
+<rect x="40" y="85" width="220" height="40" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="150" y="110" text-anchor="middle">기준선 2 초과</text>
+<rect x="330" y="290" width="400" height="56" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="530" y="323" text-anchor="middle">표준 안전장치 + 정기 재평가</text>
+<rect x="330" y="215" width="400" height="56" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="530" y="248" text-anchor="middle">평가 주기 단축, 능력 끌어내기 강화</text>
+<rect x="330" y="140" width="400" height="56" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="530" y="165" text-anchor="middle">강화된 배포 안전장치(분류기·접근 제한·모니터링)</text><text x="530" y="183" text-anchor="middle">+ 가중치 보안 상향</text>
+<rect x="330" y="85" width="400" height="40" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="530" y="110" text-anchor="middle">더 높은 수준의 보안·통제, 외부 검토</text>
+</g>
+<g stroke="#475569" stroke-width="2"><line x1="260" y1="318" x2="328" y2="318"/><line x1="260" y1="243" x2="328" y2="243"/><line x1="260" y1="168" x2="328" y2="168"/><line x1="260" y1="105" x2="328" y2="105"/></g>
+<rect x="330" y="358" width="400" height="32" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<text x="530" y="379" text-anchor="middle" font-size="13" fill="#B91C1C">안전장치를 갖출 수 없으면 → 개발·배포 중단</text>
+<text x="150" y="380" text-anchor="middle" font-size="11" fill="#64748B">단계 이름·개수는 회사마다 다름</text>
+</svg>

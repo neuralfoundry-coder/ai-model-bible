@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="440" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Kimi K2 · GLM-4.5 · MiniMax-M1 학습 레시피 비교</text>
+<text x="16" y="86" font-size="13" font-weight="700" fill="#334155">Kimi K2 (1T/32B, 384 전문가 중 8개)</text>
+<rect x="16.0" y="96" width="171.5" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="101.8" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">MuonClip 사전학습</text>
+<text x="101.8" y="137" text-anchor="middle" font-size="10.5" fill="#334155">15.5T, WSD 스케줄</text>
+<text x="101.8" y="151" text-anchor="middle" font-size="10.5" fill="#334155">손실 스파이크 0</text>
+<line x1="188.5" y1="132" x2="200.5" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="96" width="171.5" height="72" rx="10" fill="#CFFAFE" stroke="#0891B2" stroke-width="2"/>
+<text x="287.2" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">어닐링·장문맥</text>
+<text x="287.2" y="137" text-anchor="middle" font-size="10.5" fill="#334155">400B@4K + 60B@32K</text>
+<text x="287.2" y="151" text-anchor="middle" font-size="10.5" fill="#334155">YaRN으로 128K</text>
+<line x1="374.0" y1="132" x2="386.0" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="96" width="171.5" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="472.8" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">에이전트 SFT</text>
+<text x="472.8" y="137" text-anchor="middle" font-size="10.5" fill="#334155">2만+ 합성 도구</text>
+<text x="472.8" y="151" text-anchor="middle" font-size="10.5" fill="#334155">궤적 합성</text>
+<line x1="559.5" y1="132" x2="571.5" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="96" width="171.5" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="658.2" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RL</text>
+<text x="658.2" y="137" text-anchor="middle" font-size="10.5" fill="#334155">검증 보상 +</text>
+<text x="658.2" y="151" text-anchor="middle" font-size="10.5" fill="#334155">자기 비평 루브릭</text>
+<text x="16" y="196" font-size="13" font-weight="700" fill="#334155">GLM-4.5 (355B/32B)</text>
+<rect x="16.0" y="206" width="171.5" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="101.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">사전학습</text>
+<text x="101.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">일반 15T → 코드·추론 7T</text>
+<text x="101.8" y="261" text-anchor="middle" font-size="10.5" fill="#334155">길이 4K</text>
+<line x1="188.5" y1="242" x2="200.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="206" width="171.5" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="287.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">미드트레이닝</text>
+<text x="287.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">저장소 코드 500B·추론 500B</text>
+<text x="287.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">장문맥·에이전트 100B</text>
+<line x1="374.0" y1="242" x2="386.0" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="206" width="171.5" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="472.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">전문가 학습</text>
+<text x="472.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">추론·에이전트·일반</text>
+<text x="472.8" y="261" text-anchor="middle" font-size="10.5" fill="#334155">각각 SFT+RL</text>
+<line x1="559.5" y1="242" x2="571.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="206" width="171.5" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="658.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">통합 자기 증류</text>
+<text x="658.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">하이브리드</text>
+<text x="658.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">사고/즉답</text>
+<text x="16" y="306" font-size="13" font-weight="700" fill="#334155">MiniMax-M1 (456B/45.9B)</text>
+<rect x="16.0" y="316" width="171.5" height="72" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="101.8" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Text-01 기반</text>
+<text x="101.8" y="357" text-anchor="middle" font-size="10.5" fill="#334155">번개 어텐션 7 :</text>
+<text x="101.8" y="371" text-anchor="middle" font-size="10.5" fill="#334155">소프트맥스 1</text>
+<line x1="188.5" y1="352" x2="200.5" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="316" width="171.5" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="287.2" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">계속 사전학습</text>
+<text x="287.2" y="357" text-anchor="middle" font-size="10.5" fill="#334155">7.5T 토큰</text>
+<text x="287.2" y="371" text-anchor="middle" font-size="10.5" fill="#334155">추론 중심</text>
+<line x1="374.0" y1="352" x2="386.0" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="316" width="171.5" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="472.8" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">긴 CoT SFT</text>
+<text x="472.8" y="357" text-anchor="middle" font-size="10.5" fill="#334155">콜드스타트</text>
+<line x1="559.5" y1="352" x2="571.5" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="316" width="171.5" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="658.2" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">CISPO RL</text>
+<text x="658.2" y="357" text-anchor="middle" font-size="10.5" fill="#334155">H800 512개·3주</text>
+<text x="658.2" y="371" text-anchor="middle" font-size="10.5" fill="#334155">약 53.47만 달러</text>
+<text x="380" y="426" text-anchor="middle" font-size="11" fill="#64748B">출처: arXiv:2507.20534, 2508.06471, 2506.13585</text>
+</svg>

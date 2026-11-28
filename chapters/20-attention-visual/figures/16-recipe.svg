@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">어텐션 요리 레시피: 다섯 단계 한 장 요약</text>
+<g font-size="15" text-anchor="middle">
+<rect x="20" y="80" width="130" height="110" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="85" y="108" font-weight="700">① 재료 손질</text><text x="85" y="134" font-size="13">Q·K·V 만들기</text><text x="85" y="156" font-size="13">(카드 인쇄)</text>
+<rect x="168" y="80" width="130" height="110" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="233" y="108" font-weight="700">② 궁합 보기</text><text x="233" y="134" font-size="13">Q·K 내적</text><text x="233" y="156" font-size="13">(점수표)</text>
+<rect x="316" y="80" width="130" height="110" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="381" y="108" font-weight="700">③ 불 조절</text><text x="381" y="134" font-size="13">÷√d_k, 마스크</text><text x="381" y="156" font-size="13">(온도·좌석표)</text>
+<rect x="464" y="80" width="130" height="110" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="529" y="108" font-weight="700">④ 비율 정하기</text><text x="529" y="134" font-size="13">소프트맥스</text><text x="529" y="156" font-size="13">(피자 나누기)</text>
+<rect x="612" y="80" width="130" height="110" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="677" y="108" font-weight="700">⑤ 섞기</text><text x="677" y="134" font-size="13">가중합 × V</text><text x="677" y="156" font-size="13">(선물 모으기)</text>
+</g>
+<g stroke="#475569" stroke-width="2"><path d="M150 135 L166 135" marker-end="url(#a)"/><path d="M298 135 L314 135" marker-end="url(#a)"/><path d="M446 135 L462 135" marker-end="url(#a)"/><path d="M594 135 L610 135" marker-end="url(#a)"/></g>
+<text x="380" y="235" text-anchor="middle" font-size="15" fill="#334155">이 다섯 단계를 헤드마다(멀티헤드), 층마다(블록 쌓기) 반복한다.</text>
+<text x="380" y="262" text-anchor="middle" font-size="14" fill="#64748B">손질 도구(W_Q, W_K, W_V, W_O)만 학습으로 바뀌고, 레시피 자체는 바뀌지 않는다.</text>
+</svg>

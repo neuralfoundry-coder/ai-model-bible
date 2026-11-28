@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">칵테일 파티 효과: 시끄러운 방에서도 내 이름은 들린다</text>
+<g font-size="15" fill="#334155">
+<rect x="40" y="70" width="180" height="44" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="130" y="97" text-anchor="middle">"어제 축구 봤어?"</text>
+<rect x="40" y="134" width="180" height="44" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="130" y="161" text-anchor="middle">"케이크 맛있다"</text>
+<rect x="40" y="198" width="180" height="44" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="3"/><text x="130" y="225" text-anchor="middle" font-weight="700" fill="#1D4ED8">"민지야, 이리 와!"</text>
+<rect x="40" y="262" width="180" height="44" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="130" y="289" text-anchor="middle">(음악 소리)</text>
+</g>
+<path d="M222 92 L470 170" stroke="#94A3B8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M222 156 L470 178" stroke="#94A3B8" stroke-width="2" marker-end="url(#a)"/>
+<path d="M222 220 L470 190" stroke="#2563EB" stroke-width="9" marker-end="url(#a)"/>
+<path d="M222 284 L470 200" stroke="#94A3B8" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="540" cy="185" r="58" fill="#fff" stroke="#2563EB" stroke-width="3"/>
+<text x="540" y="180" text-anchor="middle" font-size="17" font-weight="700">민지의 귀</text>
+<text x="540" y="204" text-anchor="middle" font-size="14" fill="#64748B">= 어텐션</text>
+<g font-size="14" fill="#334155">
+<text x="300" y="112">0.05</text><text x="300" y="158">0.05</text><text x="300" y="232" fill="#1D4ED8" font-weight="700">0.85</text><text x="300" y="262">0.05</text>
+</g>
+<text x="380" y="338" text-anchor="middle" font-size="15" fill="#475569">모든 소리가 귀에 들어오지만, 관련 있는 소리에 비중을 몰아준다. 비중의 합은 1이다.</text>
+</svg>

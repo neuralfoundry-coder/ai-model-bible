@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">샌드박스 밖에서 비밀을 쥐는 구조: 출구 프록시 + 자격 증명 브로커</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<rect x="20" y="55" width="300" height="250" rx="12" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="170" y="77" text-anchor="middle" font-size="12" fill="#10B981" font-weight="700">샌드박스 (비밀 없음)</text>
+<rect x="40" y="95" width="260" height="60" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="170.0" y="122.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E40AF">에이전트 프로세스</text>
+<text x="170.0" y="144.0" text-anchor="middle" font-size="11" fill="#334155">코드 실행·도구 호출</text>
+<rect x="40" y="190" width="260" height="90" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="170.0" y="224.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">파일 시스템</text>
+<text x="170.0" y="246.0" text-anchor="middle" font-size="11" fill="#334155">작업 디렉터리만 쓰기</text>
+<text x="170.0" y="262.0" text-anchor="middle" font-size="11" fill="#DC2626">~/.ssh, 클라우드 키 없음</text>
+<rect x="370" y="80" width="170" height="80" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="455.0" y="109.0" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">출구 프록시</text>
+<text x="455.0" y="131.0" text-anchor="middle" font-size="11" fill="#334155">허용 도메인만</text>
+<text x="455.0" y="147.0" text-anchor="middle" font-size="11" fill="#334155">요청 기록</text>
+<rect x="370" y="200" width="170" height="80" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="455.0" y="229.0" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">자격 증명 브로커</text>
+<text x="455.0" y="251.0" text-anchor="middle" font-size="11" fill="#334155">토큰 보관</text>
+<text x="455.0" y="267.0" text-anchor="middle" font-size="11" fill="#334155">요청마다 서명·대행</text>
+<rect x="590" y="80" width="150" height="80" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="665.0" y="109.0" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">허용된 외부</text>
+<text x="665.0" y="131.0" text-anchor="middle" font-size="11" fill="#334155">패키지 미러</text>
+<text x="665.0" y="147.0" text-anchor="middle" font-size="11" fill="#334155">문서 사이트</text>
+<rect x="590" y="200" width="150" height="80" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="665.0" y="229.0" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">사내 API</text>
+<text x="665.0" y="251.0" text-anchor="middle" font-size="11" fill="#334155">범위 제한</text>
+<text x="665.0" y="267.0" text-anchor="middle" font-size="11" fill="#334155">짧은 수명 토큰</text>
+<line x1="300" y1="120" x2="370" y2="120" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="540" y1="120" x2="590" y2="120" stroke="#10B981" stroke-width="2" marker-end="url(#agreen)"/>
+<line x1="300" y1="140" x2="370" y2="230" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="540" y1="240" x2="590" y2="240" stroke="#10B981" stroke-width="2" marker-end="url(#agreen)"/>
+<rect x="370" y="300" width="370" height="40" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="555.0" y="321.5" text-anchor="middle" font-size="12" fill="#DC2626">그 밖의 도메인 → 차단·경보</text>
+<path d="M 540 145 L 565 145 L 565 298" fill="none" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ared)"/>
+</svg>

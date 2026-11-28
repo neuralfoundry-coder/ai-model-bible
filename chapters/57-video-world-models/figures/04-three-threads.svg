@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">세 갈래가 '행동 조건부 예측'으로 모인다</text>
+<g font-size="12" fill="#475569" text-anchor="middle"><text x="110" y="60">~2019</text><text x="300" y="60">2020–2022</text><text x="480" y="60">2023–2024</text><text x="660" y="60">2025–</text></g>
+<g font-size="13" text-anchor="middle">
+<rect x="30" y="75" width="160" height="56" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="110" y="98">MPC · World Models</text><text x="110" y="118" font-size="11" fill="#475569">제어·강화학습</text>
+<rect x="220" y="75" width="160" height="56" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="300" y="98">MuZero · Dreamer</text><text x="300" y="118" font-size="11" fill="#475569">배운 모델로 계획</text>
+<rect x="30" y="160" width="160" height="56" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="110" y="183">GAN·VAE 영상</text><text x="110" y="203" font-size="11" fill="#475569">짧고 흐릿함</text>
+<rect x="220" y="160" width="160" height="56" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="300" y="183">Imagen Video 등</text><text x="300" y="203" font-size="11" fill="#475569">확산 영상 생성</text>
+<rect x="400" y="160" width="160" height="56" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="480" y="183">Sora · Genie</text><text x="480" y="203" font-size="11" fill="#475569">시공간 DiT, 잠재 행동</text>
+<rect x="30" y="245" width="160" height="56" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="110" y="268">팔 농장 실험</text><text x="110" y="288" font-size="11" fill="#475569">대규모 집기 학습</text>
+<rect x="220" y="245" width="160" height="56" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="300" y="268">RT-1</text><text x="300" y="288" font-size="11" fill="#475569">시연 13만 건</text>
+<rect x="400" y="245" width="160" height="56" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="480" y="268">RT-2 · OXE · π0</text><text x="480" y="288" font-size="11" fill="#475569">VLM 지식 + 데이터 합치기</text>
+<rect x="590" y="120" width="150" height="140" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="665" y="150" font-weight="700">행동 조건부</text><text x="665" y="170" font-weight="700">세계 예측</text><text x="665" y="198" font-size="12">Genie 3 · Cosmos</text><text x="665" y="218" font-size="12">V-JEPA 2</text><text x="665" y="238" font-size="12">계층형 VLA</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="192" y1="103" x2="216" y2="103"/><path d="M382,103 C520,103 560,130 586,150"/>
+<line x1="192" y1="188" x2="216" y2="188"/><line x1="382" y1="188" x2="396" y2="188"/><line x1="562" y1="188" x2="586" y2="188"/>
+<line x1="192" y1="273" x2="216" y2="273"/><line x1="382" y1="273" x2="396" y2="273"/><path d="M562,273 C575,268 580,255 586,240"/>
+</g>
+<text x="380" y="335" text-anchor="middle" font-size="13" fill="#475569">보라: 월드모델(계획)  ·  파랑: 비디오 생성(외형)  ·  초록: 로봇 학습(행동)</text>
+</svg>

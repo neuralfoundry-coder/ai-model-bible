@@ -1,0 +1,969 @@
+1	ㄱ	가드레일	guardrail
+2	ㄱ	가소성 손실	loss of plasticity
+3	ㄱ	가우시안 과정	Gaussian process
+4	ㄱ	가우시안 혼합 모델	Gaussian mixture model, GMM
+5	ㄱ	가중치 감쇠	weight decay
+6	ㄱ	가중치 묶기	weight tying
+7	ㄱ	가중치 초기화	weight initialization
+8	ㄱ	가지치기	pruning
+9	ㄱ	가치 함수	value function
+10	ㄱ	가치 헤드	value head
+11	ㄱ	간접 프롬프트 인젝션	indirect prompt injection
+12	ㄱ	감사 로그	audit log
+13	ㄱ	강화학습	reinforcement learning, RL
+14	ㄱ	객체 탐지	object detection
+15	ㄱ	거버넌스	governance
+16	ㄱ	거부	refusal
+17	ㄱ	거부 응답	rejected response
+18	ㄱ	거절 샘플링	rejection sampling
+19	ㄱ	건초더미 속 바늘	needle in a haystack
+20	ㄱ	검색 증강 생성	retrieval-augmented generation, RAG
+21	ㄱ	검증 가능 보상 강화학습	RL with verifiable rewards, RLVR
+22	ㄱ	검증 데이터	validation data
+23	ㄱ	게이트	gate
+24	ㄱ	견고성	robustness
+25	ㄱ	결과 감독	outcome supervision
+26	ㄱ	결과 보상 모델	outcome reward model, ORM
+27	ㄱ	결정 경계	decision boundary
+28	ㄱ	결정 트리	decision tree
+29	ㄱ	결측치	missing value
+30	ㄱ	결합 확률	joint probability
+31	ㄱ	경사하강법	gradient descent
+32	ㄱ	경험 리플레이	experience replay
+33	ㄱ	경험 재생	experience replay
+34	ㄱ	계산 그래프	computational graph
+35	ㄱ	계산 최적	compute-optimal
+36	ㄱ	계획	planning
+37	ㄱ	고영향 AI	high-impact AI
+38	ㄱ	고유 차원	intrinsic dimension
+39	ㄱ	고유벡터	eigenvector
+40	ㄱ	고윳값	eigenvalue
+41	ㄱ	공격 표면	attack surface
+42	ㄱ	공급망 공격	supply chain attack
+43	ㄱ	공분산	covariance
+44	ㄱ	공유 전문가	shared expert
+45	ㄱ	공정성	fairness
+46	ㄱ	과도한 권한	excessive agency
+47	ㄱ	과소적합	underfitting
+48	ㄱ	과잉 거부	over-refusal
+49	ㄱ	과잉 사고	overthinking
+50	ㄱ	과적합	overfitting
+51	ㄱ	과정 감독	process supervision
+52	ㄱ	과학습	overtraining
+53	ㄱ	광 인터커넥트	optical interconnect
+54	ㄱ	광학 컴퓨팅	optical computing
+55	ㄱ	교사 강요	teacher forcing
+56	ㄱ	교사 모델	teacher model
+57	ㄱ	교차 검증	cross-validation
+58	ㄱ	교차 배치	cross-batch
+59	ㄱ	교차 어텐션	cross-attention
+60	ㄱ	교차 인코더	cross-encoder
+61	ㄱ	교차엔트로피	cross-entropy
+62	ㄱ	구조적 가지치기	structured pruning
+63	ㄱ	구조화 출력	structured output
+64	ㄱ	국소 최솟값	local minimum
+65	ㄱ	군집화	clustering
+66	ㄱ	굿하트의 법칙	Goodhart's law
+67	ㄱ	권력 추구	power-seeking
+68	ㄱ	궤적	trajectory
+69	ㄱ	그라운딩	grounding
+70	ㄱ	그래디언트	gradient
+71	ㄱ	그래디언트 누적	gradient accumulation
+72	ㄱ	그래디언트 부스팅	gradient boosting
+73	ㄱ	그래디언트 클리핑	gradient clipping
+74	ㄱ	그래프 신경망	graph neural network, GNN
+75	ㄱ	그로킹	grokking
+76	ㄱ	그록	Grok
+77	ㄱ	그룹 단위 양자화	group-wise quantization
+78	ㄱ	그룹 정규화	group normalization
+79	ㄱ	그룹 쿼리 어텐션	grouped-query attention, GQA
+80	ㄱ	그리디 디코딩	greedy decoding
+81	ㄱ	근사 최근접 이웃	approximate nearest neighbor, ANN
+82	ㄱ	기계적 해석가능성	mechanistic interpretability
+83	ㄱ	기대 보정 오차	expected calibration error, ECE
+84	ㄱ	기댓값	expectation
+85	ㄱ	기만	deception
+86	ㄱ	기상 예측 모델	weather forecasting model
+87	ㄱ	기울기 소실	vanishing gradient
+88	ㄱ	기울기 폭주	exploding gradient
+89	ㄱ	기저	basis
+90	ㄱ	길이 편향	length bias
+91	ㄱ	깁스 샘플링	Gibbs sampling
+92	ㄱ	깊이별 분리 합성곱	depthwise separable convolution
+93	ㄴ	나이브 베이즈	naive Bayes
+94	ㄴ	내부 공변량 변화	internal covariate shift
+95	ㄴ	내부 정렬	inner alignment
+96	ㄴ	내적	dot product, inner product
+97	ㄴ	네거티브 샘플링	negative sampling
+98	ㄴ	네스테로프 모멘텀	Nesterov momentum
+99	ㄴ	네이티브 멀티모달	native multimodal
+100	ㄴ	노름	norm
+101	ㄴ	노이즈 스케줄	noise schedule
+102	ㄴ	놀람도	surprisal
+103	ㄴ	뉴로모픽 컴퓨팅	neuromorphic computing
+104	ㄴ	뉴턴 방법	Newton's method
+105	ㄷ	다양체 가설	manifold hypothesis
+106	ㄷ	다음 토큰 예측	next-token prediction
+107	ㄷ	다의적 뉴런	polysemantic neuron
+108	ㄷ	다중 토큰 예측	multi-token prediction, MTP
+109	ㄷ	다층 퍼셉트론	multilayer perceptron, MLP
+110	ㄷ	다회차 공격	multi-turn attack
+111	ㄷ	단백질 구조 예측	protein structure prediction
+112	ㄷ	단어 오류율	word error rate, WER
+113	ㄷ	단위행렬	identity matrix
+114	ㄷ	단의적 특징	monosemantic feature
+115	ㄷ	대각합	trace
+116	ㄷ	대리 기울기	surrogate gradient
+117	ㄷ	대비 프레임워크	Preparedness Framework
+118	ㄷ	대조 학습	contrastive learning
+119	ㄷ	더 파일	The Pile
+120	ㄷ	데이터 병렬	data parallelism
+121	ㄷ	데이터 오염	data contamination
+122	ㄷ	데이터 유출	data exfiltration
+123	ㄷ	데이터 중독	data poisoning
+124	ㄷ	데이터 증강	data augmentation
+125	ㄷ	데이터 파이프라인	data pipeline
+126	ㄷ	데이터 혼합	data mixture
+127	ㄷ	데이터센터	data center
+128	ㄷ	데이터시트	datasheet for datasets
+129	ㄷ	도구 사용	tool use
+130	ㄷ	도구 오남용	tool misuse
+131	ㄷ	도구 중독	tool poisoning
+132	ㄷ	도구적 수렴	instrumental convergence
+133	ㄷ	독립 동일 분포	i.i.d.
+134	ㄷ	드롭 패스	drop path, stochastic depth
+135	ㄷ	드롭아웃	dropout
+136	ㄷ	들쭉날쭉한 경계	jagged frontier
+137	ㄷ	디코더	decoder
+138	ㄷ	디코더 전용	decoder-only
+139	ㄷ	디코드	decode
+140	ㄷ	딥러닝	deep learning
+141	ㄷ	딥스피드	DeepSpeed
+142	ㄷ	딥시크	DeepSeek
+143	ㄹ	라그랑주 승수	Lagrange multiplier
+144	ㄹ	라마	LLaMA, Llama
+145	ㄹ	라벨 스무딩	label smoothing
+146	ㄹ	라우터	router, gating network
+147	ㄹ	라우팅 붕괴	routing collapse
+148	ㄹ	라이브 체크포인트 평균	checkpoint averaging
+149	ㄹ	라이선스	license
+150	ㄹ	라이언	Lion
+151	ㄹ	랜덤 포레스트	random forest
+152	ㄹ	랭크	rank
+153	ㄹ	랭크(LoRA)	rank r
+154	ㄹ	레드팀	red teaming
+155	ㄹ	레드팀 데이터	red-team data
+156	ㄹ	레드팀 프롬프트	red-team prompt
+157	ㄹ	레이딕스 어텐션	RadixAttention
+158	ㄹ	레이블	label
+159	ㄹ	레트넷	RetNet
+160	ㄹ	로지스틱 회귀	logistic regression
+161	ㄹ	로짓	logit
+162	ㄹ	로짓 렌즈	logit lens
+163	ㄹ	로짓 편향	logit bias
+164	ㄹ	롤아웃	rollout
+165	ㄹ	루옹 어텐션	Luong attention
+166	ㄹ	리더보드	leaderboard
+167	ㄹ	리듀스-스캐터	reduce-scatter
+168	ㄹ	리랭커	reranker
+169	ㄹ	링 어텐션	ring attention
+170	ㅁ	마르코프 결정 과정	Markov decision process, MDP
+171	ㅁ	마르코프 랜덤 필드	Markov random field
+172	ㅁ	마스크 언어 모델링	masked language modeling, MLM
+173	ㅁ	마스크 오토인코더	masked autoencoder, MAE
+174	ㅁ	마스터 가중치	master weights
+175	ㅁ	마이크로배치	micro-batch
+176	ㅁ	마진	margin
+177	ㅁ	맘바	Mamba
+178	ㅁ	맥컬록-피츠 뉴런	McCulloch–Pitts neuron
+179	ㅁ	머신 언러닝	machine unlearning
+180	ㅁ	머신러닝	machine learning
+181	ㅁ	멀티모달	multimodal
+182	ㅁ	멀티에이전트	multi-agent system
+183	ㅁ	멀티쿼리 어텐션	multi-query attention, MQA
+184	ㅁ	멀티헤드 어텐션	multi-head attention
+185	ㅁ	멀티헤드 잠재 어텐션	multi-head latent attention, MLA
+186	ㅁ	메가트론-LM	Megatron-LM
+187	ㅁ	메두사	Medusa
+188	ㅁ	메모리 대역폭	memory bandwidth
+189	ㅁ	메모리(에이전트)	agent memory
+190	ㅁ	메사 최적화	mesa-optimization
+191	ㅁ	메타 학습	meta-learning
+192	ㅁ	멜 스펙트로그램	mel spectrogram
+193	ㅁ	멤버십 추론	membership inference
+194	ㅁ	멱법칙	power law
+195	ㅁ	명세 게이밍	specification gaming
+196	ㅁ	모니터링	monitoring
+197	ㅁ	모델	model
+198	ㅁ	모델 기반 강화학습	model-based RL
+199	ㅁ	모델 병합	model merging
+200	ㅁ	모델 붕괴	model collapse
+201	ㅁ	모델 수프	model soup
+202	ㅁ	모델 스펙	model spec
+203	ㅁ	모델 역전 공격	model inversion
+204	ㅁ	모델 추출	model extraction
+205	ㅁ	모델 카드	model card
+206	ㅁ	모델 탈취	model theft
+207	ㅁ	모드 붕괴	mode collapse
+208	ㅁ	모멘텀	momentum
+209	ㅁ	모방 학습	imitation learning
+210	ㅁ	목적 함수	objective function
+211	ㅁ	목표 오일반화	goal misgeneralization
+212	ㅁ	몬테카를로 방법	Monte Carlo method
+213	ㅁ	몬테카를로 트리 탐색	Monte Carlo tree search, MCTS
+214	ㅁ	무작위 평활화	randomized smoothing
+215	ㅁ	무해성	harmlessness
+216	ㅁ	문맥 길이	context length
+217	ㅁ	문맥 내 학습	in-context learning
+218	ㅁ	문맥 벡터	context vector
+219	ㅁ	문서 이해	document understanding
+220	ㅁ	문자 단위 언어모델	character-level language model
+221	ㅁ	문장 임베딩	sentence embedding
+222	ㅁ	뮤온	Muon
+223	ㅁ	미니배치	mini-batch
+224	ㅁ	미분	derivative
+225	ㅁ	미세조정	fine-tuning
+226	ㅁ	미스트랄	Mistral
+227	ㅁ	믿:음	Mi:dm
+228	ㅂ	바다나우 어텐션	Bahdanau attention
+229	ㅂ	바이트 수준 BPE	byte-level BPE
+230	ㅂ	바이트 쌍 인코딩	byte pair encoding, BPE
+231	ㅂ	반복	iteration, step
+232	ㅂ	반복 DPO	iterative DPO
+233	ㅂ	반복 페널티	repetition penalty
+234	ㅂ	배깅	bagging
+235	ㅂ	배치	batch
+236	ㅂ	배치 정규화	batch normalization
+237	ㅂ	배치 추론	batch inference
+238	ㅂ	배치 크기	batch size
+239	ㅂ	백도어	backdoor
+240	ㅂ	밸류	value
+241	ㅂ	범용 AI 모델	general-purpose AI model
+242	ㅂ	범용 인공지능	artificial general intelligence, AGI
+243	ㅂ	범주형 분포	categorical distribution
+244	ㅂ	베르누이 분포	Bernoulli distribution
+245	ㅂ	베이즈 정리	Bayes' theorem
+246	ㅂ	베이지안 네트워크	Bayesian network
+247	ㅂ	벡터	vector
+248	ㅂ	벡터 데이터베이스	vector database
+249	ㅂ	벤치마크	benchmark
+250	ㅂ	벨만 방정식	Bellman equation
+251	ㅂ	변분 오토인코더	variational autoencoder, VAE
+252	ㅂ	변분 추론	variational inference
+253	ㅂ	병목	bottleneck
+254	ㅂ	보간 영역	interpolation regime
+255	ㅂ	보상	reward
+256	ㅂ	보상 과최적화	reward overoptimization
+257	ㅂ	보상 모델	reward model
+258	ㅂ	보상 변조	reward tampering
+259	ㅂ	보상 해킹	reward hacking
+260	ㅂ	보상 형성	reward shaping
+261	ㅂ	보정	calibration
+262	ㅂ	보조 손실	auxiliary loss
+263	ㅂ	보조 손실 없는 부하 균형	auxiliary-loss-free load balancing
+264	ㅂ	보편 근사 정리	universal approximation theorem
+265	ㅂ	볼록 함수	convex function
+266	ㅂ	볼츠만 머신	Boltzmann machine
+267	ㅂ	부분어	subword
+268	ㅂ	부스팅	boosting
+269	ㅂ	부하 균형	load balancing
+270	ㅂ	분류	classification
+271	ㅂ	분류기 없는 가이던스	classifier-free guidance
+272	ㅂ	분산	variance
+273	ㅂ	분산 학습	distributed training
+274	ㅂ	분포 가설	distributional hypothesis
+275	ㅂ	분포 이동	distribution shift
+276	ㅂ	브래들리-테리 모델	Bradley–Terry model
+277	ㅂ	브로드캐스팅	broadcasting
+278	ㅂ	비디오 생성	video generation
+279	ㅂ	비밀 관리	secret management
+280	ㅂ	비용 함수	cost function
+281	ㅂ	비전 인코더	vision encoder
+282	ㅂ	비전 트랜스포머	Vision Transformer, ViT
+283	ㅂ	비전-언어 모델	vision–language model, VLM
+284	ㅂ	비지도 학습	unsupervised learning
+285	ㅂ	비터비 알고리즘	Viterbi algorithm
+286	ㅂ	비평 모델	critic model
+287	ㅂ	빔 서치	beam search
+288	ㅅ	사건 기반 연산	event-driven computation
+289	ㅅ	사고 대응	incident response
+290	ㅅ	사고 예산	thinking budget
+291	ㅅ	사고의 연쇄	chain-of-thought, CoT
+292	ㅅ	사실성	factuality
+293	ㅅ	사용 정책	usage policy
+294	ㅅ	사이버 역량	cyber capability
+295	ㅅ	사인 위치 인코딩	sinusoidal positional encoding
+296	ㅅ	사전 분포	prior
+297	ㅅ	사전학습	pretraining
+298	ㅅ	사후 분포	posterior
+299	ㅅ	사후학습	post-training
+300	ㅅ	산술 강도	arithmetic intensity
+301	ㅅ	상대 위치 인코딩	relative positional encoding
+302	ㅅ	상보적 학습 시스템	complementary learning systems
+303	ㅅ	상태	state
+304	ㅅ	상태 공간 모델	state space model, SSM
+305	ㅅ	상호정보량	mutual information
+306	ㅅ	상황 인식	situational awareness
+307	ㅅ	샌드박스	sandbox
+308	ㅅ	샌드배깅	sandbagging
+309	ㅅ	샘플링	sampling
+310	ㅅ	생각의 나무	tree of thoughts
+311	ㅅ	생성 모델	generative model
+312	ㅅ	생성자	generator
+313	ㅅ	생성적 적대 신경망	generative adversarial network, GAN
+314	ㅅ	샴푸	Shampoo
+315	ㅅ	서포트 벡터	support vector
+316	ㅅ	서포트 벡터 머신	support vector machine, SVM
+317	ㅅ	선택 응답	chosen response
+318	ㅅ	선택적 상태 공간	selective state space
+319	ㅅ	선형 변환	linear transformation
+320	ㅅ	선형 분리 가능	linearly separable
+321	ㅅ	선형 어텐션	linear attention
+322	ㅅ	선형 워밍업	linear warmup
+323	ㅅ	선형 탐침	linear probe
+324	ㅅ	선형 표현 가설	linear representation hypothesis
+325	ㅅ	선형 회귀	linear regression
+326	ㅅ	선호 데이터	preference data
+327	ㅅ	세분화 전문가	fine-grained experts
+328	ㅅ	센텐스피스	SentencePiece
+329	ㅅ	셀 상태	cell state
+330	ㅅ	셀프 어텐션	self-attention
+331	ㅅ	소버린 AI	sovereign AI
+332	ㅅ	소재 탐색	materials discovery
+333	ㅅ	소프트 마진	soft margin
+334	ㅅ	소프트맥스	softmax
+335	ㅅ	속도 제한	rate limiting
+336	ㅅ	손실 마스킹	loss masking
+337	ㅅ	손실 스케일링	loss scaling
+338	ㅅ	손실 스파이크	loss spike
+339	ㅅ	손실 지형	loss landscape
+340	ㅅ	손실 함수	loss function
+341	ㅅ	솔라	Solar
+342	ㅅ	수렴	convergence
+343	ㅅ	수용 영역	receptive field
+344	ㅅ	수정 가능성	corrigibility
+345	ㅅ	수치 안정성	numerical stability
+346	ㅅ	순전파	forward pass
+347	ㅅ	순환 신경망	recurrent neural network, RNN
+348	ㅅ	스칼라	scalar
+349	ㅅ	스케일드 점곱 어텐션	scaled dot-product attention
+350	ㅅ	스케일링 법칙	scaling law
+351	ㅅ	스케줄 프리	Schedule-Free
+352	ㅅ	스코어 매칭	score matching
+353	ㅅ	스킵 연결	skip connection
+354	ㅅ	스킵그램	skip-gram
+355	ㅅ	스테이블 디퓨전	Stable Diffusion
+356	ㅅ	스트라이드	stride
+357	ㅅ	스트리밍	streaming
+358	ㅅ	스파이킹 신경망	spiking neural network
+359	ㅅ	스펙트럼 서명	spectral signatures
+360	ㅅ	스포트라이팅	spotlighting
+361	ㅅ	슬라이딩 윈도 어텐션	sliding window attention
+362	ㅅ	슬리퍼 에이전트	sleeper agent
+363	ㅅ	시각 지시 튜닝	visual instruction tuning
+364	ㅅ	시간차 학습	temporal-difference learning
+365	ㅅ	시그모이드	sigmoid
+366	ㅅ	시나리오 계획	scenario planning
+367	ㅅ	시뮬레이션-실제 전이	sim-to-real transfer
+368	ㅅ	시스템 프롬프트	system prompt
+369	ㅅ	시퀀스 병렬	sequence parallelism
+370	ㅅ	신경 기계 번역	neural machine translation
+371	ㅅ	신경 오디오 코덱	neural audio codec
+372	ㅅ	신경망 구조 탐색	neural architecture search, NAS
+373	ㅅ	신뢰 경계	trust boundary
+374	ㅅ	신뢰 영역	trust region
+375	ㅅ	실루엣 점수	silhouette score
+376	ㅅ	실존적 위험	existential risk
+377	ㅅ	심층 방어	defense in depth
+378	ㅅ	심층 신뢰 신경망	deep belief network
+379	ㅅ	쌍대 문제	dual problem
+380	ㅅ	쓴 교훈	the bitter lesson
+381	ㅇ	아날로그 컴퓨팅	analog computing
+382	ㅇ	아다마르 곱	Hadamard product
+383	ㅇ	아담	Adam
+384	ㅇ	아첨	sycophancy
+385	ㅇ	아파치 2.0	Apache 2.0
+386	ㅇ	아하 모먼트	aha moment
+387	ㅇ	안장점	saddle point
+388	ㅇ	안전 분류기	safety classifier
+389	ㅇ	알파고	AlphaGo
+390	ㅇ	알파폴드	AlphaFold
+391	ㅇ	암기	memorization
+392	ㅇ	앙상블	ensemble
+393	ㅇ	액터-크리틱	actor–critic
+394	ㅇ	야코비안	Jacobian
+395	ㅇ	약-강 일반화	weak-to-strong generalization
+396	ㅇ	양방향 RNN	bidirectional RNN
+397	ㅇ	양방향 인코더	bi-encoder
+398	ㅇ	양자 머신러닝	quantum machine learning
+399	ㅇ	양자화	quantization
+400	ㅇ	양자화 인식 학습	quantization-aware training, QAT
+401	ㅇ	어닐링	annealing
+402	ㅇ	어댑터	adapter
+403	ㅇ	어댑터 병합	adapter merging
+404	ㅇ	어텐션	attention
+405	ㅇ	어텐션 가중치	attention weight
+406	ㅇ	어텐션 맵	attention map
+407	ㅇ	어텐션 헤드	attention head
+408	ㅇ	어트리뷰션 그래프	attribution graph
+409	ㅇ	어휘	vocabulary
+410	ㅇ	언어 식별	language identification
+411	ㅇ	언어모델	language model
+412	ㅇ	엄밀 일치	exact match
+413	ㅇ	업리프트 연구	uplift study
+414	ㅇ	업샘플링	upsampling
+415	ㅇ	에이닷 엑스	A.X
+416	ㅇ	에이전트	agent
+417	ㅇ	에이전트 아키텍처	agent architecture
+418	ㅇ	에이전트 학습	agent training
+419	ㅇ	에폭	epoch
+420	ㅇ	엑사원	EXAONE
+421	ㅇ	엔트로피	entropy
+422	ㅇ	엔트로피 보너스	entropy bonus
+423	ㅇ	엘로 점수	Elo rating
+424	ㅇ	엘보 방법	elbow method
+425	ㅇ	엡실론 탐욕	epsilon-greedy
+426	ㅇ	엣지 AI	edge AI
+427	ㅇ	역강화학습	inverse reinforcement learning
+428	ㅇ	역방향 전이	backward transfer, BWT
+429	ㅇ	역전파	backpropagation
+430	ㅇ	역행렬	inverse matrix
+431	ㅇ	연속 배칭	continuous batching
+432	ㅇ	연쇄 법칙	chain rule
+433	ㅇ	연합학습	federated learning
+434	ㅇ	영향 평가	impact assessment
+435	ㅇ	오케스트레이터	orchestrator
+436	ㅇ	오토인코더	autoencoder
+437	ㅇ	오프폴리시	off-policy
+438	ㅇ	오픈소스 AI	open-source AI
+439	ㅇ	오픈웨이트	open weights
+440	ㅇ	온도	temperature
+441	ㅇ	온디바이스	on-device
+442	ㅇ	온라인 DPO	online DPO
+443	ㅇ	온폴리시	on-policy
+444	ㅇ	올개더	all-gather
+445	ㅇ	올리듀스	all-reduce
+446	ㅇ	옵티마이저	optimizer
+447	ㅇ	완전연결층	fully connected layer
+448	ㅇ	외부 정렬	outer alignment
+449	ㅇ	외삽	extrapolation
+450	ㅇ	외적	outer product
+451	ㅇ	용량 계수	capacity factor
+452	ㅇ	우도	likelihood
+453	ㅇ	워드투벡	word2vec
+454	ㅇ	워드피스	WordPiece
+455	ㅇ	워밍업	warmup
+456	ㅇ	워터마킹	watermarking
+457	ㅇ	원-핫 범주 인코딩	categorical encoding
+458	ㅇ	원-핫 인코딩	one-hot encoding
+459	ㅇ	월드 모델	world model
+460	ㅇ	웨이퍼 스케일 엔진	wafer-scale engine
+461	ㅇ	위스퍼	Whisper
+462	ㅇ	위치 인코딩	positional encoding
+463	ㅇ	위험 기반 접근	risk-based approach
+464	ㅇ	위험 등록부	risk register
+465	ㅇ	위험 역량 평가	dangerous capability evaluation
+466	ㅇ	위협 모델링	threat modeling
+467	ㅇ	유니그램 언어모델 토큰화	Unigram LM tokenization
+468	ㅇ	유도 헤드	induction head
+469	ㅇ	유용성	helpfulness
+470	ㅇ	은닉 마르코프 모델	hidden Markov model, HMM
+471	ㅇ	은닉 차원	hidden dimension, d_model
+472	ㅇ	은닉층	hidden layer
+473	ㅇ	음성 인식	automatic speech recognition, ASR
+474	ㅇ	음성 토큰	audio token
+475	ㅇ	음성 합성	text-to-speech, TTS
+476	ㅇ	의미 검색	semantic search
+477	ㅇ	의미 분할	semantic segmentation
+478	ㅇ	이미지 캡셔닝	image captioning
+479	ㅇ	이미지넷	ImageNet
+480	ㅇ	이상 활성값	outlier activation
+481	ㅇ	이상치 탐지	anomaly detection
+482	ㅇ	이점 함수	advantage function
+483	ㅇ	이중 LLM 패턴	dual LLM pattern
+484	ㅇ	이중 양자화	double quantization
+485	ㅇ	이중 하강	double descent
+486	ㅇ	인간 평가	human evaluation
+487	ㅇ	인간 피드백 강화학습	reinforcement learning from human feedback, RLHF
+488	ㅇ	인공 뉴런	artificial neuron
+489	ㅇ	인공지능	artificial intelligence, AI
+490	ㅇ	인공지능기본법	Korea AI Framework Act
+491	ㅇ	인과 마스크	causal mask
+492	ㅇ	인구통계적 동등성	demographic parity
+493	ㅇ	인메모리 컴퓨팅	in-memory computing
+494	ㅇ	인셉션	Inception
+495	ㅇ	인용 네트워크	citation network
+496	ㅇ	인증 방어	certified defense
+497	ㅇ	인코더	encoder
+498	ㅇ	인코더 전용	encoder-only
+499	ㅇ	인코더-디코더	encoder–decoder
+500	ㅇ	인터커넥트	interconnect
+501	ㅇ	인피니밴드	InfiniBand
+502	ㅇ	일반화	generalization
+503	ㅇ	임계 배치 크기	critical batch size
+504	ㅇ	임베딩	embedding
+505	ㅇ	입력 격리	input isolation
+506	ㅈ	자기 개선	self-improvement
+507	ㅈ	자기 비평	self-critique
+508	ㅈ	자기 일관성	self-consistency
+509	ㅈ	자기지도 학습	self-supervised learning
+510	ㅈ	자기회귀	autoregressive
+511	ㅈ	자동 레드팀	automated red teaming
+512	ㅈ	자동 연구	automated research
+513	ㅈ	자동미분	automatic differentiation, autograd
+514	ㅈ	자율 복제	autonomous replication
+515	ㅈ	작업 벡터	task vector
+516	ㅈ	잔차 스트림	residual stream
+517	ㅈ	잔차 연결	residual connection
+518	ㅈ	잠바	Jamba
+519	ㅈ	잠재 공간	latent space
+520	ㅈ	잠재 디리클레 할당	latent Dirichlet allocation, LDA
+521	ㅈ	잠재 확산	latent diffusion
+522	ㅈ	장문맥	long context
+523	ㅈ	장문맥 연장	long-context extension
+524	ㅈ	장애 복구	fault tolerance
+525	ㅈ	재매개변수화 기법	reparameterization trick
+526	ㅈ	재현 학습	rehearsal, replay
+527	ㅈ	재현율	recall
+528	ㅈ	적대적 예제	adversarial example
+529	ㅈ	적대적 학습	adversarial training
+530	ㅈ	전문가	expert
+531	ㅈ	전문가 병렬	expert parallelism
+532	ㅈ	전문가 혼합	mixture of experts, MoE
+533	ㅈ	전역 최솟값	global minimum
+534	ㅈ	전이 공격	transfer attack
+535	ㅈ	전이 학습	transfer learning
+536	ㅈ	전이중 대화	full-duplex dialogue
+537	ㅈ	전치	transpose
+538	ㅈ	접두사 언어모델	prefix LM
+539	ㅈ	정규분포	normal distribution, Gaussian
+540	ㅈ	정규화 흐름	normalizing flow
+541	ㅈ	정규화(규제)	regularization
+542	ㅈ	정렬	alignment
+543	ㅈ	정렬 위장	alignment faking
+544	ㅈ	정렬(번역)	alignment (translation)
+545	ㅈ	정류 흐름	rectified flow
+546	ㅈ	정밀도	precision
+547	ㅈ	정보 이득	information gain
+548	ㅈ	정직성	honesty
+549	ㅈ	정책	policy
+550	ㅈ	정책 경사	policy gradient
+551	ㅈ	정책 위반	policy violation
+552	ㅈ	정확도	accuracy
+553	ㅈ	제로 트러스트	zero trust
+554	ㅈ	제로샷	zero-shot
+555	ㅈ	제로샷 분류	zero-shot classification
+556	ㅈ	제미나이	Gemini
+557	ㅈ	제약 디코딩	constrained decoding
+558	ㅈ	제한 볼츠만 머신	restricted Boltzmann machine
+559	ㅈ	젬마	Gemma
+560	ㅈ	조건부 확률	conditional probability
+561	ㅈ	조기 종료	early stopping
+562	ㅈ	조향 벡터	steering vector
+563	ㅈ	주변 확률	marginal probability
+564	ㅈ	주성분 분석	principal component analysis, PCA
+565	ㅈ	준지도 학습	semi-supervised learning
+566	ㅈ	중간 학습	mid-training
+567	ㅈ	중복 제거	deduplication
+568	ㅈ	중첩	superposition
+569	ㅈ	지능 폭발	intelligence explosion
+570	ㅈ	지니 불순도	Gini impurity
+571	ㅈ	지도 미세조정	supervised fine-tuning, SFT
+572	ㅈ	지도 학습	supervised learning
+573	ㅈ	지속 학습	continual learning
+574	ㅈ	지수 이동 평균	exponential moving average, EMA
+575	ㅈ	지시 계층	instruction hierarchy
+576	ㅈ	지시 튜닝	instruction tuning
+577	ㅈ	지식 증류	knowledge distillation
+578	ㅈ	지역 민감 해싱	locality-sensitive hashing, LSH
+579	ㅈ	지연 시간	latency
+580	ㅈ	직교	orthogonal
+581	ㅈ	직접 선호 최적화	direct preference optimization, DPO
+582	ㅊ	차분 프라이버시	differential privacy
+583	ㅊ	차원 축소	dimensionality reduction
+584	ㅊ	차원의 저주	curse of dimensionality
+585	ㅊ	참조 모델	reference model
+586	ㅊ	창발 능력	emergent abilities
+587	ㅊ	채널	channel
+588	ㅊ	채팅 템플릿	chat template
+589	ㅊ	책임 있는 확장 정책	Responsible Scaling Policy, RSP
+590	ㅊ	챗봇 아레나	Chatbot Arena
+591	ㅊ	처리량	throughput
+592	ㅊ	첫 토큰 지연	time to first token, TTFT
+593	ㅊ	청킹	chunking
+594	ㅊ	체크포인트	checkpoint
+595	ㅊ	체화 AI	embodied AI
+596	ㅊ	초안 모델	draft model
+597	ㅊ	초지능	superintelligence
+598	ㅊ	최근접 이웃	k-nearest neighbors, k-NN
+599	ㅊ	최대사후추정	maximum a posteriori, MAP
+600	ㅊ	최대우도추정	maximum likelihood estimation, MLE
+601	ㅊ	최선-N 샘플링	best-of-N sampling
+602	ㅊ	최소 권한	least privilege
+603	ㅊ	추론	inference
+604	ㅊ	추론 모델	reasoning model
+605	ㅊ	추론 서빙	inference serving
+606	ㅊ	추론 시간 스케일링	test-time scaling
+607	ㅊ	출력 안전	output safety
+608	ㅊ	층 정규화	layer normalization
+609	ㅊ	치명적 망각	catastrophic forgetting
+610	ㅊ	치명적 삼중주	lethal trifecta
+611	ㅊ	친칠라 법칙	Chinchilla scaling
+612	ㅋ	카나나	Kanana
+613	ㅋ	칼만 필터	Kalman filter
+614	ㅋ	커널 융합	kernel fusion
+615	ㅋ	커널 트릭	kernel trick
+616	ㅋ	커리큘럼 학습	curriculum learning
+617	ㅋ	커먼 크롤	Common Crawl
+618	ㅋ	컨텍스트 엔지니어링	context engineering
+619	ㅋ	컨텍스트 윈도	context window
+620	ㅋ	컴퓨터 사용	computer use
+621	ㅋ	켤레 사전분포	conjugate prior
+622	ㅋ	코드포스	Codeforces
+623	ㅋ	코딩 에이전트	coding agent
+624	ㅋ	코사인 감쇠	cosine decay
+625	ㅋ	코사인 유사도	cosine similarity
+626	ㅋ	콘텐츠 출처 증명	content provenance (C2PA)
+627	ㅋ	콘텐츠 필터	content filter
+628	ㅋ	콜드 스타트	cold start
+629	ㅋ	쿼리	query
+630	ㅋ	큐원	Qwen
+631	ㅋ	크로스바	crossbar array
+632	ㅋ	클러스터	cluster
+633	ㅋ	클로드	Claude
+634	ㅋ	클리핑 비율	clipping ratio
+635	ㅋ	클린 레이블 공격	clean-label attack
+636	ㅋ	키	key
+637	ㅋ	키미	Kimi
+638	ㅋ	킬 스위치	kill switch
+639	ㅋ	킬 체인	kill chain
+640	ㅌ	탈옥	jailbreak
+641	ㅌ	탐색-활용 딜레마	exploration–exploitation tradeoff
+642	ㅌ	터미널-벤치	Terminal-Bench
+643	ㅌ	테스트 데이터	test data
+644	ㅌ	텍스트-이미지	text-to-image
+645	ㅌ	텐서	tensor
+646	ㅌ	텐서 병렬	tensor parallelism
+647	ㅌ	텐서 코어	tensor core
+648	ㅌ	토론	debate (AI safety via debate)
+649	ㅌ	토크나이저	tokenizer
+650	ㅌ	토큰	token
+651	ㅌ	토큰 효율	token fertility
+652	ㅌ	투기적 디코딩	speculative decoding
+653	ㅌ	투명성 의무	transparency obligation
+654	ㅌ	튜링 테스트	Turing test
+655	ㅌ	트랜스코더	transcoder
+656	ㅌ	트랜스포머	Transformer
+657	ㅌ	트랜스포머 블록	Transformer block
+658	ㅌ	트리거	trigger
+659	ㅌ	특수 토큰	special token
+660	ㅌ	특이점	technological singularity
+661	ㅌ	특잇값 분해	singular value decomposition, SVD
+662	ㅌ	특징	feature
+663	ㅌ	특징 공학	feature engineering
+664	ㅌ	특징 맵	feature map
+665	ㅌ	특징 사전	feature dictionary
+666	ㅌ	특징 시각화	feature visualization
+667	ㅌ	특징 조향	feature steering
+668	ㅌ	특징 중요도	feature importance
+669	ㅍ	파국적 망각	catastrophic forgetting
+670	ㅍ	파라미터	parameter
+671	ㅍ	파운데이션 모델	foundation model
+672	ㅍ	파이프라인 버블	pipeline bubble
+673	ㅍ	파이프라인 병렬	pipeline parallelism
+674	ㅍ	판별 모델	discriminative model
+675	ㅍ	판별자	discriminator
+676	ㅍ	팔콘	Falcon
+677	ㅍ	패딩	padding
+678	ㅍ	패치 임베딩	patch embedding
+679	ㅍ	패킹	sequence packing
+680	ㅍ	퍼셉트론	perceptron
+681	ㅍ	퍼플렉서티	perplexity
+682	ㅍ	페이지드 어텐션	PagedAttention
+683	ㅍ	페이지드 옵티마이저	paged optimizer
+684	ㅍ	편미분	partial derivative
+685	ㅍ	편향	bias
+686	ㅍ	편향-분산 트레이드오프	bias–variance tradeoff
+687	ㅍ	평가	evaluation
+688	ㅍ	포화	saturation
+689	ㅍ	표 데이터	tabular data
+690	ㅍ	표준편차	standard deviation
+691	ㅍ	표준화	standardization
+692	ㅍ	표현 공학	representation engineering
+693	ㅍ	표현 학습	representation learning
+694	ㅍ	풀링	pooling
+695	ㅍ	품질 필터	quality filter
+696	ㅍ	퓨샷	few-shot
+697	ㅍ	퓨샷 학습	few-shot learning
+698	ㅍ	프라이버시	privacy
+699	ㅍ	프라이버시 예산	privacy budget
+700	ㅍ	프로세스 보상 모델	process reward model, PRM
+701	ㅍ	프로젝터	projector
+702	ㅍ	프론티어 안전 프레임워크	Frontier Safety Framework
+703	ㅍ	프롬프트	prompt
+704	ㅍ	프롬프트 엔지니어링	prompt engineering
+705	ㅍ	프롬프트 인젝션	prompt injection
+706	ㅍ	프롬프트 튜닝	prompt tuning
+707	ㅍ	프리픽스 캐싱	prefix caching
+708	ㅍ	프리픽스 튜닝	prefix tuning
+709	ㅍ	프리필	prefill
+710	ㅍ	플라밍고	Flamingo
+711	ㅍ	플로 매칭	flow matching
+712	ㅍ	피드포워드 네트워크	feed-forward network, FFN
+713	ㅍ	피클 역직렬화	pickle deserialization
+714	ㅍ	필터	filter, kernel
+715	ㅎ	하드 네거티브	hard negative
+716	ㅎ	하드웨어 복권	hardware lottery
+717	ㅎ	하이브리드 검색	hybrid search
+718	ㅎ	하이브리드 아키텍처	hybrid architecture
+719	ㅎ	하이에나	Hyena
+720	ㅎ	하이퍼클로바 X	HyperCLOVA X
+721	ㅎ	하이퍼파라미터	hyperparameter
+722	ㅎ	학생 모델	student model
+723	ㅎ	학습	learning
+724	ㅎ	학습 곡선	learning curve
+725	ㅎ	학습 데이터	training data
+726	ㅎ	학습 데이터 추출	training data extraction
+727	ㅎ	학습 후 양자화	post-training quantization, PTQ
+728	ㅎ	학습률	learning rate
+729	ㅎ	학습률 스케줄	learning rate schedule
+730	ㅎ	학습형 위치 임베딩	learned positional embedding
+731	ㅎ	할인율	discount factor
+732	ㅎ	함수 호출	function calling
+733	ㅎ	합성 데이터	synthetic data
+734	ㅎ	합성곱	convolution
+735	ㅎ	합성곱 신경망	convolutional neural network, CNN
+736	ㅎ	해석가능성	interpretability
+737	ㅎ	핵 샘플링	nucleus (top-p) sampling
+738	ㅎ	행동	action
+739	ㅎ	행렬	matrix
+740	ㅎ	허깅페이스	Hugging Face
+741	ㅎ	허용 목록	allowlist
+742	ㅎ	헌법	constitution
+743	ㅎ	헌법 분류기	constitutional classifier
+744	ㅎ	헌법적 AI	Constitutional AI
+745	ㅎ	헤브 학습	Hebbian learning
+746	ㅎ	헤시안	Hessian
+747	ㅎ	현저성 맵	saliency map
+748	ㅎ	형태소 분석	morphological analysis
+749	ㅎ	혼동 행렬	confusion matrix
+750	ㅎ	혼합 정밀도	mixed precision
+751	ㅎ	홉필드 네트워크	Hopfield network
+752	ㅎ	확률 변수	random variable
+753	ㅎ	확률 분포	probability distribution
+754	ㅎ	확률적 경사하강법	stochastic gradient descent, SGD
+755	ㅎ	확산 모델	diffusion model
+756	ㅎ	확산 언어모델	diffusion language model
+757	ㅎ	확장 가능한 감독	scalable oversight
+758	ㅎ	환각	hallucination
+759	ㅎ	환경	environment
+760	ㅎ	활성 파라미터	active parameters
+761	ㅎ	활성값 체크포인팅	activation checkpointing
+762	ㅎ	활성화 패칭	activation patching
+763	ㅎ	활성화 함수	activation function
+764	ㅎ	회귀	regression
+765	ㅎ	회로	circuit
+766	ㅎ	휴먼 인 더 루프	human-in-the-loop
+767	ㅎ	희소 모델	sparse model
+768	ㅎ	희소 보상	sparse reward
+769	ㅎ	희소 어텐션	sparse attention
+770	ㅎ	희소 오토인코더	sparse autoencoder, SAE
+771	ㅎ	힌지 손실	hinge loss
+772	A–Z	2차 최적화	second-order optimization
+773	A–Z	3D 병렬	3D parallelism
+774	A–Z	AdaGrad	
+775	A–Z	AdamW	
+776	A–Z	AI 겨울	AI winter
+777	A–Z	AI 레드팀 연습	AI red-team exercise
+778	A–Z	AI 안전 수준	AI Safety Level, ASL
+779	A–Z	AI 안전연구소	AI Safety Institute
+780	A–Z	AI 피드백 강화학습	RL from AI feedback, RLAIF
+781	A–Z	AIME	
+782	A–Z	AlexNet	
+783	A–Z	ALiBi	attention with linear biases
+784	A–Z	API	application programming interface
+785	A–Z	ARC-AGI	
+786	A–Z	AUC	area under the curve
+787	A–Z	AWQ	activation-aware weight quantization
+788	A–Z	BBQ	Bias Benchmark for QA
+789	A–Z	BERT	Bidirectional Encoder Representations from Transformers
+790	A–Z	BF16	bfloat16
+791	A–Z	BIG-bench	
+792	A–Z	BLEU	
+793	A–Z	BM25	
+794	A–Z	BPTT	backpropagation through time
+795	A–Z	CartPole	
+796	A–Z	CatBoost	
+797	A–Z	CBOW	continuous bag-of-words
+798	A–Z	CBRN	chemical, biological, radiological, nuclear
+799	A–Z	CIFAR-10	
+800	A–Z	CLIP	Contrastive Language–Image Pre-training
+801	A–Z	ConvNeXt	
+802	A–Z	DBSCAN	
+803	A–Z	DCGAN	deep convolutional GAN
+804	A–Z	DDIM	denoising diffusion implicit model
+805	A–Z	DDP	distributed data parallel
+806	A–Z	DDPM	denoising diffusion probabilistic model
+807	A–Z	DeepSeek-R1	
+808	A–Z	DeepSeekMoE	
+809	A–Z	DINOv2	
+810	A–Z	DiT	diffusion transformer
+811	A–Z	DoRA	weight-decomposed low-rank adaptation
+812	A–Z	DP-SGD	differentially private SGD
+813	A–Z	DQN	deep Q-network
+814	A–Z	DualPipe	
+815	A–Z	EAGLE	
+816	A–Z	ELBO	evidence lower bound
+817	A–Z	EM 알고리즘	expectation–maximization
+818	A–Z	EU AI 법	EU AI Act
+819	A–Z	EWC	elastic weight consolidation
+820	A–Z	F1 점수	F1 score
+821	A–Z	FastText	fastText
+822	A–Z	FGSM	fast gradient sign method
+823	A–Z	FID	Fréchet inception distance
+824	A–Z	FineWeb	
+825	A–Z	FLAN	
+826	A–Z	FlashAttention	
+827	A–Z	FLOPs	floating-point operations
+828	A–Z	FP16	half precision
+829	A–Z	FP32	single precision
+830	A–Z	FP8	8-bit floating point
+831	A–Z	FP8 학습	FP8 training
+832	A–Z	FSDP	fully sharded data parallel
+833	A–Z	GAE	generalized advantage estimation
+834	A–Z	GELU	Gaussian error linear unit
+835	A–Z	GGUF	
+836	A–Z	GLM	
+837	A–Z	GloVe	
+838	A–Z	GPQA	Graduate-Level Google-Proof Q&A
+839	A–Z	GPT	Generative Pre-trained Transformer
+840	A–Z	GPT-4	
+841	A–Z	GPT-4o	
+842	A–Z	GPT-5	
+843	A–Z	gpt-oss	
+844	A–Z	GPTQ	
+845	A–Z	GPU	graphics processing unit
+846	A–Z	GRPO	group relative policy optimization
+847	A–Z	GRU	gated recurrent unit
+848	A–Z	GSM8K	
+849	A–Z	HBM	high bandwidth memory
+850	A–Z	He 초기화	He/Kaiming initialization
+851	A–Z	HellaSwag	
+852	A–Z	HELM	Holistic Evaluation of Language Models
+853	A–Z	HLE	Humanity's Last Exam
+854	A–Z	HNSW	hierarchical navigable small world
+855	A–Z	HumanEval	
+856	A–Z	InfoNCE	
+857	A–Z	InstructGPT	
+858	A–Z	IPO	identity preference optimization
+859	A–Z	ISO/IEC 42001	
+860	A–Z	JSON 모드	JSON mode
+861	A–Z	k-평균	k-means
+862	A–Z	KL 발산	Kullback–Leibler divergence
+863	A–Z	KL 페널티	KL penalty
+864	A–Z	KMMLU	
+865	A–Z	KoBEST	
+866	A–Z	KTO	Kahneman–Tversky optimization
+867	A–Z	KV 캐시	key–value cache
+868	A–Z	L1 정규화	L1 regularization, Lasso
+869	A–Z	L2 정규화	L2 regularization, Ridge
+870	A–Z	LeNet	
+871	A–Z	LightGBM	
+872	A–Z	llama.cpp	
+873	A–Z	LLaVA	Large Language and Vision Assistant
+874	A–Z	LLM 심판	LLM-as-a-judge
+875	A–Z	lm-eval-harness	lm-evaluation-harness
+876	A–Z	LoRA	low-rank adaptation
+877	A–Z	LSTM	long short-term memory
+878	A–Z	MATH	MATH dataset
+879	A–Z	MCMC	Markov chain Monte Carlo
+880	A–Z	MCP	Model Context Protocol
+881	A–Z	MFU	model FLOPs utilization
+882	A–Z	micrograd	
+883	A–Z	MinHash	
+884	A–Z	MITRE ATLAS	
+885	A–Z	Mixtral	
+886	A–Z	MLX	
+887	A–Z	MMLU	Massive Multitask Language Understanding
+888	A–Z	MNIST	
+889	A–Z	MXFP4	microscaling FP4
+890	A–Z	nanoGPT	
+891	A–Z	NCCL	NVIDIA Collective Communications Library
+892	A–Z	NF4	4-bit NormalFloat
+893	A–Z	NIST AI RMF	NIST AI Risk Management Framework
+894	A–Z	NVLink	
+895	A–Z	o1	OpenAI o1
+896	A–Z	OCR	optical character recognition
+897	A–Z	OLMo	
+898	A–Z	ONNX	Open Neural Network Exchange
+899	A–Z	Opacus	
+900	A–Z	ORPO	odds ratio preference optimization
+901	A–Z	OSWorld	
+902	A–Z	OWASP LLM Top 10	OWASP Top 10 for LLM Applications
+903	A–Z	PaLM	Pathways Language Model
+904	A–Z	pass@k	
+905	A–Z	PEFT	parameter-efficient fine-tuning
+906	A–Z	PGD	projected gradient descent
+907	A–Z	PII 제거	PII removal
+908	A–Z	PIM	processing-in-memory
+909	A–Z	Post-LN	post-layer normalization
+910	A–Z	PPO	proximal policy optimization
+911	A–Z	Pre-LN	pre-layer normalization
+912	A–Z	PyMC	
+913	A–Z	Q 함수	action-value function
+914	A–Z	Q-러닝	Q-learning
+915	A–Z	QLoRA	quantized LoRA
+916	A–Z	RBF 커널	radial basis function kernel
+917	A–Z	ReAct	Reasoning and Acting
+918	A–Z	REINFORCE	
+919	A–Z	ReLU	rectified linear unit
+920	A–Z	ResNet	residual network
+921	A–Z	RMSNorm	root mean square normalization
+922	A–Z	RMSProp	
+923	A–Z	ROC 곡선	ROC curve
+924	A–Z	RoPE	rotary position embedding
+925	A–Z	ROUGE	
+926	A–Z	RT-2	Robotics Transformer 2
+927	A–Z	RWKV	
+928	A–Z	S4	structured state space sequence model
+929	A–Z	safetensors	
+930	A–Z	SAM	Segment Anything Model
+931	A–Z	SBOM	software bill of materials
+932	A–Z	Seq2Seq	sequence-to-sequence
+933	A–Z	SGLang	
+934	A–Z	SigLIP	
+935	A–Z	SimCLR	
+936	A–Z	SimPO	simple preference optimization
+937	A–Z	SRAM	static RAM
+938	A–Z	STRIDE	
+939	A–Z	StyleGAN	
+940	A–Z	SWE-bench	
+941	A–Z	SwiGLU	
+942	A–Z	Switch Transformer	
+943	A–Z	t-SNE	
+944	A–Z	T5	Text-to-Text Transfer Transformer
+945	A–Z	tanh	hyperbolic tangent
+946	A–Z	TensorRT-LLM	
+947	A–Z	top-k 라우팅	top-k routing
+948	A–Z	top-k 샘플링	top-k sampling
+949	A–Z	torchrun	
+950	A–Z	TPU	tensor processing unit
+951	A–Z	TRL	Transformer Reinforcement Learning
+952	A–Z	TRPO	trust region policy optimization
+953	A–Z	TruthfulQA	
+954	A–Z	U-Net	
+955	A–Z	UMAP	
+956	A–Z	VC 차원	VC dimension
+957	A–Z	VGG	VGGNet
+958	A–Z	VLA	vision–language–action model
+959	A–Z	vLLM	
+960	A–Z	VQ-VAE	vector-quantized VAE
+961	A–Z	WGAN	Wasserstein GAN
+962	A–Z	WSD 스케줄	warmup-stable-decay
+963	A–Z	Xavier 초기화	Xavier/Glorot initialization
+964	A–Z	XGBoost	
+965	A–Z	XOR 문제	XOR problem
+966	A–Z	YaRN	
+967	A–Z	z-손실	z-loss
+968	A–Z	ZeRO	Zero Redundancy Optimizer
+969	A–Z	μP	maximal update parametrization

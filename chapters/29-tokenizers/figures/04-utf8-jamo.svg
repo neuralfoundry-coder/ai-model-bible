@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380.0" y="32.0" font-size="19" font-weight="700" text-anchor="middle" fill="#0F172A">&#x27;학&#x27; 한 글자: 코드포인트 하나, UTF-8 3바이트, 자모 셋</text>
+<rect x="30.0" y="70.0" width="200.0" height="70.0" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="130.0" y="100.1" font-size="15" font-weight="700" text-anchor="middle" fill="#0F172A">유니코드 코드포인트</text>
+<text x="130.0" y="120.4" font-size="15" font-weight="400" text-anchor="middle" fill="#0F172A">U+D559</text>
+<rect x="280.0" y="70.0" width="450.0" height="70.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="505.0" y="100.5" font-size="14" font-weight="700" text-anchor="middle" fill="#0F172A">UTF-8 3바이트: 1110xxxx 10xxxxxx 10xxxxxx</text>
+<text x="505.0" y="119.4" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">0xED 0x95 0x99  =  237, 149, 153</text>
+<line x1="230.0" y1="105.0" x2="278.0" y2="105.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<text x="30.0" y="175.0" font-size="14" font-weight="400" text-anchor="start" fill="#0F172A">음절 번호 = (초성×21 + 중성)×28 + 종성,   코드포인트 = 0xAC00 + 음절 번호</text>
+<text x="30.0" y="200.0" font-size="13" font-weight="400" text-anchor="start" fill="#64748B">학: 초성 ㅎ(18), 중성 ㅏ(0), 종성 ㄱ(1) → (18×21 + 0)×28 + 1 = 10,585 → 0xAC00 + 10,585 = 0xD559</text>
+<rect x="120.0" y="230.0" width="150.0" height="80.0" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="195.0" y="265.1" font-size="15" font-weight="700" text-anchor="middle" fill="#0F172A">ㅎ</text>
+<text x="195.0" y="285.4" font-size="15" font-weight="400" text-anchor="middle" fill="#0F172A">U+1112 (NFD)</text>
+<rect x="310.0" y="230.0" width="150.0" height="80.0" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="385.0" y="265.1" font-size="15" font-weight="700" text-anchor="middle" fill="#0F172A">ㅏ</text>
+<text x="385.0" y="285.4" font-size="15" font-weight="400" text-anchor="middle" fill="#0F172A">U+1161 (NFD)</text>
+<rect x="500.0" y="230.0" width="150.0" height="80.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="575.0" y="265.1" font-size="15" font-weight="700" text-anchor="middle" fill="#0F172A">ㄱ</text>
+<text x="575.0" y="285.4" font-size="15" font-weight="400" text-anchor="middle" fill="#0F172A">U+11A8 (NFD)</text>
+<text x="380.0" y="338.0" font-size="13" font-weight="400" text-anchor="middle" fill="#DC2626">NFC(완성형 1개)와 NFD(자모 3개)는 화면에서 같아 보이지만 바이트열이 다르다</text>
+</svg>

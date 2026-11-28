@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif"><rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">채점 규칙이 바꾸는 최적 전략: 기권 허용 채점 (실측)</text>
+<text x="40" y="98" font-size="14" font-weight="700">오답 감점 0</text><text x="40" y="118" font-size="12" fill="#64748B">최적 임계값 t=0.00</text>
+<rect x="200" y="80" width="480" height="22" rx="4" fill="#2563EB"/><text x="685" y="96" font-size="12">응답률 1.000</text>
+<rect x="200" y="108" width="242" height="22" rx="4" fill="#DC2626"/><text x="447" y="124" font-size="12">응답 중 오답률 0.504</text>
+<text x="40" y="178" font-size="14" font-weight="700">오답 감점 1</text><text x="40" y="198" font-size="12" fill="#64748B">최적 임계값 t=0.55</text>
+<rect x="200" y="160" width="204" height="22" rx="4" fill="#2563EB"/><text x="409" y="176" font-size="12">응답률 0.424</text>
+<rect x="200" y="188" width="132" height="22" rx="4" fill="#DC2626"/><text x="337" y="204" font-size="12">응답 중 오답률 0.276</text>
+<text x="40" y="258" font-size="14" font-weight="700">오답 감점 3</text><text x="40" y="278" font-size="12" fill="#64748B">최적 임계값 t=0.76</text>
+<rect x="200" y="240" width="68" height="22" rx="4" fill="#2563EB"/><text x="273" y="256" font-size="12">응답률 0.142</text>
+<rect x="200" y="268" width="67" height="22" rx="4" fill="#DC2626"/><text x="272" y="284" font-size="12">응답 중 오답률 0.139</text>
+<text x="380" y="320" text-anchor="middle" font-size="12" fill="#475569">기권에 0점, 오답에 0점이면 "항상 답하기"가 최적이다. 오답 감점 k이면 확신도 k/(1+k) 이상일 때만 답하는 것이 최적.</text></svg>

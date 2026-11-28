@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Pretendard, sans-serif">
+<rect width="760" height="430" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">에이전트 RL 환경: 롤아웃 샌드박스와 정책이 손댈 수 없는 검증기</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<rect x="20" y="60" width="170" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="105.0" y="84.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E40AF">학습기</text>
+<text x="105.0" y="106.0" text-anchor="middle" font-size="11" fill="#334155">정책 갱신(GRPO 등)</text>
+<text x="105.0" y="122.0" text-anchor="middle" font-size="11" fill="#334155">관찰 토큰 마스킹</text>
+<rect x="20" y="180" width="170" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="105.0" y="204.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E40AF">과제 풀</text>
+<text x="105.0" y="226.0" text-anchor="middle" font-size="11" fill="#334155">이슈·웹 과제·OS 과제</text>
+<text x="105.0" y="242.0" text-anchor="middle" font-size="11" fill="#334155">난이도 커리큘럼</text>
+<rect x="230" y="54" width="300" height="316" rx="12" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="380" y="74" text-anchor="middle" font-size="12" fill="#10B981" font-weight="700">롤아웃 샌드박스 × 수천 개</text>
+<rect x="250" y="90" width="260" height="60" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380.0" y="117.0" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">정책 모델</text>
+<text x="380.0" y="139.0" text-anchor="middle" font-size="11" fill="#334155">행동(도구 호출) 생성</text>
+<rect x="250" y="175" width="260" height="60" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="380.0" y="202.0" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">환경</text>
+<text x="380.0" y="224.0" text-anchor="middle" font-size="11" fill="#334155">저장소·브라우저·VM 복제본</text>
+<rect x="250" y="260" width="260" height="90" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="380.0" y="286.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">격리</text>
+<text x="380.0" y="308.0" text-anchor="middle" font-size="11" fill="#334155">외부 네트워크 차단·허용 목록</text>
+<text x="380.0" y="324.0" text-anchor="middle" font-size="11" fill="#334155">실제 자격 증명 없음</text>
+<text x="380.0" y="340.0" text-anchor="middle" font-size="11" fill="#334155">시간·자원 한도</text>
+<line x1="380" y1="150" x2="380" y2="175" stroke="#64748B" stroke-width="2" marker-end="url(#agray)" marker-start="url(#agray)"/>
+<rect x="570" y="90" width="170" height="90" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="655.0" y="116.0" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">검증기</text>
+<text x="655.0" y="138.0" text-anchor="middle" font-size="11" fill="#334155">숨은 테스트</text>
+<text x="655.0" y="154.0" text-anchor="middle" font-size="11" fill="#334155">읽기 전용 위치</text>
+<text x="655.0" y="170.0" text-anchor="middle" font-size="11" fill="#DC2626">정책 접근 불가</text>
+<rect x="570" y="220" width="170" height="90" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="655.0" y="246.0" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">감시</text>
+<text x="655.0" y="268.0" text-anchor="middle" font-size="11" fill="#334155">보상 급등 표본 검토</text>
+<text x="655.0" y="284.0" text-anchor="middle" font-size="11" fill="#334155">diff 범위 검사</text>
+<text x="655.0" y="300.0" text-anchor="middle" font-size="11" fill="#334155">CoT 감시(탐지용)</text>
+<line x1="510" y1="205" x2="570" y2="140" stroke="#7C3AED" stroke-width="2" marker-end="url(#apurple)"/>
+<path d="M 655 90 L 655 44 L 105 44 L 105 58" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#apurple)"/>
+<text x="625" y="62" text-anchor="middle" font-size="11" fill="#7C3AED" font-weight="700">보상</text>
+<line x1="190" y1="215" x2="250" y2="205" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="510" y1="300" x2="570" y2="270" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#apurple)"/>
+<text x="380" y="400" text-anchor="middle" font-size="12" fill="#334155">검증기와 감시는 샌드박스 밖에 있다. 정책은 결과만 바꿀 수 있고 채점 방식은 바꿀 수 없어야 한다.</text>
+</svg>

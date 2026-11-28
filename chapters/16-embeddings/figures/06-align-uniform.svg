@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">좋은 표현의 두 조건: 정렬(짝끼리 가깝게)과 균일성(고르게 퍼지게)</text>
+<g font-size="13" text-anchor="middle">
+<circle cx="130" cy="160" r="85" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<g fill="#2563EB"><circle cx="128" cy="76" r="5"/><circle cx="135" cy="77" r="5"/><circle cx="122" cy="78" r="5"/><circle cx="140" cy="79" r="5"/><circle cx="117" cy="80" r="5"/></g>
+<text x="130" y="275" font-weight="700" fill="#DC2626">① 붕괴</text><text x="130" y="295" font-size="12">정렬 완벽, 균일성 최악</text>
+<circle cx="380" cy="160" r="85" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<g fill="#2563EB"><circle cx="380" cy="75" r="5"/><circle cx="460" cy="190" r="5"/><circle cx="300" cy="190" r="5"/></g>
+<g fill="#F59E0B"><circle cx="440" cy="100" r="5"/><circle cx="335" cy="230" r="5"/><circle cx="315" cy="110" r="5"/></g>
+<g stroke="#64748B" stroke-dasharray="4 3" stroke-width="1.5"><line x1="380" y1="75" x2="335" y2="230"/><line x1="460" y1="190" x2="315" y2="110"/><line x1="300" y1="190" x2="440" y2="100"/></g>
+<text x="380" y="275" font-weight="700" fill="#DC2626">② 무작위</text><text x="380" y="295" font-size="12">균일성 좋음, 짝이 멀다</text>
+<circle cx="630" cy="160" r="85" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<g fill="#2563EB"><circle cx="630" cy="75" r="5"/><circle cx="640" cy="77" r="5"/></g>
+<g fill="#F59E0B"><circle cx="712" cy="180" r="5"/><circle cx="708" cy="192" r="5"/></g>
+<g fill="#10B981"><circle cx="560" cy="205" r="5"/><circle cx="552" cy="194" r="5"/></g>
+<g fill="#7C3AED"><circle cx="580" cy="95" r="5"/><circle cx="572" cy="103" r="5"/></g>
+<text x="630" y="275" font-weight="700" fill="#047857">③ 목표</text><text x="630" y="295" font-size="12">짝은 붙고, 서로 다른 것은 퍼진다</text>
+</g>
+<text x="380" y="320" text-anchor="middle" font-size="12.5" fill="#64748B">원은 정규화된 임베딩이 사는 초구면(2차원으로 그림). 같은 색 = 같은 원본의 두 보기 [Wang 2020]</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">온도와 √d_k: 확신의 날카로움을 조절하는 손잡이</text>
+<g font-size="14" text-anchor="middle">
+<text x="140" y="70" font-weight="700">온도 0.5 (날카롭다)</text><text x="380" y="70" font-weight="700">온도 1</text><text x="620" y="70" font-weight="700">온도 2 (뭉툭하다)</text>
+</g>
+<g fill="#2563EB">
+<rect x="70" y="105" width="40" height="173"/><rect x="120" y="255" width="40" height="23" fill="#F59E0B"/><rect x="170" y="275" width="40" height="3" fill="#10B981"/>
+<rect x="310" y="145" width="40" height="133"/><rect x="360" y="229" width="40" height="49" fill="#F59E0B"/><rect x="410" y="260" width="40" height="18" fill="#10B981"/>
+<rect x="550" y="177" width="40" height="101"/><rect x="600" y="217" width="40" height="61" fill="#F59E0B"/><rect x="650" y="241" width="40" height="37" fill="#10B981"/>
+</g>
+<line x1="50" y1="278" x2="230" y2="278" stroke="#64748B" stroke-width="2"/><line x1="290" y1="278" x2="470" y2="278" stroke="#64748B" stroke-width="2"/><line x1="530" y1="278" x2="710" y2="278" stroke="#64748B" stroke-width="2"/>
+<g font-size="13" text-anchor="middle" fill="#334155">
+<text x="90" y="98">.867</text><text x="140" y="248">.117</text><text x="190" y="268">.016</text>
+<text x="330" y="138">.665</text><text x="380" y="222">.245</text><text x="430" y="253">.090</text>
+<text x="570" y="170">.506</text><text x="620" y="210">.307</text><text x="670" y="234">.186</text>
+</g>
+<text x="380" y="308" text-anchor="middle" font-size="14" fill="#475569">같은 점수 (2, 1, 0)을 온도로 나눈 뒤 소프트맥스한 실제 값. √d_k로 나누기는 "온도를 √d_k로 맞추는 일"이다.</text>
+</svg>

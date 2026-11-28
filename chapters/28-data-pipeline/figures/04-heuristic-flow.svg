@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380.0" y="32.0" font-size="19" font-weight="700" text-anchor="middle" fill="#0F172A">휴리스틱 필터: 싼 검사부터 차례로, 하나라도 걸리면 버린다</text>
+<rect x="30.0" y="80.0" width="124.0" height="80.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="92.0" y="116.1" font-size="12" font-weight="700" text-anchor="middle" fill="#0F172A">길이</text>
+<text x="92.0" y="132.3" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">단어 50개 미만?</text>
+<line x1="154.0" y1="120.0" x2="174.0" y2="120.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="92.0" y1="160.0" x2="92.0" y2="220.0" stroke="#DC2626" stroke-width="2" marker-end="url(#ar)"/>
+<text x="100.0" y="196.0" font-size="12" font-weight="400" text-anchor="start" fill="#DC2626">예</text>
+<rect x="176.0" y="80.0" width="124.0" height="80.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="238.0" y="116.1" font-size="12" font-weight="700" text-anchor="middle" fill="#0F172A">기호 비율</text>
+<text x="238.0" y="132.3" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">#, … 가 10% 초과?</text>
+<line x1="300.0" y1="120.0" x2="320.0" y2="120.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="238.0" y1="160.0" x2="238.0" y2="220.0" stroke="#DC2626" stroke-width="2" marker-end="url(#ar)"/>
+<text x="246.0" y="196.0" font-size="12" font-weight="400" text-anchor="start" fill="#DC2626">예</text>
+<rect x="322.0" y="80.0" width="124.0" height="80.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="384.0" y="116.1" font-size="12" font-weight="700" text-anchor="middle" fill="#0F172A">줄 끝 구두점</text>
+<text x="384.0" y="132.3" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">구두점 줄 12% 미만?</text>
+<line x1="446.0" y1="120.0" x2="466.0" y2="120.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="384.0" y1="160.0" x2="384.0" y2="220.0" stroke="#DC2626" stroke-width="2" marker-end="url(#ar)"/>
+<text x="392.0" y="196.0" font-size="12" font-weight="400" text-anchor="start" fill="#DC2626">예</text>
+<rect x="468.0" y="80.0" width="124.0" height="80.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="530.0" y="116.1" font-size="12" font-weight="700" text-anchor="middle" fill="#0F172A">반복률</text>
+<text x="530.0" y="132.3" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">중복 줄 30% 초과?</text>
+<line x1="592.0" y1="120.0" x2="612.0" y2="120.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="530.0" y1="160.0" x2="530.0" y2="220.0" stroke="#DC2626" stroke-width="2" marker-end="url(#ar)"/>
+<text x="538.0" y="196.0" font-size="12" font-weight="400" text-anchor="start" fill="#DC2626">예</text>
+<rect x="614.0" y="80.0" width="124.0" height="80.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="676.0" y="116.1" font-size="12" font-weight="700" text-anchor="middle" fill="#0F172A">한국어 지표</text>
+<text x="676.0" y="132.3" font-size="12" font-weight="400" text-anchor="middle" fill="#0F172A">한글·자모 비율</text>
+<line x1="676.0" y1="160.0" x2="676.0" y2="220.0" stroke="#DC2626" stroke-width="2" marker-end="url(#ar)"/>
+<text x="684.0" y="196.0" font-size="12" font-weight="400" text-anchor="start" fill="#DC2626">예</text>
+<line x1="738.0" y1="120.0" x2="752.0" y2="120.0" stroke="#10B981" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="30.0" y="222.0" width="710.0" height="46.0" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="385.0" y="249.9" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">버림 (규칙에 걸린 문서)  — 메뉴·스팸·자동 생성 페이지·빈 페이지</text>
+<rect x="450.0" y="290.0" width="290.0" height="50.0" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="595.0" y="319.9" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">통과 → 중복 제거 단계로</text>
+<text x="30.0" y="316.0" font-size="13" font-weight="400" text-anchor="start" fill="#64748B">임계값은 예시. 데이터셋마다 소거 실험으로 정한다.</text>
+</svg>

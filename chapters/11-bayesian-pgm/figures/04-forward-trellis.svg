@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">순방향 알고리즘 격자: 관측 6, 6, 1 (풀이 예제 11-4)</text>
+<g font-size="14" text-anchor="middle">
+<text x="70" y="128" fill="#2563EB" font-weight="700">공정 F</text>
+<text x="70" y="258" fill="#DC2626" font-weight="700">조작 L</text>
+<text x="210" y="70" font-weight="700">t=1 · 눈 6</text><text x="420" y="70" font-weight="700">t=2 · 눈 6</text><text x="630" y="70" font-weight="700">t=3 · 눈 1</text>
+<g stroke="#94A3B8" stroke-width="2" marker-end="url(#ar)">
+<line x1="275" y1="123" x2="353" y2="123"/><line x1="275" y1="253" x2="353" y2="253"/>
+<line x1="275" y1="135" x2="353" y2="240"/><line x1="275" y1="240" x2="353" y2="135"/>
+<line x1="485" y1="123" x2="563" y2="123"/><line x1="485" y1="253" x2="563" y2="253"/>
+<line x1="485" y1="135" x2="563" y2="240"/><line x1="485" y1="240" x2="563" y2="135"/></g>
+<g>
+<rect x="145" y="98" width="130" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="210" y="128">0.083333</text>
+<rect x="145" y="228" width="130" height="50" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="210" y="258">0.250000</text>
+<rect x="355" y="98" width="130" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="420" y="128">0.017361</text>
+<rect x="355" y="228" width="130" height="50" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="420" y="258">0.114583</text>
+<rect x="565" y="98" width="130" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="630" y="128">0.004659</text>
+<rect x="565" y="228" width="130" height="50" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="630" y="258">0.010399</text>
+</g>
+<text x="314" y="112" font-size="11" fill="#475569">0.95</text><text x="314" y="295" font-size="11" fill="#475569">0.90</text>
+<text x="290" y="160" font-size="12" fill="#475569" paint-order="stroke" stroke="#F8FAFC" stroke-width="5">0.05</text><text x="290" y="226" font-size="12" fill="#475569" paint-order="stroke" stroke="#F8FAFC" stroke-width="5">0.10</text>
+<text x="210" y="305" font-size="12" fill="#334155">P(L|x) = 0.750</text><text x="420" y="305" font-size="12" fill="#334155">P(L|x) = 0.868</text><text x="630" y="305" font-size="12" fill="#334155">P(L|x) = 0.691</text>
+<text x="380" y="340" fill="#334155">각 칸 = (이전 두 칸 × 전이 확률의 합) × 방출 확률   ·   합계 p(x₁:₃) = 0.015058</text>
+<text x="380" y="364" font-size="12" fill="#7C3AED">경로 8개를 나열해도 같은 값 — 격자는 공통 부분합을 재사용할 뿐이다</text>
+</g>
+</svg>

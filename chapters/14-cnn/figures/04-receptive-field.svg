@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" viewBox="0 0 760 300"><rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">3×3 합성곱을 쌓으면 수용 영역이 3 → 5 → 7로 넓어진다</text>
+<g stroke="#CBD5E1" stroke-width="1"><path d="M60 230H700"/></g>
+<g font-size="13.5">
+<text x="40" y="250" fill="#64748B">입력</text>
+<g fill="#FFFFFF" stroke="#94A3B8">
+<rect x="100" y="230" width="40" height="30"/><rect x="160" y="230" width="40" height="30" fill="#DBEAFE"/><rect x="220" y="230" width="40" height="30" fill="#DBEAFE"/><rect x="280" y="230" width="40" height="30" fill="#DBEAFE"/><rect x="340" y="230" width="40" height="30" fill="#DBEAFE"/><rect x="400" y="230" width="40" height="30" fill="#DBEAFE"/><rect x="460" y="230" width="40" height="30" fill="#DBEAFE"/><rect x="520" y="230" width="40" height="30" fill="#DBEAFE"/><rect x="580" y="230" width="40" height="30"/>
+</g>
+<text x="40" y="185" fill="#64748B">1층</text>
+<g fill="#D1FAE5" stroke="#10B981"><rect x="220" y="165" width="40" height="30"/><rect x="280" y="165" width="40" height="30"/><rect x="340" y="165" width="40" height="30"/><rect x="400" y="165" width="40" height="30"/><rect x="460" y="165" width="40" height="30"/></g>
+<text x="40" y="120" fill="#64748B">2층</text>
+<g fill="#FEF3C7" stroke="#F59E0B"><rect x="280" y="100" width="40" height="30"/><rect x="340" y="100" width="40" height="30"/><rect x="400" y="100" width="40" height="30"/></g>
+<text x="40" y="65" fill="#64748B">3층</text>
+<rect x="340" y="45" width="40" height="30" fill="#2563EB" stroke="#1E40AF"/>
+<g stroke="#64748B" stroke-width="1.5" fill="none"><path d="M345 75L300 100M360 75V100M375 75L420 100"/><path d="M285 130L240 165M300 130V165M375 130L360 165M415 130L480 165"/><path d="M225 195L180 230M480 195L540 230"/></g>
+<g fill="#334155"><text x="560" y="65">출력 한 칸</text><text x="520" y="120">→ 3칸을 봄</text><text x="560" y="185">→ 5칸</text><text x="640" y="250">→ 7칸</text></g>
+<text x="380" y="288" text-anchor="middle" fill="#64748B" font-size="12.5">r = 1 + Σ(k−1)·(앞선 보폭의 곱). 보폭 2 층을 지나면 이후 층마다 4칸씩 넓어진다</text>
+</g></svg>

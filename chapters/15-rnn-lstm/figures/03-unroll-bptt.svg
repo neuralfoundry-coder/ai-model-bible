@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#334155"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#DC2626"/></marker></defs>
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">순환을 시간 축으로 펼치면 가중치를 공유하는 깊은 망이 된다</text>
+<g font-size="14" text-anchor="middle">
+<rect x="40" y="130" width="80" height="50" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/><text x="80" y="160">RNN 셀</text>
+<path d="M120,145 C160,145 160,95 80,95 C20,95 20,130 50,130" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="140" y="90" font-size="12" fill="#64748B">W_hh</text>
+<text x="80" y="230">xₜ</text><path d="M80,215V182" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<text x="185" y="160" font-size="26" fill="#64748B">=</text>
+<g fill="#EFF6FF" stroke="#2563EB" stroke-width="2"><rect x="230" y="130" width="80" height="50" rx="10"/><rect x="360" y="130" width="80" height="50" rx="10"/><rect x="490" y="130" width="80" height="50" rx="10"/><rect x="640" y="130" width="80" height="50" rx="10"/></g>
+<text x="270" y="160">h₁</text><text x="400" y="160">h₂</text><text x="530" y="160">h₃</text><text x="680" y="160">h_T</text><text x="605" y="160" fill="#64748B">…</text>
+<text x="270" y="230">x₁</text><text x="400" y="230">x₂</text><text x="530" y="230">x₃</text><text x="680" y="230">x_T</text>
+<text x="270" y="80">y₁</text><text x="400" y="80">y₂</text><text x="530" y="80">y₃</text><text x="680" y="80">손실 L</text>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M310,155H358"/><path d="M440,155H488"/><path d="M570,155H590"/><path d="M620,155H638"/>
+<path d="M270,215V182"/><path d="M400,215V182"/><path d="M530,215V182"/><path d="M680,215V182"/>
+<path d="M270,130V90"/><path d="M400,130V90"/><path d="M530,130V90"/><path d="M680,130V90"/></g>
+<text x="335" y="148" font-size="11" fill="#64748B">W_hh</text><text x="465" y="148" font-size="11" fill="#64748B">W_hh</text>
+<g stroke="#DC2626" stroke-width="2" fill="none" stroke-dasharray="6 4" marker-end="url(#r)"><path d="M660,260 H290"/></g>
+<text x="475" y="282" fill="#DC2626" font-size="13">BPTT: 기울기가 거꾸로 흐르며 매 단계 W_hh와 tanh′을 곱한다</text>
+<text x="475" y="308" fill="#64748B" font-size="12">잘린 BPTT는 이 화살표를 k단계(실습에서는 64자)에서 끊는다</text>
+</g></svg>

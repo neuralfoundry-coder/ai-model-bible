@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">base가 작으면 가장 느린 바늘도 금방 한 바퀴 돈다</text>
+<g font-size="14">
+<text x="40" y="80" font-weight="700" fill="#DC2626">base 100 · 주기 약 585 토큰</text>
+<rect x="40" y="92" width="680" height="34" rx="10" fill="#fff" stroke="#DC2626" stroke-width="2"/>
+<g fill="#FECACA" stroke="#DC2626" stroke-width="1">
+<rect x="40" y="92" width="49" height="34"/><rect x="138" y="92" width="49" height="34"/><rect x="236" y="92" width="49" height="34"/><rect x="334" y="92" width="49" height="34"/><rect x="432" y="92" width="49" height="34"/><rect x="530" y="92" width="49" height="34"/><rect x="628" y="92" width="49" height="34"/>
+</g>
+<text x="40" y="150" fill="#475569" font-size="12">0</text><text x="680" y="150" fill="#475569" font-size="12">8,000 토큰</text>
+<text x="40" y="172" fill="#475569" font-size="13">약 14바퀴 → 585 토큰 떨어진 두 위치가 "같은 각도"로 보여 헷갈린다</text>
+<text x="40" y="216" font-weight="700" fill="#10B981">base 500,000 · 주기 약 256만 토큰</text>
+<rect x="40" y="228" width="680" height="34" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/>
+<rect x="40" y="228" width="3" height="34" fill="#10B981"/>
+<text x="40" y="286" fill="#475569" font-size="12">0</text><text x="680" y="286" fill="#475569" font-size="12">8,000 토큰</text>
+<text x="40" y="308" fill="#475569" font-size="13">8,000 토큰 동안 한 바퀴의 0.3%만 돈다 → 먼 위치도 서로 구별된다</text>
+</g>
+</svg>

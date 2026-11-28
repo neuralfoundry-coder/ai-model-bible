@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">손실 스파이크 대응 흐름</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="70" width="160" height="80" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<text x="100" y="100" font-weight="700" fill="#2563EB">1. 감시</text><text x="100" y="122">기울기 노름·로짓 최댓값</text><text x="100" y="140">업데이트/가중치 비</text>
+<rect x="210" y="70" width="160" height="80" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+<text x="290" y="100" font-weight="700" fill="#F59E0B">2. 자동 건너뛰기</text><text x="290" y="122">노름 &gt; 이동평균×k</text><text x="290" y="140">이면 스텝 생략</text>
+<rect x="400" y="70" width="160" height="80" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+<text x="480" y="100" font-weight="700" fill="#DC2626">3. 되돌리기</text><text x="480" y="122">정상 체크포인트로</text><text x="480" y="140">LR↓·데이터 순서 변경</text>
+<rect x="590" y="70" width="150" height="80" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<text x="665" y="100" font-weight="700" fill="#7C3AED">4. 원인 수정</text><text x="665" y="122">QK-Norm · z-loss</text><text x="665" y="140">β₂ · ε · 웜업</text>
+</g>
+<g stroke="#64748B" stroke-width="2" marker-end="url(#a)"><line x1="180" y1="110" x2="208" y2="110"/><line x1="370" y1="110" x2="398" y2="110"/><line x1="560" y1="110" x2="588" y2="110"/></g>
+<path d="M665,150 L665,200 L100,200 L100,152" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="380" y="220" text-anchor="middle" font-size="13" fill="#64748B">고친 뒤 다시 감시 (반복되면 아키텍처·하이퍼파라미터 수준에서 해결)</text>
+<rect x="40" y="250" width="680" height="90" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="60" y="278" font-size="14">사례: OPT-175B 학습 일지 — 발산 시 체크포인트로 되돌아가 LR을 낮추고 재시작 반복</text>
+<text x="60" y="304" font-size="14">사례: PaLM — 스파이크 약 100스텝 전 체크포인트로 돌아가 배치 약 200~500개 건너뜀</text>
+<text x="60" y="330" font-size="14">사례: OLMo 2 — QK-Norm·z-loss·정규화 순서 변경으로 스파이크 자체를 줄임</text>
+</svg>

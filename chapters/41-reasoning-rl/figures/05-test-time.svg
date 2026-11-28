@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif">
+<rect width="760" height="320" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">테스트 시간 계산을 쓰는 세 가지 방법</text>
+<g font-size="13" text-anchor="middle">
+<g stroke-width="2" fill="#FFF"><rect x="20" y="55" width="230" height="230" rx="10" stroke="#2563EB"/><rect x="265" y="55" width="230" height="230" rx="10" stroke="#F59E0B"/><rect x="510" y="55" width="230" height="230" rx="10" stroke="#7C3AED"/></g>
+<text x="135" y="80" font-weight="700" fill="#2563EB">① 병렬: 다수결</text>
+<text x="380" y="80" font-weight="700" fill="#B45309">② 병렬: 검증기 best-of-N</text>
+<text x="625" y="80" font-weight="700" fill="#7C3AED">③ 순차: 길게 생각하기</text>
+<g fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5">
+<rect x="45" y="100" width="180" height="24" rx="6"/><rect x="45" y="130" width="180" height="24" rx="6"/><rect x="45" y="160" width="180" height="24" rx="6"/><rect x="45" y="190" width="180" height="24" rx="6"/></g>
+<text x="135" y="117">풀이 1 → 42</text><text x="135" y="147">풀이 2 → 42</text><text x="135" y="177">풀이 3 → 17</text><text x="135" y="207">풀이 4 → 42</text>
+<text x="135" y="240" font-weight="700">가장 많은 답: 42</text><text x="135" y="262" fill="#64748B">검증기 불필요 · 답을 비교할 수 있어야</text>
+<g fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5">
+<rect x="290" y="100" width="180" height="24" rx="6"/><rect x="290" y="130" width="180" height="24" rx="6"/><rect x="290" y="160" width="180" height="24" rx="6"/><rect x="290" y="190" width="180" height="24" rx="6"/></g>
+<text x="380" y="117">풀이 1 · 점수 0.2</text><text x="380" y="147">풀이 2 · 점수 0.9</text><text x="380" y="177">풀이 3 · 점수 0.4</text><text x="380" y="207">풀이 4 · 점수 0.6</text>
+<text x="380" y="240" font-weight="700">최고 점수: 풀이 2</text><text x="380" y="262" fill="#64748B">검증기(테스트·PRM) 품질이 한계</text>
+<rect x="535" y="100" width="180" height="114" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5"/>
+<text x="625" y="124">풀어 보니 42…</text><text x="625" y="148">잠깐, 단위를 다시 보면</text><text x="625" y="172">다른 방법으로 검산</text><text x="625" y="196">→ 최종 42</text>
+<text x="625" y="240" font-weight="700">한 줄기 긴 사고</text><text x="625" y="262" fill="#64748B">o1·R1 방식 · RL로 학습</text>
+</g>
+<text x="380" y="308" text-anchor="middle" font-size="12" fill="#64748B">실제 시스템은 ③으로 길게 생각한 풀이를 ①·②로 여러 개 묶기도 한다</text>
+</svg>

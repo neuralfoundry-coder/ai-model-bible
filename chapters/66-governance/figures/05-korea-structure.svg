@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><rect width="760" height="360" fill="#F8FAFC"/><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">한국 인공지능기본법: 진흥과 신뢰의 두 기둥</text>
+<rect x="230" y="50" width="300" height="50" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="380.0" y="80.0" text-anchor="middle" font-size="14" font-weight="700">국가인공지능전략위원회 · 기본계획</text>
+<rect x="40" y="140" width="320" height="150" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="200.0" y="220.0" text-anchor="middle" font-size="14" font-weight="700"></text>
+<text x="200" y="168" text-anchor="middle" font-size="15" font-weight="700">진흥</text>
+<text x="200" y="196" text-anchor="middle" font-size="12">R&amp;D·학습용 데이터·데이터센터</text><text x="200" y="218" text-anchor="middle" font-size="12">중소기업·창업, 전문 인력</text><text x="200" y="240" text-anchor="middle" font-size="12">국제 협력, 표준화</text>
+<rect x="400" y="140" width="320" height="150" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="560.0" y="220.0" text-anchor="middle" font-size="14" font-weight="700"></text>
+<text x="560" y="168" text-anchor="middle" font-size="15" font-weight="700">신뢰 기반</text>
+<text x="560" y="196" text-anchor="middle" font-size="12">고지·생성물 표시(딥페이크 명확 표시)</text><text x="560" y="218" text-anchor="middle" font-size="12">고영향 AI 사업자 책무·영향평가 노력</text><text x="560" y="240" text-anchor="middle" font-size="12">고성능(연산량 기준) AI 안전성 확보</text><text x="560" y="262" text-anchor="middle" font-size="12">해외 사업자 국내대리인</text>
+<line x1="330" y1="100" x2="220" y2="136" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="430" y1="100" x2="540" y2="136" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="40" y="305" width="680" height="40" rx="10" fill="#fff" stroke="#DC2626"/><text x="380" y="330" text-anchor="middle" font-size="13">제재: 최대 3,000만 원 과태료 · 시행 초기 최소 1년 계도기간(의무 자체는 2026.1.22부터 시행)</text></svg>

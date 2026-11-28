@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="18" font-weight="700">원격 GPU 서버 작업 흐름</text>
+<rect x="30" y="80" width="200" height="190" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="130" y="108" text-anchor="middle" font-size="15" font-weight="700">내 노트북</text>
+<text x="130" y="140" text-anchor="middle" font-size="13">터미널 / VS Code</text>
+<text x="130" y="165" text-anchor="middle" font-size="13">브라우저</text>
+<text x="130" y="185" text-anchor="middle" font-size="12" fill="#475569">localhost:6006 (텐서보드)</text>
+<text x="130" y="230" text-anchor="middle" font-size="12" fill="#475569">덮어도 학습은 계속</text>
+<rect x="300" y="80" width="230" height="190" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="415" y="108" text-anchor="middle" font-size="15" font-weight="700">GPU 서버</text>
+<rect x="320" y="125" width="190" height="60" rx="10" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+<text x="415" y="150" text-anchor="middle" font-size="13" font-weight="700">tmux 세션</text>
+<text x="415" y="170" text-anchor="middle" font-size="12">python train.py | tee log</text>
+<text x="415" y="210" text-anchor="middle" font-size="12">tensorboard --port 6006</text>
+<text x="415" y="232" text-anchor="middle" font-size="12">nvidia-smi -l 5</text>
+<rect x="590" y="110" width="150" height="130" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="665" y="145" text-anchor="middle" font-size="15" font-weight="700">객체 스토리지</text>
+<text x="665" y="172" text-anchor="middle" font-size="12">체크포인트</text>
+<text x="665" y="192" text-anchor="middle" font-size="12">로그·결과</text>
+<text x="665" y="212" text-anchor="middle" font-size="12">(S3 / GCS)</text>
+<g stroke="#64748B" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="232" y1="140" x2="296" y2="140"/><line x1="298" y1="200" x2="234" y2="200"/><line x1="532" y1="175" x2="586" y2="175"/></g>
+<text x="265" y="130" text-anchor="middle" font-size="12" fill="#334155">SSH</text>
+<text x="265" y="222" text-anchor="middle" font-size="12" fill="#334155">-L 터널</text>
+<rect x="150" y="295" width="460" height="44" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="380" y="322" text-anchor="middle" font-size="13" fill="#5B21B6">방어: 공용 포트로 열지 말고 SSH 터널로만 · 토큰은 환경변수로</text>
+</svg>

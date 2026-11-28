@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">RealNVP 결합층: 절반은 그대로, 절반은 늘리고 민다</text>
+<g font-size="14" text-anchor="middle">
+<rect x="40" y="70" width="110" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="95" y="100">x_a</text>
+<rect x="40" y="190" width="110" height="50" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="95" y="220">x_b</text>
+<rect x="270" y="125" width="150" height="60" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2"/><text x="345" y="150">신경망 s(·), t(·)</text><text x="345" y="170" font-size="12" fill="#64748B">아무 구조나 OK</text>
+<rect x="500" y="190" width="200" height="50" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="600" y="220">y_b = x_b·exp(s) + t</text>
+<rect x="500" y="70" width="200" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="600" y="100">y_a = x_a (복사)</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#a)" fill="none">
+<line x1="150" y1="95" x2="498" y2="95"/><path d="M200,95 L200,155 L268,155"/><line x1="150" y1="215" x2="498" y2="215"/><path d="M420,155 L460,155 L460,212"/>
+</g>
+<g font-size="12.5" fill="#334155" text-anchor="middle">
+<text x="380" y="268">야코비안 = [[I, 0], [∂y_b/∂x_a, diag(exp s)]] → 삼각 행렬, log|det| = Σ s(x_a)</text>
+<text x="380" y="288" fill="#64748B">역변환: x_b = (y_b − t)·exp(−s) — 신경망 s, t 자체를 뒤집을 필요가 없다. 다음 층은 a·b 역할을 바꾼다</text>
+</g></svg>

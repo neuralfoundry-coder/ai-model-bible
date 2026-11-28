@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">Post-Norm과 Pre-Norm: 정규화가 고속도로 위에 있느냐, 옆에 있느냐</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#64748B"/></marker>
+<marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#2563EB"/></marker></defs>
+<g font-size="14" text-anchor="middle">
+<!-- Post -->
+<text x="190" y="65" font-weight="700" font-size="16">Post-Norm (2017 원조)</text>
+<path d="M190,320V290" stroke="#2563EB" stroke-width="3" marker-end="url(#b)"/>
+<text x="190" y="338" font-size="13">x_l</text>
+<path d="M190,290V125" stroke="#2563EB" stroke-width="3"/>
+<path d="M190,265H290V245" fill="none" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="250" y="195" width="80" height="44" rx="10" fill="#fff" stroke="#F59E0B" stroke-width="2"/><text x="290" y="222">F</text>
+<path d="M290,195V160H202" fill="none" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="190" cy="160" r="12" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="190" y="165">+</text>
+<rect x="140" y="95" width="100" height="36" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="190" y="119" fill="#DC2626" font-weight="700">LN</text>
+<path d="M190,95V75" stroke="#2563EB" stroke-width="3" marker-end="url(#b)"/>
+<text x="80" y="200" font-size="12.5" fill="#DC2626">잔차 경로에</text><text x="80" y="218" font-size="12.5" fill="#DC2626">LN이 끼어 있음</text>
+<!-- Pre -->
+<text x="570" y="65" font-weight="700" font-size="16">Pre-Norm (GPT-2 이후)</text>
+<path d="M570,320V290" stroke="#2563EB" stroke-width="3" marker-end="url(#b)"/>
+<text x="570" y="338" font-size="13">x_l</text>
+<path d="M570,290V80" stroke="#2563EB" stroke-width="3" marker-end="url(#b)"/>
+<path d="M570,280H670V262" fill="none" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="630" y="226" width="80" height="34" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="670" y="248" fill="#7C3AED" font-weight="700">LN</text>
+<path d="M670,226V206" fill="none" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="630" y="160" width="80" height="44" rx="10" fill="#fff" stroke="#F59E0B" stroke-width="2"/><text x="670" y="187">F</text>
+<path d="M670,160V135H582" fill="none" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<circle cx="570" cy="135" r="12" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="570" y="140">+</text>
+<text x="470" y="200" font-size="12.5" fill="#2563EB">잔차 경로는</text><text x="470" y="218" font-size="12.5" fill="#2563EB">순수 항등</text>
+<line x1="380" y1="55" x2="380" y2="340" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 6"/>
+</g></svg>

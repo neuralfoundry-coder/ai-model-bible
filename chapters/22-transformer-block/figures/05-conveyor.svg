@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">잔차 스트림 = 공장의 컨베이어 벨트</text>
+<rect x="40" y="170" width="680" height="40" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="60" y="196" font-size="15" fill="#047857" font-weight="700">벨트 위의 제품(토큰 벡터) →</text>
+<path d="M700 190 L730 190" stroke="#10B981" stroke-width="3" marker-end="url(#a)"/>
+<g font-size="14" text-anchor="middle">
+<rect x="160" y="70" width="110" height="60" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="215" y="96" font-weight="700">작업대 1</text><text x="215" y="116">어텐션(회의)</text>
+<rect x="320" y="70" width="110" height="60" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="375" y="96" font-weight="700">작업대 2</text><text x="375" y="116">FFN(숙제)</text>
+<rect x="480" y="70" width="110" height="60" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="535" y="96" font-weight="700">작업대 3</text><text x="535" y="116">어텐션</text>
+<rect x="620" y="70" width="90" height="60" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="665" y="96" font-weight="700">…</text><text x="665" y="116">N층까지</text>
+</g>
+<g stroke-width="2" fill="none">
+<path d="M195 168 L195 134" stroke="#64748B" marker-end="url(#a)"/><path d="M235 134 L235 166" stroke="#7C3AED" marker-end="url(#a)"/>
+<path d="M355 168 L355 134" stroke="#64748B" marker-end="url(#a)"/><path d="M395 134 L395 166" stroke="#7C3AED" marker-end="url(#a)"/>
+<path d="M515 168 L515 134" stroke="#64748B" marker-end="url(#a)"/><path d="M555 134 L555 166" stroke="#7C3AED" marker-end="url(#a)"/>
+</g>
+<g font-size="14"><text x="60" y="250" fill="#64748B">회색 화살표: 벨트에서 제품을 읽어 간다(정규화한 사본)</text><text x="60" y="275" fill="#7C3AED">보라 화살표: 부품을 하나 덧붙여(더하기) 벨트에 돌려놓는다</text></g>
+<text x="380" y="320" text-anchor="middle" font-size="15" fill="#334155">어떤 작업대도 제품을 통째로 바꾸지 않는다. 붙이기만 한다: x ← x + f(Norm(x))</text>
+</svg>

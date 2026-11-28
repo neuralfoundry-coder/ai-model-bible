@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">모델 출처(provenance) 파이프라인: 받는 순간부터 쓰는 순간까지</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<rect x="20" y="70" width="130" height="90" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="85.0" y="104.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E40AF">수신</text>
+<text x="85.0" y="126.0" text-anchor="middle" font-size="11" fill="#334155">공식 게시자</text>
+<text x="85.0" y="142.0" text-anchor="middle" font-size="11" fill="#334155">커밋 해시 고정</text>
+<line x1="150" y1="115" x2="168" y2="115" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<rect x="168" y="70" width="130" height="90" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="233.0" y="104.0" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">검사</text>
+<text x="233.0" y="126.0" text-anchor="middle" font-size="11" fill="#334155">형식 확인·스캔</text>
+<text x="233.0" y="142.0" text-anchor="middle" font-size="11" fill="#334155">pickle→격리 변환</text>
+<line x1="298" y1="115" x2="316" y2="115" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<rect x="316" y="70" width="130" height="90" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="381.0" y="104.0" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">서명·기록</text>
+<text x="381.0" y="126.0" text-anchor="middle" font-size="11" fill="#334155">SHA-256 매니페스트</text>
+<text x="381.0" y="142.0" text-anchor="middle" font-size="11" fill="#334155">서명·AI-BOM</text>
+<line x1="446" y1="115" x2="464" y2="115" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<rect x="464" y="70" width="130" height="90" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="529.0" y="104.0" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">내부 미러</text>
+<text x="529.0" y="126.0" text-anchor="middle" font-size="11" fill="#334155">승인된 것만</text>
+<text x="529.0" y="142.0" text-anchor="middle" font-size="11" fill="#334155">읽기 전용 저장소</text>
+<line x1="594" y1="115" x2="612" y2="115" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<rect x="612" y="70" width="130" height="90" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="677.0" y="104.0" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">로드</text>
+<text x="677.0" y="126.0" text-anchor="middle" font-size="11" fill="#334155">safetensors만</text>
+<text x="677.0" y="142.0" text-anchor="middle" font-size="11" fill="#334155">해시 재확인</text>
+<rect x="20" y="200" width="720" height="70" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="380.0" y="228.0" text-anchor="middle" font-size="12" fill="#334155">어느 단계에서든 해시·서명 불일치 → 거부하고 경보. 운영 환경은 외부 허브에 직접 접속하지 않는다.</text>
+<text x="380.0" y="245.0" text-anchor="middle" font-size="12" fill="#334155">trust_remote_code 는 검토한 커밋에만, 자동 업데이트는 끈다.</text>
+</svg>

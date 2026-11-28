@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">종이 위의 어텐션 놀이: 스티커 10장 나누기</text>
+<rect x="30" y="60" width="200" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="130" y="90" text-anchor="middle" font-size="14" font-weight="700">쓰려는 단어</text><text x="130" y="113" text-anchor="middle" font-size="14">"umbrella"</text>
+<g font-size="14" text-anchor="middle">
+<rect x="270" y="60" width="105" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="322" y="100">나는</text>
+<rect x="385" y="60" width="105" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="437" y="100">어제</text>
+<rect x="500" y="60" width="105" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="552" y="100">빨간</text>
+<rect x="615" y="60" width="115" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="672" y="100">우산을</text>
+</g>
+<g fill="#10B981">
+<circle cx="322" cy="170" r="9"/>
+<circle cx="437" cy="170" r="9"/>
+<circle cx="542" cy="170" r="9"/><circle cx="562" cy="170" r="9"/>
+<circle cx="642" cy="170" r="9"/><circle cx="662" cy="170" r="9"/><circle cx="682" cy="170" r="9"/><circle cx="702" cy="170" r="9"/><circle cx="652" cy="195" r="9"/><circle cx="672" cy="195" r="9"/>
+</g>
+<g font-size="13" text-anchor="middle" fill="#047857"><text x="322" y="230">1장</text><text x="437" y="230">1장</text><text x="552" y="230">2장</text><text x="672" y="230">6장</text></g>
+<text x="130" y="180" text-anchor="middle" font-size="13" fill="#64748B">스티커 = 형광펜 잉크</text>
+<text x="130" y="200" text-anchor="middle" font-size="13" fill="#64748B">총량은 언제나 10장</text>
+<rect x="30" y="260" width="700" height="70" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="380" y="290" text-anchor="middle" font-size="14">스티커 비율 0.1 · 0.1 · 0.2 · 0.6 = 어텐션 가중치 (합이 1)</text>
+<text x="380" y="315" text-anchor="middle" font-size="13" fill="#64748B">다음 단어를 쓸 때마다 스티커를 모두 떼고 새로 나눈다</text>
+</svg>

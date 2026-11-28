@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380.0" y="32.0" font-size="19" font-weight="700" text-anchor="middle" fill="#0F172A">데이터 혼합 정하기: 작은 프록시 실험으로 큰 학습의 비율을 고른다</text>
+<rect x="20.0" y="80.0" width="200.0" height="110.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="120.0" y="113.2" font-size="13" font-weight="700" text-anchor="middle" fill="#0F172A">혼합 후보 수십~수백 개</text>
+<text x="120.0" y="130.8" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">웹 60 / 코드 20 / 수학 20</text>
+<text x="120.0" y="148.3" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">웹 70 / 코드 10 / 수학 20</text>
+<text x="120.0" y="165.9" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">…</text>
+<rect x="270.0" y="80.0" width="200.0" height="110.0" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="370.0" y="122.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0F172A">작은 모델로 짧게 학습</text>
+<text x="370.0" y="139.6" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">수천만~수억 파라미터</text>
+<text x="370.0" y="157.1" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">검증 손실·벤치마크 측정</text>
+<rect x="520.0" y="80.0" width="220.0" height="110.0" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="630.0" y="122.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0F172A">회귀/최적화로 예측</text>
+<text x="630.0" y="139.6" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">RegMix: 혼합 → 손실 회귀</text>
+<text x="630.0" y="157.1" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">DoReMi: 도메인 가중치 최적화</text>
+<line x1="220.0" y1="135.0" x2="268.0" y2="135.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="470.0" y1="135.0" x2="518.0" y2="135.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="170.0" y="220.0" width="420.0" height="56.0" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="380.0" y="252.9" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">고른 혼합으로 큰 모델 1회 학습 (+ 끝 구간 어닐링 실험)</text>
+<line x1="630.0" y1="190.0" x2="590.0" y2="222.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+</svg>

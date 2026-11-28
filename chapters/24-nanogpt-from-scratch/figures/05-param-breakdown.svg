@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 409" font-family="Pretendard, sans-serif">
+<rect width="760" height="409" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">320만 파라미터는 어디에 있나</text>
+<text x="190" y="90" text-anchor="end" font-size="14" fill="#0F172A">mlp.fc (4층)</text><rect x="200" y="70" width="380.0" height="30" rx="6" fill="#10B981"/><text x="588.0" y="90" font-size="13" fill="#334155">1,048,576 (32.7%)</text>
+<text x="190" y="132" text-anchor="end" font-size="14" fill="#0F172A">mlp.proj (4층)</text><rect x="200" y="112" width="380.0" height="30" rx="6" fill="#10B981"/><text x="588.0" y="132" font-size="13" fill="#334155">1,048,576 (32.7%)</text>
+<text x="190" y="174" text-anchor="end" font-size="14" fill="#0F172A">attn.qkv (4층)</text><rect x="200" y="154" width="285.0" height="30" rx="6" fill="#2563EB"/><text x="493.0" y="174" font-size="13" fill="#334155">786,432 (24.5%)</text>
+<text x="190" y="216" text-anchor="end" font-size="14" fill="#0F172A">attn.proj (4층)</text><rect x="200" y="196" width="95.0" height="30" rx="6" fill="#2563EB"/><text x="303.0" y="216" font-size="13" fill="#334155">262,144 (8.2%)</text>
+<text x="190" y="258" text-anchor="end" font-size="14" fill="#0F172A">위치 임베딩</text><rect x="200" y="238" width="11.9" height="30" rx="6" fill="#F59E0B"/><text x="219.9" y="258" font-size="13" fill="#334155">32,768 (1.0%)</text>
+<text x="190" y="300" text-anchor="end" font-size="14" fill="#0F172A">토큰 임베딩=출력 헤드</text><rect x="200" y="280" width="8.9" height="30" rx="6" fill="#F59E0B"/><text x="216.9" y="300" font-size="13" fill="#334155">24,576 (0.8%)</text>
+<text x="190" y="342" text-anchor="end" font-size="14" fill="#0F172A">LayerNorm 전체</text><rect x="200" y="322" width="2.0" height="30" rx="6" fill="#64748B"/><text x="210.0" y="342" font-size="13" fill="#334155">4,608 (0.1%)</text>
+<text x="380" y="386" text-anchor="middle" font-size="14" fill="#475569">합계 3,207,680개 — 블록 안의 행렬(파랑·초록)이 98%, 임베딩은 2%뿐</text></svg>

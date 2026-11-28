@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">퍼셉트론 갱신의 기하학: w에 y·x를 더하면 경계가 돈다</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker>
+<marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker>
+<marker id="o" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker></defs>
+<g transform="translate(40,55)">
+<rect width="320" height="270" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="160" y="26" text-anchor="middle" font-size="15" font-weight="700">① 갱신 전: 양성 x를 틀림</text>
+<line x1="64" y1="238" x2="256" y2="62" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="160" y1="150" x2="215" y2="210" stroke="#2563EB" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="228" y="222" fill="#1D4ED8" font-size="14">w</text>
+<circle cx="60" cy="70" r="10" fill="#F59E0B"/><text x="78" y="62" font-size="14" fill="#B45309">x (y=+1)</text>
+<text x="160" y="258" text-anchor="middle" font-size="12" fill="#64748B">w·x &lt; 0 → 음성 쪽으로 판정</text>
+</g>
+<g transform="translate(400,55)">
+<rect width="320" height="270" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="160" y="26" text-anchor="middle" font-size="15" font-weight="700">② 갱신 후: w ← w + x</text>
+<line x1="128" y1="222" x2="196" y2="69" stroke="#10B981" stroke-width="2.5"/>
+<line x1="88" y1="216" x2="256" y2="62" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="160" y1="150" x2="215" y2="210" stroke="#CBD5E1" stroke-width="2.5"/>
+<text x="226" y="214" fill="#94A3B8" font-size="13">w</text>
+<line x1="215" y1="210" x2="120" y2="134" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<text x="178" y="196" fill="#B45309" font-size="13">+x</text>
+<line x1="160" y1="150" x2="118" y2="131" stroke="#10B981" stroke-width="3" marker-end="url(#g)"/>
+<text x="128" y="160" fill="#047857" font-size="14">w′</text>
+<circle cx="60" cy="70" r="10" fill="#F59E0B"/>
+<text x="160" y="240" text-anchor="middle" font-size="12" fill="#64748B">경계(초록)가 회전해 x 쪽 점수가 ‖x‖²만큼 오른다</text>
+<text x="160" y="258" text-anchor="middle" font-size="12" fill="#64748B">한 번에 다 고쳐지지는 않을 수 있다</text>
+</g>
+</svg>

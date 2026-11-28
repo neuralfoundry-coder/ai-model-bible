@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" fill="#0F172A"><tspan font-weight="700">접두사 LM: 문제지는 자유롭게, 답안은 차례대로</tspan></text>
+<rect x="40" y="70" width="300" height="120" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="190" y="100" text-anchor="middle" font-size="16" fill="#1D4ED8"><tspan font-weight="700">문제 읽기 (접두사)</tspan></text>
+<text x="190" y="130" text-anchor="middle" font-size="14" fill="#0F172A">"다음을 요약하시오: …"</text>
+<text x="190" y="158" text-anchor="middle" font-size="14" fill="#475569">앞뒤로 몇 번이든 다시 읽기 OK</text>
+<rect x="420" y="70" width="300" height="120" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="570" y="100" text-anchor="middle" font-size="16" fill="#047857"><tspan font-weight="700">답안 쓰기 (생성)</tspan></text>
+<text x="570" y="130" text-anchor="middle" font-size="14" fill="#0F172A">한 글자씩 써 내려가기</text>
+<text x="570" y="158" text-anchor="middle" font-size="14" fill="#475569">아직 안 쓴 칸은 못 봄</text>
+<path d="M345 130 L415 130" stroke="#475569" stroke-width="3" marker-end="url(#a)"/>
+<text x="380" y="225" text-anchor="middle" font-size="15" fill="#334155">하나의 디코더 스택 + 마스크만 바꿔 인코더-디코더의 장점을 흉내 낸다.</text>
+<text x="380" y="255" text-anchor="middle" font-size="14" fill="#64748B">마스크 그림 23-2 ③ · 풀이 예제 23-A의 접두사 LM 행렬 참고</text>
+<text x="380" y="290" text-anchor="middle" font-size="14" fill="#7C3AED">T5Gemma는 UL2 또는 PrefixLM 목표로 디코더 전용 Gemma를 인코더-디코더로 개조했다.</text>
+</svg>

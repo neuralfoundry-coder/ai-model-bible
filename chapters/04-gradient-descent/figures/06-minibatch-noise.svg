@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">미니배치 크기와 기울기 추정의 흔들림 (실측, 2,000회 반복)</text>
+<line x1="120" y1="300" x2="700" y2="300" stroke="#64748B" stroke-width="2"/>
+<rect x="150" y="86.8" width="80" height="213.2" rx="6" fill="#2563EB"/>
+<text x="190" y="78.76499999999999" text-anchor="middle" font-size="14" font-weight="700" fill="#2563EB">5.82</text>
+<text x="190" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#0F172A">B = 1</text>
+<rect x="290" y="231.3" width="80" height="68.7" rx="6" fill="#2563EB"/>
+<text x="330" y="223.316" text-anchor="middle" font-size="14" font-weight="700" fill="#2563EB">1.87</text>
+<text x="330" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#0F172A">B = 10</text>
+<rect x="430" y="278.1" width="80" height="21.9" rx="6" fill="#2563EB"/>
+<text x="470" y="270.055" text-anchor="middle" font-size="14" font-weight="700" fill="#2563EB">0.60</text>
+<text x="470" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#0F172A">B = 100</text>
+<rect x="570" y="293.2" width="80" height="6.8" rx="6" fill="#2563EB"/>
+<text x="610" y="285.1983333333333" text-anchor="middle" font-size="14" font-weight="700" fill="#2563EB">0.19</text>
+<text x="610" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#0F172A">B = 1,000</text>
+<text x="380" y="348" text-anchor="middle" font-size="13" font-weight="400" fill="#64748B">배치를 10배 키울 때마다 표준편차는 약 1/√10 ≈ 0.32배 (평균은 모두 전체 기울기 −4.03 근처)</text>
+<text x="60" y="190" text-anchor="middle" font-size="13" font-weight="400" fill="#64748B">표준편차</text>
+</svg>

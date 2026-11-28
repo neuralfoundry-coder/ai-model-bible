@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">세 가지 평평한 점: 기울기가 0이라고 다 바닥은 아니다</text>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="55" width="230" height="300" rx="10" fill="#fff" stroke="#CBD5E1" stroke-width="2"/>
+<text x="135" y="82" font-weight="700" fill="#10B981">극소점 (모든 방향 오르막)</text>
+<path d="M45 140 Q135 330 225 140" fill="none" stroke="#10B981" stroke-width="2"/>
+<circle cx="135" cy="235" r="6" fill="#10B981"/>
+<text x="135" y="300" fill="#64748B">헤시안 고윳값 모두 &gt; 0</text>
+<text x="135" y="322" fill="#64748B">예: x² + y²</text>
+<rect x="265" y="55" width="230" height="300" rx="10" fill="#fff" stroke="#CBD5E1" stroke-width="2"/>
+<text x="380" y="82" font-weight="700" fill="#DC2626">극대점 (모든 방향 내리막)</text>
+<path d="M290 260 Q380 70 470 260" fill="none" stroke="#DC2626" stroke-width="2"/>
+<circle cx="380" cy="165" r="6" fill="#DC2626"/>
+<text x="380" y="300" fill="#64748B">고윳값 모두 &lt; 0</text>
+<text x="380" y="322" fill="#64748B">예: −x² − y²</text>
+<rect x="510" y="55" width="230" height="300" rx="10" fill="#fff" stroke="#CBD5E1" stroke-width="2"/>
+<text x="625" y="82" font-weight="700" fill="#F59E0B">안장점 (말 안장)</text>
+<path d="M535 150 Q625 290 715 150" fill="none" stroke="#2563EB" stroke-width="2"/>
+<path d="M580 260 Q625 160 670 260" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="625" cy="220" r="6" fill="#F59E0B"/>
+<text x="560" y="140" font-size="12" fill="#2563EB">x 방향: 오르막</text>
+<text x="690" y="275" font-size="12" fill="#F59E0B">y 방향: 내리막</text>
+<text x="625" y="300" fill="#64748B">고윳값 부호가 섞임</text>
+<text x="625" y="322" fill="#64748B">예: x² − y²</text>
+</g>
+</svg>

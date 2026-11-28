@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" fill="#0F172A"><tspan font-weight="700">세 가족은 지금 어디서 일하나</tspan></text>
+<rect x="30" y="60" width="220" height="270" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="140" y="90" text-anchor="middle" font-size="17" fill="#1D4ED8"><tspan font-weight="700">인코더 전용</tspan></text>
+<text x="140" y="125" text-anchor="middle" font-size="14" fill="#0F172A">검색 순위 (구글 검색 2019)</text>
+<text x="140" y="157" text-anchor="middle" font-size="14" fill="#0F172A">문서 임베딩 · RAG 검색</text>
+<text x="140" y="189" text-anchor="middle" font-size="14" fill="#0F172A">재순위(리랭커)</text>
+<text x="140" y="221" text-anchor="middle" font-size="14" fill="#0F172A">스팸·유해물 분류</text>
+<text x="140" y="253" text-anchor="middle" font-size="14" fill="#0F172A">개체명 인식</text>
+<text x="140" y="285" text-anchor="middle" font-size="14" fill="#0F172A">프롬프트 인젝션 탐지</text>
+<rect x="270" y="60" width="220" height="270" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380" y="90" text-anchor="middle" font-size="17" fill="#B45309"><tspan font-weight="700">인코더-디코더</tspan></text>
+<text x="380" y="125" text-anchor="middle" font-size="14" fill="#0F172A">기계 번역</text>
+<text x="380" y="157" text-anchor="middle" font-size="14" fill="#0F172A">문서 요약</text>
+<text x="380" y="189" text-anchor="middle" font-size="14" fill="#0F172A">음성 인식 (Whisper)</text>
+<text x="380" y="221" text-anchor="middle" font-size="14" fill="#0F172A">이미지 캡션</text>
+<text x="380" y="253" text-anchor="middle" font-size="14" fill="#0F172A">T5Gemma (2025)</text>
+<text x="380" y="285" text-anchor="middle" font-size="14" fill="#0F172A">입력≫출력 과제</text>
+<rect x="510" y="60" width="220" height="270" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="620" y="90" text-anchor="middle" font-size="17" fill="#047857"><tspan font-weight="700">디코더 전용</tspan></text>
+<text x="620" y="125" text-anchor="middle" font-size="14" fill="#0F172A">대화형 챗봇</text>
+<text x="620" y="157" text-anchor="middle" font-size="14" fill="#0F172A">코드 생성</text>
+<text x="620" y="189" text-anchor="middle" font-size="14" fill="#0F172A">에이전트 (67장)</text>
+<text x="620" y="221" text-anchor="middle" font-size="14" fill="#0F172A">추론 모델</text>
+<text x="620" y="253" text-anchor="middle" font-size="14" fill="#0F172A">대부분의 거대 언어 모델</text>
+<text x="620" y="285" text-anchor="middle" font-size="14" fill="#0F172A">임베딩 개조 (LLM2Vec)</text>
+<text x="380" y="350" text-anchor="middle" font-size="13" fill="#64748B">경계는 흐리다: 디코더를 임베딩 모델로, 디코더를 인코더-디코더로 개조하는 연구가 2024~2025년 활발하다.</text>
+</svg>

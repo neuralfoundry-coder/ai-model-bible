@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">HH-RLHF 선호 비교 데이터 구성 (Bai et al. 2022a)</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">대화 하나에 비교가 보통 4개쯤 들어 있다. 모델이 좋아질수록 새 데이터를 더 좋은 모델로 수집</text>
+<rect x="250" y="62" width="14" height="14" rx="3" fill="#2563EB"/><text x="270" y="74" font-size="12" fill="#334155">도움(helpfulness)</text><rect x="400" y="62" width="14" height="14" rx="3" fill="#DC2626"/><text x="420" y="74" font-size="12" fill="#334155">무해(레드팀)</text>
+<text x="238" y="112" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">기본(base)</text><text x="238" y="130" text-anchor="end" font-size="10.5" fill="#475569">문맥 증류 52B 모델로 수집</text>
+<rect x="250" y="96" width="322.7" height="20" rx="5" fill="#2563EB"/><text x="580.7" y="111" font-size="12" font-weight="700" fill="#0F172A">44k</text>
+<rect x="250" y="120" width="308.0" height="20" rx="5" fill="#DC2626"/><text x="566.0" y="135" font-size="12" font-weight="700" fill="#0F172A">42k</text>
+<text x="238" y="182" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">거부 샘플링(RS)</text><text x="238" y="200" text-anchor="end" font-size="10.5" fill="#475569">기본 데이터 PM으로 고른 답</text>
+<rect x="250" y="166" width="381.3" height="20" rx="5" fill="#2563EB"/><text x="639.3" y="181" font-size="12" font-weight="700" fill="#0F172A">52k</text>
+<rect x="250" y="190" width="14.7" height="20" rx="5" fill="#DC2626"/><text x="272.7" y="205" font-size="12" font-weight="700" fill="#0F172A">2k</text>
+<text x="238" y="252" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">반복 온라인</text><text x="238" y="270" text-anchor="end" font-size="10.5" fill="#475569">약 5주, 매주 RLHF 갱신</text>
+<rect x="250" y="236" width="161.3" height="20" rx="5" fill="#2563EB"/><text x="419.3" y="251" font-size="12" font-weight="700" fill="#0F172A">22k</text>
+<rect x="250" y="260" width="2.0" height="20" rx="5" fill="#DC2626"/><text x="260.0" y="275" font-size="12" font-weight="700" fill="#0F172A">0k</text>
+<text x="380" y="318" text-anchor="middle" font-size="11" fill="#64748B">단위: 천 건(비교 쌍). 출처: arXiv:2204.05862 2.4절. 무해 데이터는 기본 단계에 몰려 있다</text>
+</svg>

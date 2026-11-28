@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">30단계 동안 컨텍스트 크기 변화 (실습 ② 설정)</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<line x1="90" y1="340" x2="600" y2="340" stroke="#64748B"/><line x1="90" y1="340" x2="90" y2="60" stroke="#64748B"/>
+<text x="82" y="344.0" text-anchor="end" font-size="11" fill="#334155">0k</text>
+<line x1="90" y1="340.0" x2="600" y2="340.0" stroke="#E2E8F0"/>
+<text x="82" y="304.0" text-anchor="end" font-size="11" fill="#334155">10k</text>
+<line x1="90" y1="300.0" x2="600" y2="300.0" stroke="#E2E8F0"/>
+<text x="82" y="264.0" text-anchor="end" font-size="11" fill="#334155">20k</text>
+<line x1="90" y1="260.0" x2="600" y2="260.0" stroke="#E2E8F0"/>
+<text x="82" y="224.0" text-anchor="end" font-size="11" fill="#334155">30k</text>
+<line x1="90" y1="220.0" x2="600" y2="220.0" stroke="#E2E8F0"/>
+<text x="82" y="184.0" text-anchor="end" font-size="11" fill="#334155">40k</text>
+<line x1="90" y1="180.0" x2="600" y2="180.0" stroke="#E2E8F0"/>
+<text x="82" y="144.0" text-anchor="end" font-size="11" fill="#334155">50k</text>
+<line x1="90" y1="140.0" x2="600" y2="140.0" stroke="#E2E8F0"/>
+<text x="82" y="104.0" text-anchor="end" font-size="11" fill="#334155">60k</text>
+<line x1="90" y1="100.0" x2="600" y2="100.0" stroke="#E2E8F0"/>
+<text x="82" y="64.0" text-anchor="end" font-size="11" fill="#334155">70k</text>
+<line x1="90" y1="60.0" x2="600" y2="60.0" stroke="#E2E8F0"/>
+<text x="90.0" y="358" text-anchor="middle" font-size="11" fill="#334155">1</text>
+<text x="248.27586206896552" y="358" text-anchor="middle" font-size="11" fill="#334155">10</text>
+<text x="424.13793103448273" y="358" text-anchor="middle" font-size="11" fill="#334155">20</text>
+<text x="600.0" y="358" text-anchor="middle" font-size="11" fill="#334155">30</text>
+<text x="345.0" y="380" text-anchor="middle" font-size="12" fill="#334155">단계</text>
+<polyline points="90.0,328.0 107.6,319.4 125.2,310.8 142.8,302.2 160.3,293.6 177.9,285.0 195.5,276.4 213.1,267.8 230.7,259.2 248.3,250.6 265.9,242.0 283.4,233.4 301.0,224.8 318.6,216.2 336.2,207.6 353.8,199.0 371.4,190.4 389.0,181.8 406.6,173.2 424.1,164.6 441.7,156.0 459.3,147.4 476.9,138.8 494.5,130.2 512.1,121.6 529.7,113.0 547.2,104.4 564.8,95.8 582.4,87.2 600.0,78.6" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+<line x1="620" y1="110" x2="645" y2="110" stroke="#DC2626" stroke-width="3"/>
+<text x="652" y="114" text-anchor="start" font-size="12" fill="#DC2626" font-weight="700">기본</text>
+<polyline points="90.0,328.0 107.6,325.4 125.2,322.8 142.8,320.2 160.3,317.6 177.9,315.0 195.5,312.4 213.1,309.8 230.7,307.2 248.3,304.6 265.9,302.0 283.4,299.4 301.0,296.8 318.6,294.2 336.2,291.6 353.8,289.0 371.4,286.4 389.0,283.8 406.6,281.2 424.1,278.6 441.7,276.0 459.3,273.4 476.9,270.8 494.5,268.2 512.1,265.6 529.7,263.0 547.2,260.4 564.8,257.8 582.4,255.2 600.0,252.6" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+<line x1="620" y1="136" x2="645" y2="136" stroke="#F59E0B" stroke-width="3"/>
+<text x="652" y="140" text-anchor="start" font-size="12" fill="#F59E0B" font-weight="700">관찰 500 제한</text>
+<polyline points="90.0,328.0 107.6,319.4 125.2,310.8 142.8,302.2 160.3,293.6 177.9,285.0 195.5,276.4 213.1,267.8 230.7,259.2 248.3,250.6 265.9,320.0 283.4,311.4 301.0,302.8 318.6,294.2 336.2,285.6 353.8,277.0 371.4,268.4 389.0,259.8 406.6,251.2 424.1,242.6 441.7,320.0 459.3,311.4 476.9,302.8 494.5,294.2 512.1,285.6 529.7,277.0 547.2,268.4 564.8,259.8 582.4,251.2 600.0,242.6" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+<line x1="620" y1="162" x2="645" y2="162" stroke="#2563EB" stroke-width="3"/>
+<text x="652" y="166" text-anchor="start" font-size="12" fill="#2563EB" font-weight="700">10단계마다 요약</text>
+<polyline points="90.0,328.0 107.6,325.4 125.2,322.8 142.8,320.2 160.3,317.6 177.9,315.0 195.5,312.4 213.1,309.8 230.7,307.2 248.3,304.6 265.9,320.0 283.4,317.4 301.0,314.8 318.6,312.2 336.2,309.6 353.8,307.0 371.4,304.4 389.0,301.8 406.6,299.2 424.1,296.6 441.7,320.0 459.3,317.4 476.9,314.8 494.5,312.2 512.1,309.6 529.7,307.0 547.2,304.4 564.8,301.8 582.4,299.2 600.0,296.6" fill="none" stroke="#10B981" stroke-width="2.5"/>
+<line x1="620" y1="188" x2="645" y2="188" stroke="#10B981" stroke-width="3"/>
+<text x="652" y="192" text-anchor="start" font-size="12" fill="#10B981" font-weight="700">제한+요약</text>
+<text x="620" y="90" text-anchor="start" font-size="12" fill="#334155" font-weight="700">단계 입력 토큰</text>
+</svg>

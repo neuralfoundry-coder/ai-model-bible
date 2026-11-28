@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">접두사 캐시: 기수 트리(RadixAttention)로 공통 앞부분의 KV를 공유</text>
+<g stroke="#64748B" stroke-width="2" fill="none">
+<path d="M380 108 L200 170"/><path d="M380 108 L560 170"/>
+<path d="M200 210 L110 270"/><path d="M200 210 L290 270"/><path d="M560 210 L560 270"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<rect x="250" y="66" width="260" height="42" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="380" y="85" font-weight="700">시스템 프롬프트 (2,000토큰)</text><text x="380" y="101" fill="#64748B">모든 요청이 공유 · 프리필 1회</text>
+<rect x="110" y="170" width="180" height="40" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="200" y="195">문서 X 첨부</text>
+<rect x="470" y="170" width="180" height="40" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="560" y="195">퓨샷 예시 세트</text>
+<rect x="40" y="270" width="140" height="40" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="110" y="295">질문 1</text>
+<rect x="220" y="270" width="140" height="40" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="290" y="295">질문 2</text>
+<rect x="490" y="270" width="140" height="40" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="560" y="295">질문 3</text>
+<text x="380" y="340" fill="#64748B">새 요청 → 가장 긴 일치 접두사를 찾아 그 뒤만 프리필 · 메모리가 모자라면 오래 안 쓴 잎(LRU)부터 제거</text>
+</g>
+</svg>

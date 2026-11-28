@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">KV 캐시: 앞 친구들의 명함·선물은 다시 만들지 않는다</text>
+<g font-size="14" text-anchor="middle">
+<text x="60" y="95" text-anchor="start" font-weight="700">캐시 (K, V)</text>
+<rect x="60" y="110" width="90" height="44" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="105" y="137">고양이가</text>
+<rect x="160" y="110" width="90" height="44" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="205" y="137">생선을</text>
+<rect x="260" y="110" width="90" height="44" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="305" y="137">먹었다.</text>
+<rect x="360" y="110" width="90" height="44" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 4"/><text x="405" y="137">그것은</text>
+<text x="405" y="175" fill="#B45309">방금 추가</text>
+<rect x="520" y="110" width="160" height="44" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="3"/><text x="600" y="137">새 Q: "그것은"</text>
+<path d="M518 132 L455 132" stroke="#2563EB" stroke-width="3" marker-end="url(#a)"/>
+<rect x="60" y="210" width="640" height="70" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<text x="380" y="238">캐시 없음: 새 단어마다 앞 단어 전부의 K·V를 다시 계산 (1+2+3+…+T번)</text>
+<text x="380" y="262" fill="#047857">캐시 있음: 새 단어 하나의 K·V만 계산해 공책에 덧붙이기 (T번)</text>
+</g>
+<text x="380" y="315" text-anchor="middle" font-size="14" fill="#475569">대가: 공책(메모리)이 문맥 길이만큼 커진다. GQA·MLA는 이 공책을 얇게 만드는 기술이다.</text>
+</svg>

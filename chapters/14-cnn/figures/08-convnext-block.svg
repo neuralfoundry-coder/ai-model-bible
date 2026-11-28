@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Pretendard, sans-serif" viewBox="0 0 760 320"><rect width="760" height="320" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">ResNet 병목 블록 vs ConvNeXt 블록 (채널 96 기준 예)</text>
+<g font-size="13.5" text-anchor="middle">
+<text x="200" y="62" font-weight="700">ResNet 병목 (좁게→넓게)</text>
+<g fill="#FFFFFF" stroke="#64748B" stroke-width="2"><rect x="100" y="80" width="200" height="34" rx="10"/><rect x="110" y="140" width="180" height="34" rx="10"/><rect x="100" y="200" width="200" height="34" rx="10"/></g>
+<text x="200" y="102">1×1, 384→96 · BN·ReLU</text><text x="200" y="162">3×3, 96→96 · BN·ReLU</text><text x="200" y="222">1×1, 96→384 · BN</text>
+<g stroke="#334155" stroke-width="2"><path d="M200 114V140M200 174V200M200 234V260"/></g>
+<text x="200" y="280">+ 지름길 → ReLU</text>
+<text x="560" y="62" font-weight="700">ConvNeXt (넓게: 역병목)</text>
+<g fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"><rect x="470" y="80" width="180" height="34" rx="10"/><rect x="430" y="140" width="260" height="34" rx="10"/><rect x="470" y="200" width="180" height="34" rx="10"/></g>
+<text x="560" y="102">7×7 깊이별, 96 · LN</text><text x="560" y="162">1×1, 96→384 · GELU</text><text x="560" y="222">1×1, 384→96</text>
+<g stroke="#334155" stroke-width="2"><path d="M560 114V140M560 174V200M560 234V260"/></g>
+<text x="560" y="280">+ 지름길 (마지막 활성화 없음)</text>
+<text x="380" y="308" fill="#64748B" font-size="12.5">정규화·활성화는 블록당 하나씩, 넓은 확장(4배)은 트랜스포머 FFN과 같은 모양 [Liu 2022]</text>
+</g></svg>

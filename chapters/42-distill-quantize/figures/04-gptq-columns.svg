@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif">
+<rect width="760" height="320" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">GPTQ: 한 열씩 양자화하고, 생긴 오차를 남은 열이 메운다</text>
+<g stroke="#64748B" stroke-width="2">
+<rect x="60" y="70" width="60" height="180" rx="6" fill="#2563EB"/>
+<rect x="125" y="70" width="60" height="180" rx="6" fill="#2563EB"/>
+<rect x="190" y="70" width="60" height="180" rx="6" fill="#F59E0B"/>
+<rect x="255" y="70" width="60" height="180" rx="6" fill="#FEF3C7"/>
+<rect x="320" y="70" width="60" height="180" rx="6" fill="#FEF3C7"/>
+<rect x="385" y="70" width="60" height="180" rx="6" fill="#FEF3C7"/>
+</g>
+<g font-size="13" text-anchor="middle">
+<text x="122" y="270" fill="#1E40AF">양자화 완료(고정)</text>
+<text x="220" y="270" fill="#B45309" font-weight="700">지금 열 j</text>
+<text x="350" y="270" fill="#92400E">아직 실수(FP16)</text>
+<text x="220" y="160" fill="#FFF" font-weight="700">round</text>
+</g>
+<path d="M250 110 C 290 90, 330 90, 350 110" stroke="#DC2626" stroke-width="2" fill="none"/>
+<path d="M250 200 C 300 230, 380 230, 410 200" stroke="#DC2626" stroke-width="2" fill="none"/>
+<text x="335" y="60" font-size="12" fill="#DC2626" text-anchor="middle">오차 δ 보정</text>
+<g font-size="13">
+<text x="480" y="90" font-weight="700">한 열을 처리할 때</text>
+<text x="480" y="118">1. 열 j를 눈금에 반올림 → 오차 δ</text>
+<text x="480" y="142">2. 헤시안 H = 2XXᵀ(보정 데이터)로</text>
+<text x="496" y="162">"출력을 덜 바꾸는" 보정량 계산</text>
+<text x="480" y="186">3. 남은 열들에 −δ·H⁻¹ 비율로 분배</text>
+<text x="480" y="210">4. 다음 열로 이동</text>
+<text x="480" y="244" fill="#64748B">RTN: 각 열이 따로 반올림</text>
+<text x="480" y="264" fill="#64748B">GPTQ: 오차가 앞으로 흘러가며 상쇄</text>
+</g>
+</svg>

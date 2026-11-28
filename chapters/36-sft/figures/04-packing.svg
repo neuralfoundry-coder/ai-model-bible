@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">패딩 vs 패킹: 같은 예시 4개, 길이 16 시퀀스</text>
+<g font-size="13">
+<text x="30" y="68" font-weight="700">패딩 (4행 × 16 = 64칸, 실제 토큰 25)</text>
+<rect x="30" y="78" width="200" height="22" rx="4" fill="#2563EB"/><rect x="230" y="78" width="200" height="22" rx="4" fill="#E2E8F0"/>
+<rect x="30" y="104" width="75" height="22" rx="4" fill="#F59E0B"/><rect x="105" y="104" width="325" height="22" rx="4" fill="#E2E8F0"/>
+<rect x="30" y="130" width="225" height="22" rx="4" fill="#10B981"/><rect x="255" y="130" width="175" height="22" rx="4" fill="#E2E8F0"/>
+<rect x="30" y="156" width="125" height="22" rx="4" fill="#7C3AED"/><rect x="155" y="156" width="275" height="22" rx="4" fill="#E2E8F0"/>
+<text x="450" y="120">회색 = 패딩 39칸 (61% 낭비)</text>
+<text x="450" y="145">막대 길이 = 토큰 수 (파랑 8·주황 3·초록 9·보라 5)</text>
+<text x="30" y="218" font-weight="700">패킹 (2행 × 16 = 32칸, 실제 토큰 25)</text>
+<rect x="30" y="228" width="200" height="22" rx="4" fill="#2563EB"/><rect x="230" y="228" width="75" height="22" rx="4" fill="#F59E0B"/><rect x="305" y="228" width="125" height="22" rx="4" fill="#7C3AED"/>
+<rect x="30" y="254" width="225" height="22" rx="4" fill="#10B981"/><rect x="255" y="254" width="175" height="22" rx="4" fill="#E2E8F0"/>
+<text x="30" y="298">패딩 7칸(22%)만 남는다. 행 수가 절반이 되어 계산도 절반</text>
+<rect x="450" y="210" width="280" height="90" rx="10" fill="#fff" stroke="#DC2626" stroke-width="2"/>
+<text x="590" y="236" text-anchor="middle" font-weight="700" fill="#DC2626">주의: 경계 넘어 엿보기</text>
+<text x="590" y="260" text-anchor="middle">블록 대각 마스크 + 위치 ID 재시작</text>
+<text x="590" y="282" text-anchor="middle">으로 예시끼리 분리한다</text>
+</g>
+</svg>

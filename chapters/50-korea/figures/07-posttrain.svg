@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 660" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="660" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">사후학습 파이프라인 비교 (기술보고서 기준)</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">공통: 추론(생각) 모드와 일반 모드를 한 모델에 통합, 검증 가능 보상 RL 뒤에 선호 정렬</text>
+<text x="16" y="86" font-size="13" font-weight="700" fill="#334155">LG K-EXAONE</text>
+<rect x="16.0" y="96" width="233.3" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="132.7" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">대규모 SFT</text>
+<text x="132.7" y="137" text-anchor="middle" font-size="10.5" fill="#334155">도구·웹검색</text>
+<text x="132.7" y="151" text-anchor="middle" font-size="10.5" fill="#334155">에이전트 데이터</text>
+<line x1="250.3" y1="132" x2="262.3" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="263.3" y="96" width="233.3" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="380.0" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RL(AGAPO)</text>
+<text x="380.0" y="137" text-anchor="middle" font-size="10.5" fill="#334155">검증 가능 보상</text>
+<text x="380.0" y="151" text-anchor="middle" font-size="10.5" fill="#334155">KL 없음·라우터 고정</text>
+<line x1="497.7" y1="132" x2="509.7" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="510.7" y="96" width="233.3" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="627.3" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">선호 학습</text>
+<text x="627.3" y="137" text-anchor="middle" font-size="10.5" fill="#334155">GrouPER</text>
+<text x="627.3" y="151" text-anchor="middle" font-size="10.5" fill="#334155">루브릭 보상</text>
+<text x="16" y="196" font-size="13" font-weight="700" fill="#334155">업스테이지 Solar Open</text>
+<rect x="16.0" y="206" width="233.3" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="132.7" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">SFT</text>
+<text x="132.7" y="247" text-anchor="middle" font-size="10.5" fill="#334155">난이도 분류기</text>
+<text x="132.7" y="261" text-anchor="middle" font-size="10.5" fill="#334155">에이전트 시뮬레이션</text>
+<line x1="250.3" y1="242" x2="262.3" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="263.3" y="206" width="233.3" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="380.0" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RL A: GSPO</text>
+<text x="380.0" y="247" text-anchor="middle" font-size="10.5" fill="#334155">SnapPO 비동기</text>
+<text x="380.0" y="261" text-anchor="middle" font-size="10.5" fill="#334155">약 20만 프롬프트</text>
+<line x1="497.7" y1="242" x2="509.7" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="510.7" y="206" width="233.3" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="627.3" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RL B: 반복 DPO</text>
+<text x="627.3" y="247" text-anchor="middle" font-size="10.5" fill="#334155">안전·한국 문화</text>
+<text x="627.3" y="261" text-anchor="middle" font-size="10.5" fill="#334155">KL 정규화</text>
+<text x="16" y="306" font-size="13" font-weight="700" fill="#334155">SKT A.X K1</text>
+<rect x="16.0" y="316" width="171.5" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="101.8" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">SFT 두 갈래</text>
+<text x="101.8" y="357" text-anchor="middle" font-size="10.5" fill="#334155">지시 291만</text>
+<text x="101.8" y="371" text-anchor="middle" font-size="10.5" fill="#334155">추론 460만</text>
+<line x1="188.5" y1="352" x2="200.5" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="316" width="171.5" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="287.2" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">선형 병합</text>
+<text x="287.2" y="357" text-anchor="middle" font-size="10.5" fill="#334155">0.8·think</text>
+<text x="287.2" y="371" text-anchor="middle" font-size="10.5" fill="#334155">+0.2·non-think</text>
+<line x1="374.0" y1="352" x2="386.0" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="316" width="171.5" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="472.8" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Think-Fusion SFT</text>
+<text x="472.8" y="357" text-anchor="middle" font-size="10.5" fill="#334155">같은 질문</text>
+<text x="472.8" y="371" text-anchor="middle" font-size="10.5" fill="#334155">두 모드 응답</text>
+<line x1="559.5" y1="352" x2="571.5" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="316" width="171.5" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="658.2" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RL</text>
+<text x="658.2" y="357" text-anchor="middle" font-size="10.5" fill="#334155">DAPO+GSPO</text>
+<text x="658.2" y="371" text-anchor="middle" font-size="10.5" fill="#334155">정답 ±1</text>
+<text x="16" y="416" font-size="13" font-weight="700" fill="#334155">네이버 HCX 32B Think</text>
+<rect x="16.0" y="426" width="233.3" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="132.7" y="448" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">텍스트·멀티모달 SFT</text>
+<text x="132.7" y="467" text-anchor="middle" font-size="10.5" fill="#334155">통과 궤적만</text>
+<text x="132.7" y="481" text-anchor="middle" font-size="10.5" fill="#334155">4단계 MSFT</text>
+<line x1="250.3" y1="462" x2="262.3" y2="462" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="263.3" y="426" width="233.3" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="380.0" y="448" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RLVR·Agent-RL</text>
+<text x="380.0" y="467" text-anchor="middle" font-size="10.5" fill="#334155">GRPO 변형</text>
+<text x="380.0" y="481" text-anchor="middle" font-size="10.5" fill="#334155">SWE 128K</text>
+<line x1="497.7" y1="462" x2="509.7" y2="462" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="510.7" y="426" width="233.3" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="627.3" y="448" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RLHF</text>
+<text x="627.3" y="467" text-anchor="middle" font-size="10.5" fill="#334155">보상모델+PPO</text>
+<text x="627.3" y="481" text-anchor="middle" font-size="10.5" fill="#334155">형식·언어 벌점</text>
+<text x="16" y="526" font-size="13" font-weight="700" fill="#334155">KT 믿:음 2.0</text>
+<rect x="16.0" y="536" width="233.3" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="132.7" y="558" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">능력별 SFT</text>
+<text x="132.7" y="577" text-anchor="middle" font-size="10.5" fill="#334155">지시·RAG·도구</text>
+<text x="132.7" y="591" text-anchor="middle" font-size="10.5" fill="#334155">안전 7×56</text>
+<line x1="250.3" y1="572" x2="262.3" y2="572" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="263.3" y="536" width="233.3" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380.0" y="558" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">가중치 병합</text>
+<text x="380.0" y="577" text-anchor="middle" font-size="10.5" fill="#334155">능력별 모델</text>
+<text x="380.0" y="591" text-anchor="middle" font-size="10.5" fill="#334155">합치기</text>
+<line x1="497.7" y1="572" x2="509.7" y2="572" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="510.7" y="536" width="233.3" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="627.3" y="558" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">선호 최적화</text>
+<text x="627.3" y="577" text-anchor="middle" font-size="10.5" fill="#334155">온·오프라인</text>
+<text x="627.3" y="591" text-anchor="middle" font-size="10.5" fill="#334155">RL</text>
+<text x="380" y="646" text-anchor="middle" font-size="11" fill="#64748B">세부 하이퍼파라미터는 보고서마다 공개 범위가 다르다</text>
+</svg>

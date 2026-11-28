@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">오케스트레이터-워커 구조와 권한 축소 위임</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<rect x="20" y="60" width="160" height="60" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="100.0" y="86.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">사용자</text>
+<text x="100.0" y="109.5" text-anchor="middle" font-size="12" fill="#334155">권한 U</text>
+<rect x="250" y="60" width="260" height="60" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="380.0" y="87.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1E40AF">오케스트레이터</text>
+<text x="380.0" y="109.0" text-anchor="middle" font-size="11" fill="#334155">권한 O ⊆ U · 계획·취합</text>
+<line x1="180" y1="90" x2="250" y2="90" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<rect x="40" y="200" width="200" height="70" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="140.0" y="224.0" text-anchor="middle" font-size="14" font-weight="700" fill="#991B1B">검색 워커</text>
+<text x="140.0" y="246.0" text-anchor="middle" font-size="11" fill="#334155">웹 읽기만</text>
+<text x="140.0" y="262.0" text-anchor="middle" font-size="11" fill="#334155">권한 Wᵢ ⊆ O</text>
+<line x1="380" y1="120" x2="140" y2="200" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="140" y1="270" x2="140" y2="320" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#apurple)"/>
+<rect x="280" y="200" width="200" height="70" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="380.0" y="224.0" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">분석 워커</text>
+<text x="380.0" y="246.0" text-anchor="middle" font-size="11" fill="#334155">도구 없음(격리)</text>
+<text x="380.0" y="262.0" text-anchor="middle" font-size="11" fill="#334155">권한 Wᵢ ⊆ O</text>
+<line x1="380" y1="120" x2="380" y2="200" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="380" y1="270" x2="380" y2="320" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#apurple)"/>
+<rect x="520" y="200" width="200" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="620.0" y="224.0" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">작성 워커</text>
+<text x="620.0" y="246.0" text-anchor="middle" font-size="11" fill="#334155">초안 파일 쓰기만</text>
+<text x="620.0" y="262.0" text-anchor="middle" font-size="11" fill="#334155">권한 Wᵢ ⊆ O</text>
+<line x1="380" y1="120" x2="620" y2="200" stroke="#64748B" stroke-width="2" marker-end="url(#agray)"/>
+<line x1="620" y1="270" x2="620" y2="320" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#apurple)"/>
+<rect x="40" y="320" width="680" height="50" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="380.0" y="346.5" text-anchor="middle" font-size="12" fill="#334155">워커 보고 = 비신뢰 데이터(출처 라벨 유지) · 추적 ID로 전체 궤적 연결 · 실패 반복 워커는 차단기로 격리</text>
+<text x="110" y="160" text-anchor="middle" font-size="11" fill="#DC2626">외부 웹을 읽은 워커의 보고는</text>
+<text x="110" y="177" text-anchor="middle" font-size="11" fill="#DC2626">&#x27;동료의 말&#x27;이 아니라 &#x27;웹 콘텐츠&#x27;</text>
+</svg>

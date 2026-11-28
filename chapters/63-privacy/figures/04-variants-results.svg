@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 390" font-family="Pretendard, sans-serif"><rect width="760" height="390" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">정규화 vs DP: 멤버십 추론 AUC와 카나리아 AUC (실측)</text>
+<line x1="80" y1="310" x2="730" y2="310" stroke="#E2E8F0"/><text x="72" y="314" text-anchor="end" font-size="12" fill="#64748B">0.3</text>
+<line x1="80" y1="246" x2="730" y2="246" stroke="#64748B" stroke-dasharray="5 4"/><text x="72" y="250" text-anchor="end" font-size="12" fill="#64748B">0.5</text>
+<line x1="80" y1="182" x2="730" y2="182" stroke="#E2E8F0"/><text x="72" y="186" text-anchor="end" font-size="12" fill="#64748B">0.7</text>
+<line x1="80" y1="118" x2="730" y2="118" stroke="#E2E8F0"/><text x="72" y="122" text-anchor="end" font-size="12" fill="#64748B">0.9</text>
+<rect x="100" y="161" width="40" height="149" fill="#DC2626"/><text x="120" y="156" text-anchor="middle" font-size="11">0.765</text>
+<rect x="142" y="111" width="40" height="199" fill="#F59E0B"/><text x="162" y="106" text-anchor="middle" font-size="11">0.922</text>
+<text x="141" y="330" text-anchor="middle" font-size="12">일반 SGD</text><text x="141" y="346" text-anchor="middle" font-size="12">60에폭</text>
+<rect x="230" y="180" width="40" height="130" fill="#DC2626"/><text x="250" y="175" text-anchor="middle" font-size="11">0.707</text>
+<rect x="272" y="141" width="40" height="169" fill="#F59E0B"/><text x="292" y="136" text-anchor="middle" font-size="11">0.828</text>
+<text x="271" y="330" text-anchor="middle" font-size="12">+ 가중치</text><text x="271" y="346" text-anchor="middle" font-size="12">감쇠 5e-3</text>
+<rect x="360" y="219" width="40" height="91" fill="#DC2626"/><text x="380" y="214" text-anchor="middle" font-size="11">0.584</text>
+<rect x="402" y="142" width="40" height="168" fill="#F59E0B"/><text x="422" y="137" text-anchor="middle" font-size="11">0.826</text>
+<text x="401" y="330" text-anchor="middle" font-size="12">조기 종료</text><text x="401" y="346" text-anchor="middle" font-size="12">5에폭</text>
+<rect x="490" y="236" width="40" height="74" fill="#DC2626"/><text x="510" y="231" text-anchor="middle" font-size="11">0.532</text>
+<rect x="532" y="235" width="40" height="75" fill="#F59E0B"/><text x="552" y="230" text-anchor="middle" font-size="11">0.533</text>
+<text x="531" y="330" text-anchor="middle" font-size="12">DP-SGD ε=3</text><text x="531" y="346" text-anchor="middle" font-size="12">C=1.0</text>
+<rect x="620" y="243" width="40" height="67" fill="#DC2626"/><text x="640" y="238" text-anchor="middle" font-size="11">0.509</text>
+<rect x="662" y="240" width="40" height="70" fill="#F59E0B"/><text x="682" y="235" text-anchor="middle" font-size="11">0.519</text>
+<text x="661" y="330" text-anchor="middle" font-size="12">DP-SGD ε=3</text><text x="661" y="346" text-anchor="middle" font-size="12">C=0.1</text>
+<rect x="230" y="362" width="14" height="12" fill="#DC2626"/><text x="250" y="373" font-size="12">전체 멤버십 추론 AUC (1,000 vs 1,000)</text><rect x="480" y="362" width="14" height="12" fill="#F59E0B"/><text x="500" y="373" font-size="12">카나리아 50개 AUC</text></svg>

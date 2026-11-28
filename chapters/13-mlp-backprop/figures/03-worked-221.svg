@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">2-2-1 신경망 한 스텝: 순전파 값(파랑)과 역전파 기울기(빨강)</text>
+<g stroke="#94A3B8" stroke-width="2">
+<line x1="130" y1="140" x2="360" y2="130"/><line x1="130" y1="140" x2="360" y2="290"/>
+<line x1="130" y1="290" x2="360" y2="130"/><line x1="130" y1="290" x2="360" y2="290"/>
+<line x1="400" y1="130" x2="600" y2="210"/><line x1="400" y1="290" x2="600" y2="210"/></g>
+<g font-size="13" fill="#475569" text-anchor="middle">
+<text x="245" y="122">0.5</text><text x="205" y="185">−0.3</text><text x="205" y="258">0.2</text><text x="245" y="310">0.4</text>
+<text x="505" y="155">w=0.7</text><text x="505" y="275">w=−0.6</text></g>
+<g stroke-width="2">
+<circle cx="110" cy="140" r="26" fill="#DBEAFE" stroke="#2563EB"/><circle cx="110" cy="290" r="26" fill="#DBEAFE" stroke="#2563EB"/>
+<circle cx="380" cy="130" r="26" fill="#D1FAE5" stroke="#10B981"/><circle cx="380" cy="290" r="26" fill="#D1FAE5" stroke="#10B981"/>
+<circle cx="620" cy="210" r="26" fill="#EDE9FE" stroke="#7C3AED"/></g>
+<g font-size="14" text-anchor="middle" font-weight="700">
+<text x="110" y="145">x₁</text><text x="110" y="295">x₂</text><text x="380" y="135">h₁</text><text x="380" y="295">h₂</text><text x="620" y="215">p</text></g>
+<g font-size="13" fill="#2563EB" text-anchor="middle">
+<text x="110" y="96">1.0</text><text x="110" y="340">0.5</text>
+<text x="380" y="84">z=0.6 → 0.6457</text><text x="380" y="340">z=0.0 → 0.5</text>
+<text x="620" y="164">z=0.2020 → 0.5503</text></g>
+<g font-size="13" fill="#DC2626" text-anchor="middle">
+<text x="380" y="62">∂L/∂z₁ = −0.0178</text><text x="380" y="362">∂L/∂z₂ = 0.0167</text>
+<text x="620" y="262">∂L/∂z = −0.1113</text><text x="620" y="282">∂L/∂p = −0.4497</text></g>
+<rect x="560" y="310" width="180" height="70" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<text x="650" y="335" text-anchor="middle" font-size="13">정답 y = 1</text>
+<text x="650" y="358" text-anchor="middle" font-size="13">L = ½(p−y)² = 0.1011</text>
+<text x="40" y="385" font-size="12.5" fill="#64748B">은닉 편향 b=(0, 0.1), 출력 편향 0.05. 값은 backprop_experiments.py A 절의 실제 출력.</text>
+</svg>

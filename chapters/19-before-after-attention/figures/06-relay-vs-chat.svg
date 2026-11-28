@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">이어달리기 vs 단체 대화방</text>
+<text x="190" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#64748B">RNN: 바통을 차례로 (경로 T번)</text>
+<g stroke="#64748B" stroke-width="2" fill="#E2E8F0">
+<circle cx="50" cy="180" r="22"/><circle cx="130" cy="180" r="22"/><circle cx="210" cy="180" r="22"/><circle cx="290" cy="180" r="22"/>
+</g>
+<g stroke="#64748B" stroke-width="2"><path d="M72 180 H108"/><path d="M152 180 H188"/><path d="M232 180 H268"/></g>
+<g font-size="13" text-anchor="middle"><text x="50" y="185">1</text><text x="130" y="185">2</text><text x="210" y="185">3</text><text x="290" y="185">4</text></g>
+<text x="170" y="250" text-anchor="middle" font-size="13">1번 소식이 4번에 닿으려면 3번 건넘</text>
+<text x="170" y="275" text-anchor="middle" font-size="13" fill="#DC2626">앞사람이 끝나야 뒷사람 출발</text>
+<path d="M380 60 V330" stroke="#CBD5E1" stroke-width="2"/>
+<text x="570" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#2563EB">셀프 어텐션: 모두가 직통 (경로 1번)</text>
+<g stroke="#2563EB" stroke-width="2">
+<path d="M490 120 L650 120"/><path d="M490 120 L490 240"/><path d="M490 120 L650 240"/><path d="M650 120 L650 240"/><path d="M650 120 L490 240"/><path d="M490 240 L650 240"/>
+</g>
+<g stroke="#2563EB" stroke-width="2" fill="#DBEAFE">
+<circle cx="490" cy="120" r="22"/><circle cx="650" cy="120" r="22"/><circle cx="490" cy="240" r="22"/><circle cx="650" cy="240" r="22"/>
+</g>
+<g font-size="13" text-anchor="middle"><text x="490" y="125">1</text><text x="650" y="125">2</text><text x="490" y="245">3</text><text x="650" y="245">4</text></g>
+<text x="570" y="300" text-anchor="middle" font-size="13">모두 동시에 말하고 동시에 듣는다</text>
+<text x="570" y="325" text-anchor="middle" font-size="13" fill="#DC2626">대신 연결선 수는 T×T로 늘어남</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 470" font-family="Pretendard, sans-serif"><rect width="760" height="470" fill="#F8FAFC"/><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">EU AI 법 판정 흐름 (단순화): 내 시스템은 어느 층인가</text>
+<rect x="260" y="50" width="240" height="46" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/><text x="380.0" y="78.0" text-anchor="middle" font-size="13" font-weight="700">AI 시스템인가? (제3조 정의)</text>
+<rect x="260" y="130" width="240" height="46" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="380.0" y="158.0" text-anchor="middle" font-size="13" font-weight="700">금지 관행(제5조)에 해당?</text>
+<rect x="260" y="210" width="240" height="46" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/><text x="380.0" y="238.0" text-anchor="middle" font-size="13" font-weight="700">부속서 I 제품 안전 구성요소?</text>
+<rect x="260" y="290" width="240" height="46" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/><text x="380.0" y="318.0" text-anchor="middle" font-size="13" font-weight="700">부속서 III 영역 + 예외 아님?</text>
+<rect x="260" y="370" width="240" height="46" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/><text x="380.0" y="398.0" text-anchor="middle" font-size="13" font-weight="700">챗봇·딥페이크·생성물?</text>
+<line x1="380" y1="96" x2="380" y2="126" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="388" y="116" font-size="12" fill="#475569">예</text>
+<line x1="380" y1="176" x2="380" y2="206" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="388" y="196" font-size="12" fill="#475569">아니요</text>
+<line x1="380" y1="256" x2="380" y2="286" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="388" y="276" font-size="12" fill="#475569">아니요</text>
+<line x1="380" y1="336" x2="380" y2="366" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="388" y="356" font-size="12" fill="#475569">아니요</text>
+<rect x="570" y="130" width="160" height="46" rx="10" fill="#DC2626" stroke="#DC2626" stroke-width="2"/><text x="650.0" y="158.0" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">출시·사용 금지</text>
+<line x1="500" y1="153" x2="566" y2="153" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="522" y="146" font-size="12" fill="#475569">예</text>
+<rect x="570" y="250" width="160" height="46" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="650.0" y="278.0" text-anchor="middle" font-size="13" font-weight="700">고위험 의무</text>
+<line x1="500" y1="233" x2="566" y2="265" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="530" y="238" font-size="12" fill="#475569">예</text>
+<line x1="500" y1="313" x2="566" y2="283" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="530" y="312" font-size="12" fill="#475569">예</text>
+<rect x="570" y="370" width="160" height="46" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="650.0" y="398.0" text-anchor="middle" font-size="13" font-weight="700">제50조 투명성</text>
+<line x1="500" y1="393" x2="566" y2="393" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="522" y="386" font-size="12" fill="#475569">예</text>
+<rect x="30" y="370" width="170" height="46" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="115.0" y="398.0" text-anchor="middle" font-size="13" font-weight="700">최소 위험</text>
+<line x1="260" y1="393" x2="204" y2="393" stroke="#334155" stroke-width="2" marker-end="url(#a)"/><text x="212" y="386" font-size="12" fill="#475569">아니요</text>
+<text x="380" y="450" text-anchor="middle" font-size="12" fill="#475569">범용 AI 모델 의무(제51조 이하)는 이 흐름과 별개로 모델 제공자에게 적용된다. 투명성 의무는 고위험과 중복 적용될 수 있다.</text></svg>

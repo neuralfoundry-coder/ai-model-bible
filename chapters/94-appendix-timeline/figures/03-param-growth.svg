@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="18" font-weight="700">대표 모델 파라미터 수 (로그 눈금)</text>
+<line x1="90" y1="310.0" x2="700" y2="310.0" stroke="#E2E8F0"/><text x="82" y="314.0" text-anchor="end" font-size="12" fill="#64748B">1천만</text>
+<line x1="90" y1="260.0" x2="700" y2="260.0" stroke="#E2E8F0"/><text x="82" y="264.0" text-anchor="end" font-size="12" fill="#64748B">1억</text>
+<line x1="90" y1="210.0" x2="700" y2="210.0" stroke="#E2E8F0"/><text x="82" y="214.0" text-anchor="end" font-size="12" fill="#64748B">10억</text>
+<line x1="90" y1="160.0" x2="700" y2="160.0" stroke="#E2E8F0"/><text x="82" y="164.0" text-anchor="end" font-size="12" fill="#64748B">100억</text>
+<line x1="90" y1="110.0" x2="700" y2="110.0" stroke="#E2E8F0"/><text x="82" y="114.0" text-anchor="end" font-size="12" fill="#64748B">1천억</text>
+<line x1="90" y1="60.0" x2="700" y2="60.0" stroke="#E2E8F0"/><text x="82" y="64.0" text-anchor="end" font-size="12" fill="#64748B">1조</text>
+<text x="136.9" y="330" text-anchor="middle" font-size="12" fill="#64748B">2012</text>
+<text x="230.8" y="330" text-anchor="middle" font-size="12" fill="#64748B">2014</text>
+<text x="324.6" y="330" text-anchor="middle" font-size="12" fill="#64748B">2016</text>
+<text x="418.5" y="330" text-anchor="middle" font-size="12" fill="#64748B">2018</text>
+<text x="512.3" y="330" text-anchor="middle" font-size="12" fill="#64748B">2020</text>
+<text x="606.2" y="330" text-anchor="middle" font-size="12" fill="#64748B">2022</text>
+<text x="700.0" y="330" text-anchor="middle" font-size="12" fill="#64748B">2024</text>
+<polyline points="136.9,271.1 418.5,233.4 465.4,201.2 512.3,97.8 606.2,73.4" fill="none" stroke="#2563EB" stroke-width="2"/>
+<circle cx="136.9" cy="271.1" r="5" fill="#2563EB"/><text x="144.9" y="287.1" font-size="12" fill="#1E3A8A">AlexNet</text>
+<circle cx="418.5" cy="233.4" r="5" fill="#2563EB"/><text x="426.5" y="249.4" font-size="12" fill="#1E3A8A">BERT-large</text>
+<circle cx="465.4" cy="201.2" r="5" fill="#2563EB"/><text x="473.4" y="217.2" font-size="12" fill="#1E3A8A">GPT-2</text>
+<circle cx="512.3" cy="97.8" r="5" fill="#2563EB"/><text x="520.3" y="113.8" font-size="12" fill="#1E3A8A">GPT-3</text>
+<circle cx="606.2" cy="73.4" r="5" fill="#2563EB"/><text x="598.2" y="65.4" text-anchor="end" font-size="12" fill="#1E3A8A">PaLM</text>
+<rect x="634.3" y="60" width="65.7" height="250" fill="#E2E8F0" opacity="0.6"/><text x="667.2" y="185.0" text-anchor="middle" font-size="12" fill="#475569">대부분</text><text x="667.2" y="201.0" text-anchor="middle" font-size="12" fill="#475569">비공개</text>
+<text x="380" y="362" text-anchor="middle" font-size="12" fill="#64748B">2012→2020: 약 2,900배, 배가 시간 약 8.3개월 (풀이 예제 1)</text></svg>

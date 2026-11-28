@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">현대 SFT 데이터 파이프라인: 생성보다 거르기가 더 길다</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="70" width="120" height="80" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="80" y="100" font-weight="700">씨앗 프롬프트</text><text x="80" y="122">사람·로그·</text><text x="80" y="140">페르소나</text>
+<rect x="165" y="70" width="120" height="80" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="225" y="100" font-weight="700">응답 생성</text><text x="225" y="122">강한 모델로</text><text x="225" y="140">여러 개 샘플</text>
+<rect x="310" y="70" width="120" height="80" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="370" y="100" font-weight="700">검증</text><text x="370" y="122">코드 실행·정답</text><text x="370" y="140">비교·심판 모델</text>
+<rect x="455" y="70" width="120" height="80" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="515" y="100" font-weight="700">정제</text><text x="515" y="122">중복 제거·</text><text x="515" y="140">오염·안전 검사</text>
+<rect x="600" y="70" width="140" height="80" rx="10" fill="#fff" stroke="#0F172A" stroke-width="2"/><text x="670" y="100" font-weight="700">혼합 비율 조정</text><text x="670" y="122">수학·코드·대화·</text><text x="670" y="140">안전·다국어</text>
+<path d="M140,110 h20" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/><path d="M285,110 h20" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/><path d="M430,110 h20" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/><path d="M575,110 h20" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<path d="M370,150 C370,215 225,215 225,155" fill="none" stroke="#DC2626" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#a)"/>
+<text x="300" y="228" fill="#DC2626">탈락하면 다시 샘플링 (거절 샘플링)</text>
+<rect x="150" y="248" width="460" height="36" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<text x="380" y="272">사람의 역할: 직접 쓰기 → 기준 정하기·샘플 검수·실패 분석</text>
+</g>
+</svg>

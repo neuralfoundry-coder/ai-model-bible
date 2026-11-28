@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">이 장의 개념이 LLM 학습에서 바뀌는 이름</text>
+<g font-size="15" font-weight="700" text-anchor="middle" fill="#0F172A"><text x="200" y="68">고전 강화학습</text><text x="560" y="68">LLM 사후학습</text></g>
+<g stroke-width="2">
+<g fill="#FFFFFF" stroke="#64748B">
+<rect x="60" y="82" width="280" height="40" rx="10"/><rect x="60" y="132" width="280" height="40" rx="10"/><rect x="60" y="182" width="280" height="40" rx="10"/><rect x="60" y="232" width="280" height="40" rx="10"/><rect x="60" y="282" width="280" height="40" rx="10"/></g>
+<g fill="#EDE9FE" stroke="#7C3AED">
+<rect x="420" y="82" width="280" height="40" rx="10"/><rect x="420" y="132" width="280" height="40" rx="10"/><rect x="420" y="182" width="280" height="40" rx="10"/><rect x="420" y="232" width="280" height="40" rx="10"/><rect x="420" y="282" width="280" height="40" rx="10"/></g>
+<g stroke="#64748B"><line x1="345" y1="102" x2="412" y2="102"/><line x1="345" y1="152" x2="412" y2="152"/><line x1="345" y1="202" x2="412" y2="202"/><line x1="345" y1="252" x2="412" y2="252"/><line x1="345" y1="302" x2="412" y2="302"/></g></g>
+<g font-size="14" fill="#334155" text-anchor="middle">
+<text x="200" y="107">상태 s: 막대 각도·위치</text><text x="560" y="107">상태: 프롬프트 + 지금까지 쓴 토큰</text>
+<text x="200" y="157">행동 a: 왼쪽/오른쪽</text><text x="560" y="157">행동: 다음 토큰 (어휘 수만 개)</text>
+<text x="200" y="207">보상: 매 스텝 +1</text><text x="560" y="207">보상: 답 끝에 한 번 (보상 모델·정답 검사)</text>
+<text x="200" y="257">기준선 b(s) = V(s) 비평자</text><text x="560" y="257">PPO 비평자 / GRPO 그룹 평균</text>
+<text x="200" y="307">탐험: ε, 정책의 무작위성</text><text x="560" y="307">샘플링 온도, 여러 답 생성</text></g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="320" fill="#F8FAFC"/>
+<text x="380.0" y="32.0" font-size="19" font-weight="700" text-anchor="middle" fill="#0F172A">스케일링의 세 축: 어디에 계산을 쓰는가</text>
+<rect x="30.0" y="70.0" width="210.0" height="150.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="135.0" y="121.6" font-size="14" font-weight="700" text-anchor="middle" fill="#0F172A">사전학습</text>
+<text x="135.0" y="140.5" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">N·D 를 키움</text>
+<text x="135.0" y="159.4" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">Kaplan, Chinchilla</text>
+<text x="135.0" y="178.2" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">C ≈ 6ND</text>
+<line x1="240.0" y1="145.0" x2="273.0" y2="145.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="275.0" y="70.0" width="210.0" height="150.0" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380.0" y="121.6" font-size="14" font-weight="700" text-anchor="middle" fill="#0F172A">사후학습(RL)</text>
+<text x="380.0" y="140.5" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">검증 가능한 보상으로</text>
+<text x="380.0" y="159.4" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">긴 추론을 학습</text>
+<text x="380.0" y="178.2" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">o1, DeepSeek-R1</text>
+<line x1="485.0" y1="145.0" x2="518.0" y2="145.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="520.0" y="70.0" width="210.0" height="150.0" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="625.0" y="121.6" font-size="14" font-weight="700" text-anchor="middle" fill="#0F172A">추론 시간</text>
+<text x="625.0" y="140.5" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">답할 때 더 생각</text>
+<text x="625.0" y="159.4" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">다수결·Best-of-N·탐색</text>
+<text x="625.0" y="178.2" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">생성 토큰 수 ∝ 계산</text>
+<text x="380.0" y="260.0" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">앞 단계가 뒤 단계의 바탕이 된다: 사전학습이 약하면 RL·추론 계산을 늘려도 한계가 있다.</text>
+<text x="380.0" y="284.0" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">각 축의 성능은 대체로 계산량의 로그에 비례해 오른다는 보고가 많다(모델·과제마다 다름).</text>
+</svg>

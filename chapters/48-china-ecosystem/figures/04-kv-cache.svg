@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">토큰 1개·층 1개당 KV 캐시 원소 수 (DeepSeek-V3 설정, 로그 눈금)</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">n_h=128, d_h=128, d_c=512, d_h^R=64 — 같은 헤드 구성에서 방식만 바꿔 비교</text>
+<text x="188" y="97" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">MHA</text>
+<rect x="200" y="76" width="425.6" height="30" rx="6" fill="#DC2626"/>
+<text x="633.6" y="97" font-size="13" font-weight="700" fill="#0F172A">32,768</text>
+<text x="200" y="120" font-size="10.5" fill="#475569">2·n_h·d_h</text>
+<text x="188" y="153" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">GQA (KV 헤드 8)</text>
+<rect x="200" y="132" width="221.8" height="30" rx="6" fill="#F59E0B"/>
+<text x="429.8" y="153" font-size="13" font-weight="700" fill="#0F172A">2,048</text>
+<text x="200" y="176" font-size="10.5" fill="#475569">2·n_g·d_h</text>
+<text x="188" y="209" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">MLA</text>
+<rect x="200" y="188" width="128.6" height="30" rx="6" fill="#10B981"/>
+<text x="336.6" y="209" font-size="13" font-weight="700" fill="#0F172A">576</text>
+<text x="200" y="232" font-size="10.5" fill="#475569">d_c + d_h^R</text>
+<text x="188" y="265" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">MQA</text>
+<rect x="200" y="244" width="69.1" height="30" rx="6" fill="#64748B"/>
+<text x="277.1" y="265" font-size="13" font-weight="700" fill="#0F172A">256</text>
+<text x="200" y="288" font-size="10.5" fill="#475569">2·d_h (품질 손실 큼)</text>
+<line x1="200.0" y1="68" x2="200.0" y2="296" stroke="#E2E8F0"/><text x="200.0" y="310" text-anchor="middle" font-size="10" fill="#64748B">100</text>
+<line x1="369.2" y1="68" x2="369.2" y2="296" stroke="#E2E8F0"/><text x="369.2" y="310" text-anchor="middle" font-size="10" fill="#64748B">1,000</text>
+<line x1="538.4" y1="68" x2="538.4" y2="296" stroke="#E2E8F0"/><text x="538.4" y="310" text-anchor="middle" font-size="10" fill="#64748B">10,000</text>
+<text x="380" y="326" text-anchor="middle" font-size="11" fill="#64748B">61층·128K 문맥·BF16: MHA ≈ 524GB, MLA ≈ 9.2GB (요청 1개) — 48.7절 계산</text>
+</svg>

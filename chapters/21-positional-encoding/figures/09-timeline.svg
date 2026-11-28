@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">위치 정보 기법 연대표 2017–2025</text>
+<line x1="50" y1="150" x2="720" y2="150" stroke="#64748B" stroke-width="2"/>
+<g font-size="13" text-anchor="middle">
+<g fill="#2563EB"><circle cx="70" cy="150" r="7"/><circle cx="160" cy="150" r="7"/><circle cx="250" cy="150" r="7"/><circle cx="340" cy="150" r="7"/><circle cx="430" cy="150" r="7"/><circle cx="520" cy="150" r="7"/><circle cx="610" cy="150" r="7"/><circle cx="700" cy="150" r="7"/></g>
+<text x="70" y="180" font-weight="700">2017</text><text x="70" y="200">사인 인코딩</text><text x="70" y="218" fill="#475569" font-size="11">Transformer</text>
+<text x="160" y="120" font-weight="700">2018</text><text x="160" y="100">학습형·상대 위치</text><text x="160" y="82" fill="#475569" font-size="11">BERT, Shaw</text>
+<text x="250" y="180" font-weight="700">2019–20</text><text x="250" y="200">버킷 상대 편향</text><text x="250" y="218" fill="#475569" font-size="11">T5</text>
+<text x="340" y="120" font-weight="700">2021</text><text x="340" y="100">RoPE</text><text x="340" y="82" fill="#475569" font-size="11">RoFormer</text>
+<text x="430" y="180" font-weight="700">2022</text><text x="430" y="200">ALiBi</text><text x="430" y="218" fill="#475569" font-size="11">BLOOM·MPT</text>
+<text x="520" y="120" font-weight="700">2023</text><text x="520" y="100">PI · NTK · YaRN</text><text x="520" y="82" fill="#475569" font-size="11">문맥 확장</text>
+<text x="610" y="180" font-weight="700">2024</text><text x="610" y="200">base 50만, 128K</text><text x="610" y="218" fill="#475569" font-size="11">Llama 3/3.1</text>
+<text x="700" y="120" font-weight="700">2025</text><text x="700" y="100">로컬/글로벌 분리</text><text x="700" y="82" fill="#475569" font-size="11">Gemma 3</text>
+</g>
+<text x="380" y="270" text-anchor="middle" font-size="13" fill="#475569">흐름: 단어에 더하기 → 점수에 더하기 → Q·K 회전 → 회전 속도 조절로 문맥 늘리기</text>
+</svg>

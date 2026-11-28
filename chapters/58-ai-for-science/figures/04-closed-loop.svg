@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">과학 AI의 닫힌 루프</text>
+<g font-size="13" text-anchor="middle">
+<rect x="290" y="55" width="180" height="64" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="380" y="82" font-weight="700">AI 모델</text><text x="380" y="102" font-size="12" fill="#475569">예측 · 생성 · 순위</text>
+<rect x="540" y="150" width="190" height="64" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="635" y="177" font-weight="700">후보</text><text x="635" y="197" font-size="12" fill="#475569">구조 · 결정 · 분자 · 증명</text>
+<rect x="290" y="250" width="180" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="380" y="276" font-weight="700">검증</text><text x="380" y="296" font-size="12" fill="#475569">실험 · DFT · 수치 모델 · 증명기</text>
+<rect x="30" y="150" width="190" height="64" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="125" y="177" font-weight="700">학습 데이터</text><text x="125" y="197" font-size="12" fill="#475569">성공 + 실패 모두 기록</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#a)">
+<path d="M472,90 C560,95 630,110 635,146"/><path d="M635,216 C630,265 560,285 474,285"/><path d="M288,285 C200,285 130,260 125,218"/><path d="M125,148 C130,110 200,92 286,88"/>
+</g>
+<rect x="480" y="300" width="260" height="46" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="610" y="320" text-anchor="middle" font-size="12" fill="#B91C1C">검증이 틀리면 루프가 오류를 강화한다</text>
+<text x="610" y="337" text-anchor="middle" font-size="12" fill="#B91C1C">(A-Lab 자동 판정 논란, GNoME 비판)</text>
+</svg>

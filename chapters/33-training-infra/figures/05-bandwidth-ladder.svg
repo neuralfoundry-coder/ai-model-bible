@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="18" font-weight="700">데이터가 이동하는 거리와 대역폭 (H100 세대 대략치, 막대는 로그 눈금)</text>
+<g font-size="13">
+<text x="40" y="80">HBM3 (칩 안)</text><rect x="250" y="64" width="470" height="24" rx="6" fill="#2563EB"/><text x="710" y="81" text-anchor="end" fill="#fff">약 3,350 GB/s</text>
+<text x="40" y="130">NVLink (서버 안)</text><rect x="250" y="114" width="392" height="24" rx="6" fill="#10B981"/><text x="632" y="131" text-anchor="end" fill="#fff">900 GB/s</text>
+<text x="40" y="180">PCIe Gen5 x16</text><rect x="250" y="164" width="290" height="24" rx="6" fill="#F59E0B"/><text x="530" y="181" text-anchor="end" fill="#fff">약 64 GB/s(단방향)</text>
+<text x="40" y="230">IB/RoCE 400Gb/s (서버 간)</text><rect x="250" y="214" width="272" height="24" rx="6" fill="#7C3AED"/><text x="512" y="231" text-anchor="end" fill="#fff">약 50 GB/s</text>
+<text x="40" y="280">데이터센터 간 (예시)</text><rect x="250" y="264" width="120" height="24" rx="6" fill="#DC2626"/><text x="380" y="281" fill="#334155">수 GB/s 수준, 지연 ms</text>
+</g>
+<text x="40" y="330" font-size="13" fill="#334155">원칙: 통신이 가장 잦은 병렬 차원(텐서 병렬)을 가장 빠른 연결에, 가장 드문 것(데이터 병렬)을 느린 연결에 배치한다.</text>
+<text x="40" y="352" font-size="13" fill="#334155">한 단계 내려갈 때마다 대역폭이 대략 한 자릿수씩 줄어든다 — 31장 3D 병렬 배치의 물리적 근거.</text>
+<text x="40" y="380" font-size="11" fill="#64748B">데이터센터 간 수치는 회선 계약에 따라 크게 다른 개념적 예시.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">한 학습 스텝 동안 autograd에 일어나는 일</text>
+<g font-size="14" text-anchor="middle">
+<rect x="20" y="70" width="160" height="110" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<text x="100" y="100" font-weight="700" fill="#64748B">① zero_grad()</text>
+<text x="100" y="128" font-size="12" fill="#0F172A">.grad를 비운다</text>
+<text x="100" y="148" font-size="12" fill="#0F172A">(안 하면 누적)</text>
+<rect x="205" y="70" width="160" height="110" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/>
+<text x="285" y="100" font-weight="700" fill="#2563EB">② 순전파</text>
+<text x="285" y="128" font-size="12" fill="#0F172A">연산마다 grad_fn 기록</text>
+<text x="285" y="148" font-size="12" fill="#0F172A">중간값 저장 → 메모리↑</text>
+<rect x="390" y="70" width="160" height="110" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/>
+<text x="470" y="100" font-weight="700" fill="#10B981">③ backward()</text>
+<text x="470" y="128" font-size="12" fill="#0F172A">.grad에 += 누적</text>
+<text x="470" y="148" font-size="12" fill="#0F172A">그래프·중간값 해제</text>
+<rect x="575" y="70" width="165" height="110" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2"/>
+<text x="657" y="100" font-weight="700" fill="#7C3AED">④ step()</text>
+<text x="657" y="128" font-size="12" fill="#0F172A">no_grad 안에서</text>
+<text x="657" y="148" font-size="12" fill="#0F172A">θ ← θ − η·grad</text>
+<path d="M180 125 H205 M365 125 H390 M550 125 H575" stroke="#64748B" stroke-width="2"/>
+<path d="M657 180 V230 H100 V180" fill="none" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="380" y="252" font-size="13" fill="#64748B">다음 미니배치로 반복 — 두 번 backward하려면 retain_graph=True, 기록을 끊으려면 detach()</text>
+</g>
+</svg>

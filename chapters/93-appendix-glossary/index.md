@@ -14,7 +14,8 @@
 | 한국어 | 영어 | 장 | 설명 |
 |---|---|---|---|
 | 가드레일 | guardrail | 71 | 입출력 제한 장치 |
-| 가우시안 과정 | Gaussian process | 11 | 함수 위의 확률 분포 |
+| 가소성 손실 | loss of plasticity | 74 | 오래 학습한 망이 새 과제를 배우는 능력을 잃는 현상 |
+| 가우시안 과정 | Gaussian process | 8 | 함수 위의 확률 분포 |
 | 가우시안 혼합 모델 | Gaussian mixture model, GMM | 10 | 정규분포들의 혼합 |
 | 가중치 감쇠 | weight decay | 5 | 가중치를 0쪽으로 줄이는 정규화 |
 | 가중치 묶기 | weight tying | 24 | 입출력 임베딩 공유 |
@@ -30,7 +31,7 @@
 | 거부 | refusal | 71 | 유해 요청 응답 거절 |
 | 거부 응답 | rejected response | 39 | 선호되지 않은 응답 |
 | 거절 샘플링 | rejection sampling | 41 | 조건 만족 표본만 채택 |
-| 건초더미 속 바늘 | needle in a haystack | 35 | 장문맥 검색 평가 |
+| 건초더미 속 바늘 | needle in a haystack | 45 | 장문맥 검색 평가 |
 | 검색 증강 생성 | retrieval-augmented generation, RAG | 65 | 외부 문서 검색 후 생성 |
 | 검증 가능 보상 강화학습 | RL with verifiable rewards, RLVR | 41 | 정답 검사 가능한 보상 사용 |
 | 검증 데이터 | validation data | 1 | 하이퍼파라미터 선택용 데이터 |
@@ -43,6 +44,7 @@
 | 결측치 | missing value | 9 | 빠진 값 |
 | 결합 확률 | joint probability | 3 | $p(A,B)$ |
 | 경사하강법 | gradient descent | 4 | 그래디언트 반대 방향으로 이동 |
+| 경험 리플레이 | experience replay | 74 | 옛 데이터 일부를 저장해 새 데이터와 섞어 학습 |
 | 경험 재생 | experience replay | 12 | 과거 전이 재사용 버퍼 |
 | 계산 그래프 | computational graph | 4 | 연산을 노드로 표현한 그래프 |
 | 계산 최적 | compute-optimal | 30 | 고정 계산량에서 최소 손실 배분 |
@@ -53,7 +55,7 @@
 | 고윳값 | eigenvalue | 2 | $A v=\lambda v$의 $\lambda$ |
 | 공격 표면 | attack surface | 69 | 공격 가능한 진입점 전체 |
 | 공급망 공격 | supply chain attack | 72 | 의존성·모델 경로 오염 |
-| 공분산 | covariance | 3 | 두 변수의 함께 변하는 정도 |
+| 공분산 | covariance | 10 | 두 변수의 함께 변하는 정도 |
 | 공유 전문가 | shared expert | 26 | 모든 토큰이 거치는 전문가 |
 | 공정성 | fairness | 65 | 집단 간 공정한 결과 |
 | 과도한 권한 | excessive agency | 72 | 필요 이상 권한 부여 |
@@ -63,21 +65,23 @@
 | 과적합 | overfitting | 6 | 학습 데이터에만 과도하게 맞춤 |
 | 과정 감독 | process supervision | 41 | 추론 단계 감독 |
 | 과학습 | overtraining | 30 | 계산 최적보다 많은 토큰으로 학습 |
+| 광 인터커넥트 | optical interconnect | 75 | 칩·서버 사이 통신을 빛으로 |
 | 광학 컴퓨팅 | optical computing | 75 | 빛으로 연산 |
 | 교사 강요 | teacher forcing | 15 | 정답 이전 토큰을 입력으로 학습 |
 | 교사 모델 | teacher model | 42 | 증류의 큰 모델 |
 | 교차 검증 | cross-validation | 6 | 데이터를 나눠 반복 평가 |
 | 교차 배치 | cross-batch | 16 | 배치 간 음성 공유 |
-| 교차 어텐션 | cross-attention | 20 | 다른 시퀀스를 참조하는 어텐션 |
+| 교차 어텐션 | cross-attention | 23 | 다른 시퀀스를 참조하는 어텐션 |
 | 교차 인코더 | cross-encoder | 65 | 질의·문서 함께 인코딩 |
 | 교차엔트로피 | cross-entropy | 3 | $-\sum p\log q$, 분류 손실 |
 | 구조적 가지치기 | structured pruning | 42 | 채널·헤드 단위 제거 |
 | 구조화 출력 | structured output | 43 | 스키마에 맞춘 생성 |
-| 국소 최솟값 | local minimum | 4 | 주변보다 낮은 점 |
+| 국소 최솟값 | local minimum | 1 | 주변보다 낮은 점 |
 | 군집화 | clustering | 10 | 비슷한 데이터를 묶기 |
+| 굿하트의 법칙 | Goodhart's law | 76 | 측정이 목표가 되면 좋은 측정이 아니게 됨 |
 | 권력 추구 | power-seeking | 59 | 자원·영향력 확보 경향 |
 | 궤적 | trajectory | 68 | 상태·행동 연속 기록 |
-| 그라운딩 | grounding | 65 | 근거 자료에 기반한 응답 |
+| 그라운딩 | grounding | 68 | 근거 자료에 기반한 응답 |
 | 그래디언트 | gradient | 4 | 편미분 벡터, 가장 가파른 증가 방향 |
 | 그래디언트 누적 | gradient accumulation | 31 | 여러 스텝 그래디언트 합산 |
 | 그래디언트 부스팅 | gradient boosting | 9 | 잔차 방향으로 트리를 더함 |
@@ -124,7 +128,7 @@
 | 한국어 | 영어 | 장 | 설명 |
 |---|---|---|---|
 | 다양체 가설 | manifold hypothesis | 10 | 고차원 데이터가 저차원 다양체 위에 있다는 가정 |
-| 다음 토큰 예측 | next-token prediction | 23 | 언어모델 기본 학습 목표 |
+| 다음 토큰 예측 | next-token prediction | 1 | 언어모델 기본 학습 목표 |
 | 다의적 뉴런 | polysemantic neuron | 61 | 여러 개념에 반응하는 뉴런 |
 | 다중 토큰 예측 | multi-token prediction, MTP | 48 | 여러 미래 토큰 동시 예측 |
 | 다층 퍼셉트론 | multilayer perceptron, MLP | 13 | 완전연결 은닉층을 쌓은 신경망 |
@@ -134,9 +138,10 @@
 | 단위행렬 | identity matrix | 2 | 대각 원소 1, 나머지 0 |
 | 단의적 특징 | monosemantic feature | 61 | 한 개념에 대응하는 특징 |
 | 대각합 | trace | 2 | 대각 원소의 합 |
+| 대리 기울기 | surrogate gradient | 75 | 미분 불가능한 스파이크 대신 쓰는 부드러운 기울기 |
 | 대비 프레임워크 | Preparedness Framework | 60 | OpenAI 위험 대비 정책 |
 | 대조 학습 | contrastive learning | 16 | 양성은 가깝게 음성은 멀게 학습 |
-| 더 파일 | The Pile | 28 | EleutherAI의 다원 텍스트 데이터셋 |
+| 더 파일 | The Pile | 52 | EleutherAI의 다원 텍스트 데이터셋 |
 | 데이터 병렬 | data parallelism | 31 | 데이터를 장치별로 분할 |
 | 데이터 오염 | data contamination | 35 | 평가 데이터가 학습에 섞임 |
 | 데이터 유출 | data exfiltration | 70 | 정보를 외부로 빼냄 |
@@ -153,6 +158,7 @@
 | 독립 동일 분포 | i.i.d. | 3 | 서로 독립이며 같은 분포를 따름 |
 | 드롭 패스 | drop path, stochastic depth | 17 | 층 무작위 생략 |
 | 드롭아웃 | dropout | 6 | 학습 중 뉴런 무작위 제거 |
+| 들쭉날쭉한 경계 | jagged frontier | 76 | AI 능력이 과업마다 고르지 않은 현상 |
 | 디코더 | decoder | 23 | 출력을 생성하는 부분 |
 | 디코더 전용 | decoder-only | 23 | 자기회귀 생성 구조(GPT) |
 | 디코드 | decode | 43 | 토큰을 하나씩 생성하는 단계 |
@@ -226,6 +232,7 @@
 | 모델 | model | 1 | 입력을 출력으로 사상하는 매개변수화된 함수 |
 | 모델 기반 강화학습 | model-based RL | 12 | 환경 모형을 학습해 계획 |
 | 모델 병합 | model merging | 37 | 여러 모델 가중치 결합 |
+| 모델 붕괴 | model collapse | 28 | 자기 생성 데이터 반복 학습으로 다양성 상실 |
 | 모델 수프 | model soup | 37 | 미세조정 모델 평균 |
 | 모델 스펙 | model spec | 44 | 모델 행동 명세 문서 |
 | 모델 역전 공격 | model inversion | 63 | 출력으로 입력 특징 복원 |
@@ -323,8 +330,9 @@
 
 | 한국어 | 영어 | 장 | 설명 |
 |---|---|---|---|
+| 사건 기반 연산 | event-driven computation | 75 | 신호가 있을 때만 계산 |
 | 사고 대응 | incident response | 73 | 보안 사고 처리 절차 |
-| 사고 예산 | thinking budget | 41 | 추론 토큰 한도 |
+| 사고 예산 | thinking budget | 45 | 추론 토큰 한도 |
 | 사고의 연쇄 | chain-of-thought, CoT | 41 | 단계별 추론 서술 |
 | 사실성 | factuality | 65 | 사실과의 일치 |
 | 사용 정책 | usage policy | 71 | 허용 사용 범위 규정 |
@@ -336,6 +344,7 @@
 | 사후학습 | post-training | 36 | 사전학습 이후 정렬·특화 학습 |
 | 산술 강도 | arithmetic intensity | 25 | 바이트당 연산량 |
 | 상대 위치 인코딩 | relative positional encoding | 21 | 토큰 간 거리 기반 위치 |
+| 상보적 학습 시스템 | complementary learning systems | 74 | 해마(빠른 저장)·신피질(느린 학습) 분업 이론 |
 | 상태 | state | 12 | 환경의 현재 정보 |
 | 상태 공간 모델 | state space model, SSM | 27 | 연속 상태방정식 기반 시퀀스 모델 |
 | 상호정보량 | mutual information | 3 | 한 변수가 다른 변수에 주는 정보 |
@@ -354,21 +363,21 @@
 | 선택적 상태 공간 | selective state space | 27 | 입력 의존 SSM 파라미터 |
 | 선형 변환 | linear transformation | 2 | 덧셈·스칼라배를 보존하는 사상 |
 | 선형 분리 가능 | linearly separable | 7 | 초평면으로 나눌 수 있음 |
-| 선형 어텐션 | linear attention | 25 | 커널화로 선형 복잡도 |
+| 선형 어텐션 | linear attention | 27 | 커널화로 선형 복잡도 |
 | 선형 워밍업 | linear warmup | 5 | 학습률 선형 증가 |
 | 선형 탐침 | linear probe | 61 | 표현에 선형 분류기 적용 |
 | 선형 표현 가설 | linear representation hypothesis | 61 | 개념이 선형 방향으로 표현됨 |
-| 선형 회귀 | linear regression | 1 | 입력의 선형 결합으로 예측 |
+| 선형 회귀 | linear regression | 6 | 입력의 선형 결합으로 예측 |
 | 선호 데이터 | preference data | 38 | 응답 쌍의 선호 레이블 |
 | 세분화 전문가 | fine-grained experts | 26 | 작은 전문가 다수로 분할 |
 | 센텐스피스 | SentencePiece | 29 | 언어 독립 토크나이저 라이브러리 |
 | 셀 상태 | cell state | 15 | LSTM 장기 기억 통로 |
-| 셀프 어텐션 | self-attention | 20 | 같은 시퀀스 내 토큰 간 어텐션 |
+| 셀프 어텐션 | self-attention | 19 | 같은 시퀀스 내 토큰 간 어텐션 |
 | 소버린 AI | sovereign AI | 50 | 자국 주도 AI 역량 |
 | 소재 탐색 | materials discovery | 58 | AI로 신소재 발견 |
 | 소프트 마진 | soft margin | 8 | 일부 오분류를 허용하는 마진 |
 | 소프트맥스 | softmax | 3 | 점수를 확률로 정규화 |
-| 속도 제한 | rate limiting | 73 | 호출 빈도 제한 |
+| 속도 제한 | rate limiting | 71 | 호출 빈도 제한 |
 | 손실 마스킹 | loss masking | 36 | 프롬프트 토큰 손실 제외 |
 | 손실 스케일링 | loss scaling | 32 | FP16 언더플로 방지 |
 | 손실 스파이크 | loss spike | 32 | 학습 중 손실 급등 |
@@ -399,6 +408,7 @@
 | 시각 지시 튜닝 | visual instruction tuning | 55 | 이미지 포함 지시 학습 |
 | 시간차 학습 | temporal-difference learning | 12 | 부트스트랩 가치 추정 |
 | 시그모이드 | sigmoid | 7 | $1/(1+e^{-x})$ |
+| 시나리오 계획 | scenario planning | 76 | 여러 미래를 그려 공통 대응을 찾는 기법 |
 | 시뮬레이션-실제 전이 | sim-to-real transfer | 57 | 시뮬레이터 학습을 실제로 |
 | 시스템 프롬프트 | system prompt | 36 | 모델 행동을 정하는 상위 지시 |
 | 시퀀스 병렬 | sequence parallelism | 31 | 시퀀스 축 분할 |
@@ -465,6 +475,7 @@
 | 엡실론 탐욕 | epsilon-greedy | 12 | 확률 $\epsilon$으로 무작위 행동 |
 | 엣지 AI | edge AI | 42 | 기기 내 추론 |
 | 역강화학습 | inverse reinforcement learning | 12 | 행동에서 보상 추정 |
+| 역방향 전이 | backward transfer, BWT | 74 | 새 과제 학습이 옛 과제 성능에 준 변화 |
 | 역전파 | backpropagation | 13 | 연쇄 법칙으로 그래디언트 역방향 전파 |
 | 역행렬 | inverse matrix | 2 | 곱하면 단위행렬이 되는 행렬 |
 | 연속 배칭 | continuous batching | 43 | 요청을 토큰 단위로 동적 배칭 |
@@ -496,6 +507,7 @@
 | 원-핫 범주 인코딩 | categorical encoding | 9 | 범주형 변수 수치화 |
 | 원-핫 인코딩 | one-hot encoding | 16 | 하나만 1인 벡터 표현 |
 | 월드 모델 | world model | 57 | 환경 동역학 예측 모델 |
+| 웨이퍼 스케일 엔진 | wafer-scale engine | 75 | 웨이퍼 한 장 전체를 쓰는 칩 |
 | 위스퍼 | Whisper | 56 | OpenAI 음성 인식 모델 |
 | 위치 인코딩 | positional encoding | 21 | 순서 정보 주입 |
 | 위험 기반 접근 | risk-based approach | 66 | 위험도별 차등 규제 |
@@ -523,7 +535,7 @@
 | 이중 하강 | double descent | 6 | 모델 크기 증가 시 오차가 내렸다 올랐다 다시 내림 |
 | 인간 평가 | human evaluation | 35 | 사람이 품질 판정 |
 | 인간 피드백 강화학습 | reinforcement learning from human feedback, RLHF | 38 | 사람 선호로 보상 학습 후 RL |
-| 인공 뉴런 | artificial neuron | 13 | 가중합에 활성화를 적용하는 단위 |
+| 인공 뉴런 | artificial neuron | 7 | 가중합에 활성화를 적용하는 단위 |
 | 인공지능 | artificial intelligence, AI | 1 | 지능적 행동을 하는 기계를 만드는 분야 |
 | 인공지능기본법 | Korea AI Framework Act | 66 | 한국 AI 기본법(2026.1.22 시행) |
 | 인과 마스크 | causal mask | 20 | 미래 토큰을 가리는 마스크 |
@@ -550,7 +562,7 @@
 | 자기 비평 | self-critique | 40 | 모델이 스스로 답을 평가 |
 | 자기 일관성 | self-consistency | 41 | 여러 추론 다수결 |
 | 자기지도 학습 | self-supervised learning | 16 | 데이터 자체에서 감독 신호를 만드는 학습 |
-| 자기회귀 | autoregressive | 23 | 이전 출력으로 다음을 예측 |
+| 자기회귀 | autoregressive | 27 | 이전 출력으로 다음을 예측 |
 | 자동 레드팀 | automated red teaming | 60 | 모델로 공격 시험 자동화 |
 | 자동 연구 | automated research | 74 | AI가 연구 과정 수행 |
 | 자동미분 | automatic differentiation, autograd | 4 | 계산 그래프로 미분 자동 계산 |
@@ -567,7 +579,7 @@
 | 장애 복구 | fault tolerance | 33 | 장애 시 학습 재개 |
 | 재매개변수화 기법 | reparameterization trick | 18 | 표본을 미분 가능하게 만드는 기법 |
 | 재현 학습 | rehearsal, replay | 74 | 과거 데이터 재사용 |
-| 재현율 | recall | 35 | 실제 양성 중 맞힌 비율 |
+| 재현율 | recall | 62 | 실제 양성 중 맞힌 비율 |
 | 적대적 예제 | adversarial example | 64 | 미세 섭동으로 오분류 유도 |
 | 적대적 학습 | adversarial training | 64 | 적대적 예제로 학습 |
 | 전문가 | expert | 26 | MoE의 개별 FFN |
@@ -594,7 +606,7 @@
 | 정책 위반 | policy violation | 71 | 사용 정책 위반 |
 | 정확도 | accuracy | 35 | 맞힌 비율 |
 | 제로 트러스트 | zero trust | 73 | 기본 불신 보안 모델 |
-| 제로샷 | zero-shot | 35 | 예시 없이 수행 |
+| 제로샷 | zero-shot | 53 | 예시 없이 수행 |
 | 제로샷 분류 | zero-shot classification | 53 | 학습 없이 텍스트 레이블로 분류 |
 | 제미나이 | Gemini | 45 | 구글 네이티브 멀티모달 모델 |
 | 제약 디코딩 | constrained decoding | 43 | 문법 제약 생성 |
@@ -609,6 +621,7 @@
 | 중간 학습 | mid-training | 34 | 사전학습과 사후학습 사이 단계 |
 | 중복 제거 | deduplication | 28 | 중복 문서 제거 |
 | 중첩 | superposition | 61 | 뉴런 수보다 많은 특징 표현 |
+| 지능 폭발 | intelligence explosion | 76 | AI가 더 나은 AI를 설계해 급가속한다는 가설 |
 | 지니 불순도 | Gini impurity | 9 | 노드의 혼합 정도 척도 |
 | 지도 미세조정 | supervised fine-tuning, SFT | 36 | 시연 데이터로 미세조정 |
 | 지도 학습 | supervised learning | 1 | 정답 레이블이 있는 학습 |
@@ -680,6 +693,7 @@
 | 콜드 스타트 | cold start | 41 | RL 이전 소량 SFT |
 | 쿼리 | query | 20 | 찾고자 하는 것의 벡터 |
 | 큐원 | Qwen | 48 | 알리바바 모델 계열 |
+| 크로스바 | crossbar array | 75 | 격자형 메모리 셀로 행렬-벡터 곱 수행 |
 | 클러스터 | cluster | 33 | 연결된 계산 노드 집합 |
 | 클로드 | Claude | 46 | Anthropic 언어모델 계열 |
 | 클리핑 비율 | clipping ratio | 38 | PPO 정책 비율 제한값 |
@@ -695,12 +709,13 @@
 |---|---|---|---|
 | 탈옥 | jailbreak | 71 | 안전 장치 우회 |
 | 탐색-활용 딜레마 | exploration–exploitation tradeoff | 12 | 새 시도와 아는 최선의 균형 |
-| 터미널-벤치 | Terminal-Bench | 68 | 터미널 작업 에이전트 평가 |
+| 터미널-벤치 | Terminal-Bench | 35 | 터미널 작업 에이전트 평가 |
 | 테스트 데이터 | test data | 1 | 최종 성능 평가용 데이터 |
 | 텍스트-이미지 | text-to-image | 54 | 텍스트로 이미지 생성 |
 | 텐서 | tensor | 2 | 다차원 배열 |
 | 텐서 병렬 | tensor parallelism | 31 | 행렬 연산을 장치 간 분할 |
 | 텐서 코어 | tensor core | 32 | 행렬곱 전용 GPU 유닛 |
+| 토론 | debate (AI safety via debate) | 76 | 두 AI의 논쟁을 사람이 판정하는 감독 기법 |
 | 토크나이저 | tokenizer | 29 | 텍스트를 토큰으로 나누는 도구 |
 | 토큰 | token | 29 | 모델 입력 단위 |
 | 토큰 효율 | token fertility | 29 | 단어당 토큰 수 |
@@ -712,6 +727,7 @@
 | 트랜스포머 블록 | Transformer block | 22 | 어텐션+FFN 단위 |
 | 트리거 | trigger | 62 | 백도어 발동 입력 패턴 |
 | 특수 토큰 | special token | 29 | BOS, EOS, PAD 등 제어 토큰 |
+| 특이점 | technological singularity | 76 | 초인적 AI 이후 예측 불가능해진다는 가설 |
 | 특잇값 분해 | singular value decomposition, SVD | 2 | $A=U\Sigma V^\top$ 분해 |
 | 특징 | feature | 1 | 입력을 표현하는 측정값 |
 | 특징 공학 | feature engineering | 9 | 수작업 특징 설계 |
@@ -725,6 +741,7 @@
 
 | 한국어 | 영어 | 장 | 설명 |
 |---|---|---|---|
+| 파국적 망각 | catastrophic forgetting | 74 | 새 과제 학습으로 옛 과제를 급격히 잊음 |
 | 파라미터 | parameter | 1 | 학습으로 정해지는 모델 내부 값 |
 | 파운데이션 모델 | foundation model | 50 | 다양한 과제의 기반 대형 모델 |
 | 파이프라인 버블 | pipeline bubble | 31 | 파이프라인 유휴 시간 |
@@ -762,7 +779,7 @@
 | 프롬프트 엔지니어링 | prompt engineering | 44 | 입력 설계 기법 |
 | 프롬프트 인젝션 | prompt injection | 70 | 입력으로 지시를 탈취하는 공격 |
 | 프롬프트 튜닝 | prompt tuning | 37 | 소프트 프롬프트 학습 |
-| 프리픽스 캐싱 | prefix caching | 43 | 공통 접두부 KV 재사용 |
+| 프리픽스 캐싱 | prefix caching | 25 | 공통 접두부 KV 재사용 |
 | 프리픽스 튜닝 | prefix tuning | 37 | 학습 가능한 접두 벡터 |
 | 프리필 | prefill | 43 | 프롬프트 일괄 처리 단계 |
 | 플라밍고 | Flamingo | 55 | 교차 어텐션 VLM |
@@ -776,11 +793,12 @@
 | 한국어 | 영어 | 장 | 설명 |
 |---|---|---|---|
 | 하드 네거티브 | hard negative | 16 | 구별하기 어려운 음성 예 |
+| 하드웨어 복권 | hardware lottery | 75 | 당시 하드웨어와 맞아 성공하는 연구 아이디어 |
 | 하이브리드 검색 | hybrid search | 65 | 키워드+벡터 검색 |
 | 하이브리드 아키텍처 | hybrid architecture | 27 | 어텐션과 SSM 층 혼합 |
 | 하이에나 | Hyena | 27 | 긴 합성곱 기반 연산자 |
 | 하이퍼클로바 X | HyperCLOVA X | 50 | 네이버 한국어 LLM |
-| 하이퍼파라미터 | hyperparameter | 1 | 학습 전에 사람이 정하는 설정값 |
+| 하이퍼파라미터 | hyperparameter | 34 | 학습 전에 사람이 정하는 설정값 |
 | 학생 모델 | student model | 42 | 증류받는 작은 모델 |
 | 학습 | learning | 1 | 데이터로부터 성능을 개선하는 과정 |
 | 학습 곡선 | learning curve | 24 | 단계별 손실 추이 |
@@ -827,7 +845,7 @@
 | 회로 | circuit | 61 | 특정 기능을 수행하는 하위 네트워크 |
 | 휴먼 인 더 루프 | human-in-the-loop | 73 | 사람 승인 개입 |
 | 희소 모델 | sparse model | 26 | 일부 파라미터만 활성화 |
-| 희소 보상 | sparse reward | 12 | 드물게 주어지는 보상 |
+| 희소 보상 | sparse reward | 68 | 드물게 주어지는 보상 |
 | 희소 어텐션 | sparse attention | 25 | 일부 위치만 어텐션 |
 | 희소 오토인코더 | sparse autoencoder, SAE | 61 | 활성값을 희소 특징으로 분해 |
 | 힌지 손실 | hinge loss | 8 | SVM 손실 $\max(0,1-yf)$ |
@@ -850,13 +868,13 @@
 | ALiBi | attention with linear biases | 21 | 거리 비례 어텐션 편향 |
 | API | application programming interface | 67 | 프로그램 간 호출 규약 |
 | ARC-AGI | ARC-AGI | 35 | 추상 추론 퍼즐 평가 |
-| AUC | area under the curve | 35 | ROC 곡선 아래 면적 |
+| AUC | area under the curve | 63 | ROC 곡선 아래 면적 |
 | AWQ | activation-aware weight quantization | 42 | 활성값 고려 양자화 |
 | BBQ | Bias Benchmark for QA | 65 | 사회적 편향 평가 |
 | BERT | Bidirectional Encoder Representations from Transformers | 23 | 마스크 언어모델 인코더 |
 | BF16 | bfloat16 | 32 | 지수 8비트 16비트 형식 |
 | BIG-bench | BIG-bench | 35 | 대규모 협업 벤치마크 |
-| BLEU | BLEU | 35 | 번역 n-그램 일치 지표 |
+| BLEU | BLEU | 19 | 번역 n-그램 일치 지표 |
 | BM25 | BM25 | 65 | 확률적 키워드 순위 함수 |
 | BPTT | backpropagation through time | 15 | 시간축 전개 역전파 |
 | CartPole | CartPole | 12 | 막대 균형 고전 RL 환경 |
@@ -916,7 +934,7 @@
 | HBM | high bandwidth memory | 25 | GPU 고대역 메모리 |
 | He 초기화 | He/Kaiming initialization | 17 | ReLU용 분산 설정 |
 | HellaSwag | HellaSwag | 35 | 상식 문장 완성 평가 |
-| HELM | Holistic Evaluation of Language Models | 35 | 다면 평가 프레임워크 |
+| HELM | Holistic Evaluation of Language Models | 52 | 다면 평가 프레임워크 |
 | HLE | Humanity's Last Exam | 35 | 최고난도 지식 평가 |
 | HNSW | hierarchical navigable small world | 67 | 근사 최근접 이웃 그래프 색인 |
 | HumanEval | HumanEval | 35 | 파이썬 함수 생성 평가 |
@@ -950,7 +968,7 @@
 | MinHash | MinHash | 28 | 자카드 유사도 근사 해시 |
 | MITRE ATLAS | MITRE ATLAS | 69 | AI 공격 전술·기법 지식베이스 |
 | Mixtral | Mixtral | 26 | Mistral의 8전문가 MoE |
-| MLX | MLX | 42 | Apple 실리콘 배열 프레임워크 |
+| MLX | MLX | 52 | Apple 실리콘 배열 프레임워크 |
 | MMLU | Massive Multitask Language Understanding | 35 | 57과목 지식 평가 |
 | MNIST | MNIST | 10 | 손글씨 숫자 데이터셋 |
 | MXFP4 | microscaling FP4 | 32 | 블록 스케일 4비트 형식 |
@@ -972,6 +990,7 @@
 | PEFT | parameter-efficient fine-tuning | 37 | 일부 파라미터만 학습 |
 | PGD | projected gradient descent | 64 | 반복 투영 공격 |
 | PII 제거 | PII removal | 28 | 개인식별정보 삭제 |
+| PIM | processing-in-memory | 75 | 메모리 안에서 연산 |
 | Post-LN | post-layer normalization | 22 | 잔차 합 뒤에 정규화 |
 | PPO | proximal policy optimization | 38 | 클립된 정책 경사 알고리즘 |
 | Pre-LN | pre-layer normalization | 22 | 서브층 앞에 정규화 |

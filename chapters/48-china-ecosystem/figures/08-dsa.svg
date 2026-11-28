@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">DeepSeek 희소 어텐션(DSA)의 적응 학습 (V3.2, 2025.12)</text>
+<text x="16" y="86" font-size="13" font-weight="700" fill="#334155">구조 — MLA 위에 얹은 2단계 선택</text>
+<rect x="16.0" y="96" width="233.3" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="132.7" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">번개 인덱서</text>
+<text x="132.7" y="137" text-anchor="middle" font-size="10.5" fill="#334155">적은 헤드·FP8</text>
+<text x="132.7" y="151" text-anchor="middle" font-size="10.5" fill="#334155">ReLU 점수 I(t,s)</text>
+<line x1="250.3" y1="132" x2="262.3" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="263.3" y="96" width="233.3" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="380.0" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Top-k 선택</text>
+<text x="380.0" y="137" text-anchor="middle" font-size="10.5" fill="#334155">쿼리마다</text>
+<text x="380.0" y="151" text-anchor="middle" font-size="10.5" fill="#334155">KV 2,048개</text>
+<line x1="497.7" y1="132" x2="509.7" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="510.7" y="96" width="233.3" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="627.3" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">주 어텐션</text>
+<text x="627.3" y="137" text-anchor="middle" font-size="10.5" fill="#334155">선택된 KV에만</text>
+<text x="627.3" y="151" text-anchor="middle" font-size="10.5" fill="#334155">MLA 어텐션</text>
+<text x="16" y="196" font-size="13" font-weight="700" fill="#334155">계속 사전학습 — V3.1-Terminus(128K)에서 출발</text>
+<rect x="16.0" y="206" width="171.5" height="72" rx="10" fill="#CFFAFE" stroke="#0891B2" stroke-width="2"/>
+<text x="101.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">밀집 워밍업</text>
+<text x="101.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">인덱서만 학습, KL로</text>
+<text x="101.8" y="261" text-anchor="middle" font-size="10.5" fill="#334155">주 어텐션 분포 모방</text>
+<line x1="188.5" y1="242" x2="200.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="206" width="171.5" height="72" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="287.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">규모</text>
+<text x="287.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">1,000 스텝</text>
+<text x="287.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">2.1B 토큰, LR 1e-3</text>
+<line x1="374.0" y1="242" x2="386.0" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="206" width="171.5" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="472.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">희소 학습</text>
+<text x="472.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">전체 파라미터</text>
+<text x="472.8" y="261" text-anchor="middle" font-size="10.5" fill="#334155">15,000 스텝</text>
+<line x1="559.5" y1="242" x2="571.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="206" width="171.5" height="72" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="658.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">규모</text>
+<text x="658.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">943.7B 토큰</text>
+<text x="658.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">LR 7.3e-6</text>
+<text x="380" y="316" text-anchor="middle" font-size="11" fill="#64748B">인덱서는 KL 손실로만, 본 모델은 언어 모델 손실로만 갱신(입력 분리). 출처: arXiv:2512.02556</text>
+</svg>

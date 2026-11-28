@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">고무줄(PI)과 변속기(NTK): 4K → 128K로 늘릴 때</text>
+<g font-size="13">
+<text x="40" y="74" font-weight="700" fill="#0F172A" font-size="15">시계(바늘)</text>
+<text x="200" y="74" font-weight="700" fill="#2563EB" font-size="15">PI: 모든 바늘을 32배 느리게</text>
+<text x="490" y="74" font-weight="700" fill="#7C3AED" font-size="15">NTK: 느린 바늘만 크게</text>
+<text x="40" y="112">0번 (가장 빠름)</text>
+<rect x="200" y="96" width="240" height="24" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="210" y="113">주기 6 → 201 (×32)</text>
+<rect x="490" y="96" width="30" height="24" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="530" y="113">6 → 6 (그대로)</text>
+<text x="40" y="162">32번 (중간)</text>
+<rect x="200" y="146" width="240" height="24" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="210" y="163">628 → 20,106 (×32)</text>
+<rect x="490" y="146" width="80" height="24" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="580" y="163">628 → 3,653 (×5.8)</text>
+<text x="40" y="212">63번 (가장 느림)</text>
+<rect x="200" y="196" width="240" height="24" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="210" y="213">5.4만 → 174만 (×32)</text>
+<rect x="490" y="196" width="230" height="24" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="500" y="213">5.4만 → 174만 (×32)</text>
+<line x1="40" y1="246" x2="720" y2="246" stroke="#CBD5E1" stroke-width="2"/>
+<text x="40" y="276" fill="#DC2626">PI의 대가: 바로 옆 단어 사이 각도까지 1/32로 줄어 "가까운 거리" 구분이 흐려진다</text>
+<text x="40" y="302" fill="#10B981">NTK의 생각: 빠른 바늘(가까운 거리 담당)은 지키고, 느린 바늘만 늦춘다</text>
+<text x="40" y="328" fill="#475569">YaRN: 구간을 나눠 빠른=그대로 · 느린=보간 · 중간=섞기 + 온도 보정 (출처: rope_more.py ⑨ 실행값)</text>
+</g>
+</svg>

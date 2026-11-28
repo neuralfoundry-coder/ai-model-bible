@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#64748B"/></marker></defs>
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">세기 방식: 동시 출현 횟수 → PMI → SVD → 단어 벡터</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="55" width="200" height="200" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<text x="120" y="78" font-weight="700">① 횟수 X (V×V)</text>
+<text x="70" y="105" fill="#64748B">왕관</text><text x="120" y="105" fill="#64748B">시장</text><text x="170" y="105" fill="#64748B">그리고</text>
+<text x="35" y="135" text-anchor="start">왕</text><text x="70" y="135">329</text><text x="120" y="135">0</text><text x="170" y="135">…</text>
+<text x="35" y="165" text-anchor="start">여왕</text><text x="70" y="165">…</text><text x="120" y="165">0</text><text x="170" y="165">…</text>
+<text x="35" y="195" text-anchor="start">오늘</text><text x="70" y="195">…</text><text x="120" y="195">…</text><text x="170" y="195">610</text>
+<text x="120" y="235" fill="#64748B" font-size="12">흔한 단어끼리 횟수가 크다</text>
+<path d="M225,155H262" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="268" y="55" width="200" height="200" rx="10" fill="#fff" stroke="#F59E0B" stroke-width="2"/>
+<text x="368" y="78" font-weight="700">② PMI = log p(i,j)/p(i)p(j)</text>
+<text x="368" y="115">PMI(왕, 왕관) = <tspan fill="#047857" font-weight="700">+1.60</tspan></text>
+<text x="368" y="145">PMI(소년, 놀이터) = <tspan fill="#047857" font-weight="700">+1.07</tspan></text>
+<text x="368" y="175">PMI(오늘, 그리고) = <tspan fill="#DC2626" font-weight="700">−0.42</tspan></text>
+<text x="368" y="215" fill="#64748B" font-size="12">'우연보다 얼마나 자주' 나왔나</text>
+<text x="368" y="235" fill="#64748B" font-size="12">음수는 0으로 자르면 PPMI</text>
+<path d="M473,155H510" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="516" y="55" width="224" height="200" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/>
+<text x="628" y="78" font-weight="700">③ SVD: M ≈ U Σ Vᵀ</text>
+<rect x="540" y="95" width="40" height="110" fill="#DBEAFE" stroke="#2563EB"/><text x="560" y="155">U</text>
+<rect x="590" y="95" width="40" height="40" fill="#FEF3C7" stroke="#F59E0B"/><text x="610" y="120">Σ</text>
+<rect x="640" y="95" width="80" height="40" fill="#DBEAFE" stroke="#2563EB"/><text x="680" y="120">Vᵀ</text>
+<text x="628" y="230" fill="#1D4ED8" font-size="12.5">단어 i의 벡터 = U의 i행 × √Σ</text>
+<text x="628" y="248" fill="#64748B" font-size="12">상위 d개 축만 남긴다</text>
+</g>
+<text x="380" y="290" text-anchor="middle" font-size="13.5">예측 방식(SGNS)도 최적점에서는 PMI − log k 행렬을 암묵적으로 분해한다 [Levy 2014]</text>
+<text x="380" y="312" text-anchor="middle" font-size="12.5" fill="#64748B">숫자는 이 장 합성 말뭉치의 실제 실행값(code/count_vs_predict.py)</text>
+</svg>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="450" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">OpenAI 문서의 공개 수준 변화 (2018–2025)</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">44.8절 표를 색으로 옮김. 2023년을 경계로 아키텍처·하이퍼파라미터 공개가 사라지고 안전 평가가 늘어난다</text>
+<text x="244.0" y="72" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">아키텍처</text>
+<text x="352.0" y="72" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">데이터</text>
+<text x="460.0" y="72" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">하이퍼파라미터</text>
+<text x="568.0" y="72" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">사후학습</text>
+<text x="676.0" y="72" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">안전 평가</text>
+<text x="180" y="101" text-anchor="end" font-size="12" fill="#0F172A">GPT-1 2018</text>
+<rect x="192" y="82" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="244.0" y="101" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="300" y="82" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="352.0" y="101" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="408" y="82" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="460.0" y="101" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="516" y="82" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="568.0" y="101" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="624" y="82" width="104" height="28" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="676.0" y="101" text-anchor="middle" font-size="11" fill="#334155">없음/비공개</text>
+<text x="180" y="133" text-anchor="end" font-size="12" fill="#0F172A">GPT-2 2019</text>
+<rect x="192" y="114" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="244.0" y="133" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="300" y="114" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="352.0" y="133" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="408" y="114" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="460.0" y="133" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="516" y="114" width="104" height="28" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="568.0" y="133" text-anchor="middle" font-size="11" fill="#334155">없음/비공개</text>
+<rect x="624" y="114" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="676.0" y="133" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<text x="180" y="165" text-anchor="end" font-size="12" fill="#0F172A">GPT-3 2020</text>
+<rect x="192" y="146" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="244.0" y="165" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="300" y="146" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="352.0" y="165" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="408" y="146" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="460.0" y="165" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="516" y="146" width="104" height="28" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="568.0" y="165" text-anchor="middle" font-size="11" fill="#334155">없음/비공개</text>
+<rect x="624" y="146" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="676.0" y="165" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<text x="180" y="197" text-anchor="end" font-size="12" fill="#0F172A">Codex 2021</text>
+<rect x="192" y="178" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="244.0" y="197" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="300" y="178" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="352.0" y="197" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="408" y="178" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="460.0" y="197" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="516" y="178" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="568.0" y="197" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="624" y="178" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="676.0" y="197" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<text x="180" y="229" text-anchor="end" font-size="12" fill="#0F172A">InstructGPT 2022</text>
+<rect x="192" y="210" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="244.0" y="229" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="300" y="210" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="352.0" y="229" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="408" y="210" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="460.0" y="229" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="516" y="210" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="568.0" y="229" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="624" y="210" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="676.0" y="229" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<text x="180" y="261" text-anchor="end" font-size="12" fill="#0F172A">GPT-4 2023</text>
+<rect x="192" y="242" width="104" height="28" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="244.0" y="261" text-anchor="middle" font-size="11" fill="#334155">없음/비공개</text>
+<rect x="300" y="242" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="352.0" y="261" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="408" y="242" width="104" height="28" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="460.0" y="261" text-anchor="middle" font-size="11" fill="#334155">없음/비공개</text>
+<rect x="516" y="242" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="568.0" y="261" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="624" y="242" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="676.0" y="261" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<text x="180" y="293" text-anchor="end" font-size="12" fill="#0F172A">GPT-4o 2024</text>
+<rect x="192" y="274" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="244.0" y="293" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="300" y="274" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="352.0" y="293" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="408" y="274" width="104" height="28" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="460.0" y="293" text-anchor="middle" font-size="11" fill="#334155">없음/비공개</text>
+<rect x="516" y="274" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="568.0" y="293" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="624" y="274" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="676.0" y="293" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<text x="180" y="325" text-anchor="end" font-size="12" fill="#0F172A">o1 2024</text>
+<rect x="192" y="306" width="104" height="28" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="244.0" y="325" text-anchor="middle" font-size="11" fill="#334155">없음/비공개</text>
+<rect x="300" y="306" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="352.0" y="325" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="408" y="306" width="104" height="28" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="460.0" y="325" text-anchor="middle" font-size="11" fill="#334155">없음/비공개</text>
+<rect x="516" y="306" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="568.0" y="325" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="624" y="306" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="676.0" y="325" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<text x="180" y="357" text-anchor="end" font-size="12" fill="#0F172A">gpt-oss 2025</text>
+<rect x="192" y="338" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="244.0" y="357" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<rect x="300" y="338" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="352.0" y="357" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="408" y="338" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="460.0" y="357" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="516" y="338" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="568.0" y="357" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="624" y="338" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="676.0" y="357" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<text x="180" y="389" text-anchor="end" font-size="12" fill="#0F172A">GPT-5 2025</text>
+<rect x="192" y="370" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="244.0" y="389" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="300" y="370" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="352.0" y="389" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="408" y="370" width="104" height="28" rx="6" fill="#E2E8F0" stroke="#94A3B8"/>
+<text x="460.0" y="389" text-anchor="middle" font-size="11" fill="#334155">없음/비공개</text>
+<rect x="516" y="370" width="104" height="28" rx="6" fill="#FEF3C7" stroke="#94A3B8"/>
+<text x="568.0" y="389" text-anchor="middle" font-size="11" fill="#334155">일부·범주만</text>
+<rect x="624" y="370" width="104" height="28" rx="6" fill="#D1FAE5" stroke="#94A3B8"/>
+<text x="676.0" y="389" text-anchor="middle" font-size="11" fill="#334155">상세 공개</text>
+<line x1="40" y1="240" x2="740" y2="240" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 4"/><text x="380" y="422" text-anchor="middle" font-size="11.5" fill="#DC2626">빨간 점선 = GPT-4 기술보고서(2023.3): 이후 아키텍처·학습 세부 비공개가 기본값</text>
+</svg>

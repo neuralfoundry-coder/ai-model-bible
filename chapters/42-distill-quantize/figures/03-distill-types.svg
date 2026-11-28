@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">LLM 증류의 세 가지 형태: 무엇을, 누구의 텍스트 위에서 배우나</text>
+<g font-size="13" text-anchor="middle">
+<g stroke-width="2">
+<rect x="20" y="60" width="230" height="230" rx="10" fill="#FFF" stroke="#2563EB"/>
+<rect x="265" y="60" width="230" height="230" rx="10" fill="#FFF" stroke="#10B981"/>
+<rect x="510" y="60" width="230" height="230" rx="10" fill="#FFF" stroke="#7C3AED"/>
+</g>
+<text x="135" y="86" font-weight="700" fill="#2563EB">① 로짓 증류</text>
+<text x="380" y="86" font-weight="700" fill="#047857">② 시퀀스 증류</text>
+<text x="625" y="86" font-weight="700" fill="#7C3AED">③ 온-정책 증류</text>
+<text x="135" y="116">텍스트: 데이터셋</text><text x="135" y="138">신호: 교사의 토큰별 분포</text>
+<g fill="#2563EB"><rect x="60" y="160" width="20" height="60"/><rect x="85" y="190" width="20" height="30"/><rect x="110" y="205" width="20" height="15"/><rect x="135" y="212" width="20" height="8"/><rect x="160" y="215" width="20" height="5"/><rect x="185" y="217" width="20" height="3"/></g>
+<text x="135" y="245">분포 전체를 흉내(KL)</text><text x="135" y="268" fill="#64748B">어휘 같아야 함 · Gemma 2</text>
+<text x="380" y="116">텍스트: 교사가 생성</text><text x="380" y="138">신호: 그 텍스트 자체(SFT)</text>
+<rect x="300" y="160" width="160" height="60" rx="8" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="380" y="186">"풀이: 먼저 양변에…"</text><text x="380" y="206" fill="#64748B">교사의 답안 문장</text>
+<text x="380" y="245">정답 문장을 흉내(CE)</text><text x="380" y="268" fill="#64748B">API 교사 가능 · R1-Distill</text>
+<text x="625" y="116">텍스트: 학생이 생성</text><text x="625" y="138">신호: 교사의 토큰별 분포</text>
+<rect x="545" y="160" width="160" height="60" rx="8" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="625" y="186">학생 초안 → 교사 채점</text><text x="625" y="206" fill="#64748B">자기 실수 위에서 배움</text>
+<text x="625" y="245">노출 편향 완화</text><text x="625" y="268" fill="#64748B">GKD · 비용 큼</text>
+</g>
+<text x="380" y="315" text-anchor="middle" font-size="12" fill="#64748B">오른쪽으로 갈수록 학생의 실제 사용 상황에 가깝지만, 교사를 학습 중에 계속 호출해야 한다</text>
+</svg>

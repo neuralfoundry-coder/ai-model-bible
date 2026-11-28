@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">채점 방식 네 가지: 누가, 무엇을 보고 점수를 매기나</text>
+<g font-size="14">
+<rect x="20" y="60" width="170" height="250" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<text x="105" y="88" text-anchor="middle" font-weight="700" fill="#2563EB">로그우도</text>
+<text x="35" y="118">선택지마다</text><text x="35" y="140">log P(선택지|문제)</text><text x="35" y="162">가장 높은 것 선택</text>
+<text x="35" y="200" fill="#64748B">예: MMLU, ARC,</text><text x="35" y="222" fill="#64748B">KoBEST (기본 모델)</text>
+<text x="35" y="270" fill="#10B981">싸고 결정적</text><text x="35" y="292" fill="#DC2626">형식·정규화에 민감</text>
+<rect x="205" y="60" width="170" height="250" rx="10" fill="#FFFFFF" stroke="#F59E0B" stroke-width="2"/>
+<text x="290" y="88" text-anchor="middle" font-weight="700" fill="#F59E0B">생성 + 규칙 채점</text>
+<text x="220" y="118">답을 생성하고</text><text x="220" y="140">정답 추출·비교 또는</text><text x="220" y="162">테스트 실행</text>
+<text x="220" y="200" fill="#64748B">예: GSM8K, AIME,</text><text x="215" y="222" font-size="13" fill="#64748B">HumanEval, SWE-bench</text>
+<text x="220" y="270" fill="#10B981">객관적</text><text x="220" y="292" fill="#DC2626">추출 규칙·샌드박스</text>
+<rect x="390" y="60" width="170" height="250" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<text x="475" y="88" text-anchor="middle" font-weight="700" fill="#7C3AED">모델 심판</text>
+<text x="405" y="118">강한 모델이</text><text x="405" y="140">답변을 점수화하거나</text><text x="405" y="162">두 답변을 비교</text>
+<text x="405" y="200" fill="#64748B">예: MT-Bench,</text><text x="405" y="222" fill="#64748B">AlpacaEval</text>
+<text x="405" y="270" fill="#10B981">열린 답 채점 가능</text><text x="405" y="292" fill="#DC2626">위치·길이·자기 편향</text>
+<rect x="575" y="60" width="165" height="250" rx="10" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+<text x="657" y="88" text-anchor="middle" font-weight="700" fill="#10B981">인간 선호</text>
+<text x="590" y="118">사람이 두 답변 중</text><text x="590" y="140">더 나은 쪽에 투표</text><text x="590" y="162">→ BT/Elo 점수</text>
+<text x="590" y="200" fill="#64748B">예: Chatbot Arena</text><text x="590" y="222" fill="#64748B">(LMArena)</text>
+<text x="590" y="270" fill="#10B981">실사용과 가까움</text><text x="590" y="292" fill="#DC2626">스타일·운영 편향</text>
+</g>
+<line x1="40" y1="345" x2="720" y2="345" stroke="#64748B" stroke-width="2"/>
+<text x="40" y="372" font-size="13" fill="#64748B">← 싸고 재현 가능</text>
+<text x="720" y="372" text-anchor="end" font-size="13" fill="#64748B">비싸지만 열린 능력을 잰다 →</text>
+</svg>

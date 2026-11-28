@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<text x="380" y="32" font-size="18" fill="#0F172A" text-anchor="middle" font-weight="700">파라미터 1개당 학습 메모리(바이트) — 활성값 제외</text>
+<text x="190" y="84" font-size="14" fill="#0F172A" text-anchor="end" font-weight="400">SGD (모멘텀 없음)</text>
+<rect x="200" y="66" width="88" height="28" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="244.0" y="85" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">가중치 4</text>
+<rect x="288" y="66" width="88" height="28" rx="4" fill="#F59E0B" opacity="0.85"/>
+<text x="332.0" y="85" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">기울기 4</text>
+<text x="384" y="85" font-size="13" fill="#334155" text-anchor="start" font-weight="400">8 B  (7B 모델 ≈ 56 GB)</text>
+<text x="190" y="136" font-size="14" fill="#0F172A" text-anchor="end" font-weight="400">SGD+모멘텀</text>
+<rect x="200" y="118" width="88" height="28" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="244.0" y="137" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">가중치 4</text>
+<rect x="288" y="118" width="88" height="28" rx="4" fill="#F59E0B" opacity="0.85"/>
+<text x="332.0" y="137" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">기울기 4</text>
+<rect x="376" y="118" width="88" height="28" rx="4" fill="#7C3AED" opacity="0.85"/>
+<text x="420.0" y="137" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">상태 4</text>
+<text x="472" y="137" font-size="13" fill="#334155" text-anchor="start" font-weight="400">12 B  (7B 모델 ≈ 84 GB)</text>
+<text x="190" y="188" font-size="14" fill="#0F172A" text-anchor="end" font-weight="400">Lion</text>
+<rect x="200" y="170" width="88" height="28" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="244.0" y="189" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">가중치 4</text>
+<rect x="288" y="170" width="88" height="28" rx="4" fill="#F59E0B" opacity="0.85"/>
+<text x="332.0" y="189" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">기울기 4</text>
+<rect x="376" y="170" width="88" height="28" rx="4" fill="#7C3AED" opacity="0.85"/>
+<text x="420.0" y="189" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">상태 4</text>
+<text x="472" y="189" font-size="13" fill="#334155" text-anchor="start" font-weight="400">12 B  (7B 모델 ≈ 84 GB)</text>
+<text x="190" y="240" font-size="14" fill="#0F172A" text-anchor="end" font-weight="400">AdamW (FP32 상태)</text>
+<rect x="200" y="222" width="88" height="28" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="244.0" y="241" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">가중치 4</text>
+<rect x="288" y="222" width="88" height="28" rx="4" fill="#F59E0B" opacity="0.85"/>
+<text x="332.0" y="241" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">기울기 4</text>
+<rect x="376" y="222" width="176" height="28" rx="4" fill="#7C3AED" opacity="0.85"/>
+<text x="464.0" y="241" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">상태 8</text>
+<text x="560" y="241" font-size="13" fill="#334155" text-anchor="start" font-weight="400">16 B  (7B 모델 ≈ 112 GB)</text>
+<text x="190" y="292" font-size="14" fill="#0F172A" text-anchor="end" font-weight="400">8비트 AdamW</text>
+<rect x="200" y="274" width="88" height="28" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="244.0" y="293" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">가중치 4</text>
+<rect x="288" y="274" width="88" height="28" rx="4" fill="#F59E0B" opacity="0.85"/>
+<text x="332.0" y="293" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">기울기 4</text>
+<rect x="376" y="274" width="44" height="28" rx="4" fill="#7C3AED" opacity="0.85"/>
+<text x="398.0" y="293" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<text x="428" y="293" font-size="13" fill="#334155" text-anchor="start" font-weight="400">10 B  (7B 모델 ≈ 70 GB)</text>
+<text x="190" y="344" font-size="14" fill="#0F172A" text-anchor="end" font-weight="400">혼합정밀 AdamW</text>
+<rect x="200" y="326" width="44" height="28" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="222.0" y="345" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<rect x="244" y="326" width="44" height="28" rx="4" fill="#F59E0B" opacity="0.85"/>
+<text x="266.0" y="345" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">2</text>
+<rect x="288" y="326" width="88" height="28" rx="4" fill="#10B981" opacity="0.85"/>
+<text x="332.0" y="345" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">FP32 마스터 4</text>
+<rect x="376" y="326" width="176" height="28" rx="4" fill="#7C3AED" opacity="0.85"/>
+<text x="464.0" y="345" font-size="11" fill="#fff" text-anchor="middle" font-weight="700">상태 8</text>
+<text x="560" y="345" font-size="13" fill="#334155" text-anchor="start" font-weight="400">16 B  (7B 모델 ≈ 112 GB)</text>
+<text x="380" y="402" font-size="11" fill="#64748B" text-anchor="middle" font-weight="400">혼합정밀 막대: 파랑 BF16 가중치 2 · 주황 BF16 기울기 2 · 초록 FP32 마스터 4. 상태: SGD+모멘텀·Lion은 v 또는 m 하나, AdamW는 m·v 두 개. 8비트는 근사.</text>
+</svg>

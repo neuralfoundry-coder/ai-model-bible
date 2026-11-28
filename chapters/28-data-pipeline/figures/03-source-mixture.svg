@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380.0" y="32.0" font-size="19" font-weight="700" text-anchor="middle" fill="#0F172A">Llama 3 사전학습 데이터 혼합: 웹 원래 비율보다 수학·코드를 키웠다</text>
+<rect x="60.0" y="90.0" width="320.0" height="70.0" rx="0" fill="#DBEAFE" stroke="#2563EB"/>
+<text x="220.0" y="132.0" font-size="15" font-weight="700" text-anchor="middle" fill="#0F172A">일반 지식 50%</text>
+<rect x="380.0" y="90.0" width="160.0" height="70.0" rx="0" fill="#FEF3C7" stroke="#F59E0B"/>
+<text x="460.0" y="132.0" font-size="15" font-weight="700" text-anchor="middle" fill="#0F172A">수학·추론 25%</text>
+<rect x="540.0" y="90.0" width="108.8" height="70.0" rx="0" fill="#D1FAE5" stroke="#10B981"/>
+<text x="594.4" y="132.0" font-size="15" font-weight="700" text-anchor="middle" fill="#0F172A">코드 17%</text>
+<rect x="648.8" y="90.0" width="51.2" height="70.0" rx="0" fill="#EDE9FE" stroke="#7C3AED"/>
+<text x="674.4" y="132.0" font-size="12" font-weight="700" text-anchor="middle" fill="#0F172A">다국어 8%</text>
+<text x="60.0" y="80.0" font-size="13" font-weight="400" text-anchor="start" fill="#64748B">토큰 비율 (보고서 수치) [Grattafiori 2024]</text>
+<rect x="60.0" y="200.0" width="300.0" height="90.0" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+<text x="210.0" y="231.0" font-size="14" font-weight="700" text-anchor="middle" fill="#0F172A">원천 웹 크롤</text>
+<text x="210.0" y="249.9" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">대부분이 일반 웹 문서,</text>
+<text x="210.0" y="268.8" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">수학·코드는 소수</text>
+<rect x="400.0" y="200.0" width="300.0" height="90.0" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="550.0" y="231.0" font-size="14" font-weight="700" text-anchor="middle" fill="#0F172A">상향 샘플링(upsampling)</text>
+<text x="550.0" y="249.9" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">수학·코드 문서를 더 자주 뽑아</text>
+<text x="550.0" y="268.8" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">추론 능력에 도움</text>
+<line x1="360.0" y1="245.0" x2="398.0" y2="245.0" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+</svg>

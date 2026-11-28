@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">RMSNorm 손 계산: 볼륨만 맞추고 곡조는 그대로</text>
+<g font-size="14" text-anchor="middle">
+<text x="190" y="70" font-weight="700">입력 x = (3, −1, 1, 5)</text><text x="570" y="70" font-weight="700">출력 = x ÷ RMS(=3)</text>
+
+
+
+
+
+
+
+
+<rect x="80" y="134" width="36" height="66" fill="#2563EB"/><text x="98" y="218">3</text><rect x="460" y="134" width="36" height="66" fill="#10B981"/><text x="478" y="218">1.0</text><rect x="140" y="200" width="36" height="22" fill="#2563EB"/><text x="158" y="240">−1</text><rect x="520" y="200" width="36" height="22" fill="#10B981"/><text x="538" y="240">−0.33</text><rect x="200" y="178" width="36" height="22" fill="#2563EB"/><text x="218" y="218">1</text><rect x="580" y="178" width="36" height="22" fill="#10B981"/><text x="598" y="218">0.33</text><rect x="260" y="90" width="36" height="110" fill="#2563EB"/><text x="278" y="218">5</text><rect x="640" y="90" width="36" height="110" fill="#10B981"/><text x="658" y="218">1.67</text><line x1="60" y1="200" x2="330" y2="200" stroke="#64748B" stroke-width="2"/><line x1="440" y1="200" x2="710" y2="200" stroke="#64748B" stroke-width="2"/>
+<path d="M340 150 L430 150" stroke="#475569" stroke-width="3" marker-end="url(#a)"/>
+<text x="385" y="140">÷ 3</text>
+<text x="380" y="280">RMS = √((9 + 1 + 1 + 25) ÷ 4) = √9 = 3</text>
+<text x="380" y="308" fill="#475569">막대들의 비율(3 : −1 : 1 : 5)과 부호는 그대로, 전체 크기만 1 근처로 줄었다.</text>
+</g>
+</svg>

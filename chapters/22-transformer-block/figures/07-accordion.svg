@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">FFN = 아코디언: 넓게 펼쳤다가 다시 접는다</text>
+<g font-size="14" text-anchor="middle">
+<rect x="40" y="130" width="60" height="80" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/><text x="70" y="175">d</text><text x="70" y="235">입력</text>
+<path d="M104 170 L180 170" stroke="#475569" stroke-width="2" marker-end="url(#a)"/><text x="142" y="160">W_up</text>
+<rect x="190" y="70" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<rect x="190" y="83" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<rect x="190" y="96" width="300" height="10" rx="3" fill="#F59E0B"/>
+<rect x="190" y="109" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<rect x="190" y="122" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<rect x="190" y="135" width="300" height="10" rx="3" fill="#FCD34D"/>
+<rect x="190" y="148" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<rect x="190" y="161" width="300" height="10" rx="3" fill="#F59E0B"/>
+<rect x="190" y="174" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<rect x="190" y="187" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<rect x="190" y="200" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<rect x="190" y="213" width="300" height="10" rx="3" fill="#F59E0B"/>
+<rect x="190" y="226" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<rect x="190" y="239" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<rect x="190" y="252" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<rect x="190" y="265" width="300" height="10" rx="3" fill="#E2E8F0"/>
+<text x="340" y="292">4d 칸 = 사전 항목들. 주황 칸만 "켜짐"(활성화)</text>
+<path d="M496 170 L590 170" stroke="#475569" stroke-width="2" marker-end="url(#a)"/><text x="543" y="160">W_down</text>
+<rect x="600" y="130" width="60" height="80" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="630" y="175">d</text><text x="630" y="235">출력</text>
+</g>
+<text x="380" y="322" text-anchor="middle" font-size="14" fill="#475569">각 토큰이 혼자 한다. 펼치면(넓은 공간) 비선형으로 패턴을 고르기 쉽고, 접으면 다시 벨트 폭에 맞는다.</text>
+</svg>

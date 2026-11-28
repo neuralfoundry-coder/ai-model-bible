@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Pretendard, sans-serif">
+<rect width="760" height="430" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">MCP 보안 참조 아키텍처: 호스트와 서버 사이에 게이트웨이</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<rect x="15" y="50" width="230" height="340" rx="12" fill="none" stroke="#2563EB" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="130" y="72" text-anchor="middle" font-size="12" fill="#2563EB" font-weight="700">호스트(에이전트 앱)</text>
+<rect x="30" y="90" width="200" height="60" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="130.0" y="117.5" text-anchor="middle" font-size="14" font-weight="700" fill="#1E40AF">LLM·오케스트레이터</text>
+<text x="130.0" y="138.5" text-anchor="middle" font-size="10" fill="#334155">도구 목록은 게이트웨이가 제공</text>
+<rect x="30" y="170" width="200" height="55" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="130.0" y="194.5" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">정책 엔진</text>
+<text x="130.0" y="216.5" text-anchor="middle" font-size="11" fill="#334155">출처 라벨·허용 인자</text>
+<rect x="30" y="245" width="200" height="55" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="130.0" y="269.5" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">승인 UI</text>
+<text x="130.0" y="291.5" text-anchor="middle" font-size="11" fill="#334155">설명 전문·변경 diff 표시</text>
+<rect x="30" y="320" width="200" height="55" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+<text x="130.0" y="344.5" text-anchor="middle" font-size="14" font-weight="700" fill="#334155">감사 로그</text>
+<text x="130.0" y="366.5" text-anchor="middle" font-size="11" fill="#334155">호출·인자·출처·결정</text>
+<rect x="265" y="50" width="220" height="340" rx="12" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="375" y="72" text-anchor="middle" font-size="12" fill="#7C3AED" font-weight="700">MCP 게이트웨이</text>
+<rect x="280" y="90" width="190" height="50" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="375.0" y="111.5" text-anchor="middle" font-size="12" font-weight="700" fill="#5B21B6">레지스트리 허용목록</text>
+<text x="375.0" y="132.5" text-anchor="middle" font-size="10" fill="#334155">서버 출처·버전 고정</text>
+<rect x="280" y="150" width="190" height="50" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="375.0" y="171.5" text-anchor="middle" font-size="12" font-weight="700" fill="#5B21B6">정의 고정(pinning)</text>
+<text x="375.0" y="192.5" text-anchor="middle" font-size="10" fill="#334155">해시 변경 시 차단</text>
+<rect x="280" y="210" width="190" height="50" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="375.0" y="231.5" text-anchor="middle" font-size="12" font-weight="700" fill="#5B21B6">설명 검사</text>
+<text x="375.0" y="252.5" text-anchor="middle" font-size="10" fill="#334155">숨은 문자·교차 언급</text>
+<rect x="280" y="270" width="190" height="50" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="375.0" y="291.5" text-anchor="middle" font-size="12" font-weight="700" fill="#5B21B6">서버별 격리</text>
+<text x="375.0" y="312.5" text-anchor="middle" font-size="10" fill="#334155">자격 증명·컨텍스트 분리</text>
+<rect x="280" y="330" width="190" height="50" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="375.0" y="351.5" text-anchor="middle" font-size="12" font-weight="700" fill="#5B21B6">인증·토큰 교환</text>
+<text x="375.0" y="372.5" text-anchor="middle" font-size="10" fill="#334155">서버별 짧은 수명 토큰</text>
+<rect x="505" y="50" width="240" height="340" rx="12" fill="none" stroke="#DC2626" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="625" y="72" text-anchor="middle" font-size="12" fill="#DC2626" font-weight="700">MCP 서버들 (신뢰 수준 다름)</text>
+<rect x="520" y="95" width="210" height="70" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="625.0" y="119.0" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">사내 서버</text>
+<text x="625.0" y="141.0" text-anchor="middle" font-size="11" fill="#334155">코드 리뷰·서명</text>
+<text x="625.0" y="157.0" text-anchor="middle" font-size="11" fill="#334155">내부망</text>
+<rect x="520" y="185" width="210" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="625.0" y="209.0" text-anchor="middle" font-size="14" font-weight="700" fill="#92400E">공식 벤더 서버</text>
+<text x="625.0" y="231.0" text-anchor="middle" font-size="11" fill="#334155">버전 고정</text>
+<text x="625.0" y="247.0" text-anchor="middle" font-size="11" fill="#334155">범위 제한 OAuth</text>
+<rect x="520" y="275" width="210" height="90" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="625.0" y="301.0" text-anchor="middle" font-size="14" font-weight="700" fill="#991B1B">커뮤니티 서버</text>
+<text x="625.0" y="323.0" text-anchor="middle" font-size="11" fill="#334155">샌드박스 실행</text>
+<text x="625.0" y="339.0" text-anchor="middle" font-size="11" fill="#334155">네트워크 차단</text>
+<text x="625.0" y="355.0" text-anchor="middle" font-size="11" fill="#DC2626">읽기 전용만 허용</text>
+<line x1="230" y1="120" x2="280" y2="120" stroke="#64748B" stroke-width="2" marker-end="url(#agray)" marker-start="url(#agray)"/>
+<line x1="470" y1="130" x2="520" y2="130" stroke="#64748B" stroke-width="2" marker-end="url(#agray)" marker-start="url(#agray)"/>
+<line x1="470" y1="220" x2="520" y2="220" stroke="#64748B" stroke-width="2" marker-end="url(#agray)" marker-start="url(#agray)"/>
+<line x1="470" y1="320" x2="520" y2="320" stroke="#64748B" stroke-width="2" marker-end="url(#agray)" marker-start="url(#agray)"/>
+<text x="380" y="415" text-anchor="middle" font-size="12" fill="#334155">모델은 서버를 직접 보지 않는다. 모든 정의·호출·응답이 게이트웨이의 정책을 거친다.</text>
+</svg>

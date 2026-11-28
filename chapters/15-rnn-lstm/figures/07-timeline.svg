@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" font-family="Pretendard, sans-serif">
+<rect width="760" height="250" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">순환 신경망 계보: 소실 문제와 그 해법들 (간격은 균등하지 않음)</text>
+<line x1="30" x2="730" y1="130" y2="130" stroke="#334155" stroke-width="2"/>
+<circle cx="70" cy="130" r="6" fill="#64748B"/>
+<line x1="70" x2="70" y1="130" y2="95" stroke="#64748B" stroke-width="2"/><text x="70" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#64748B">1990</text><text x="70" y="87" text-anchor="middle" font-size="11.5">엘먼 RNN</text>
+<circle cx="126" cy="130" r="6" fill="#DC2626"/>
+<line x1="126" x2="126" y1="130" y2="165" stroke="#DC2626" stroke-width="2"/><text x="126" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#DC2626">1994</text><text x="126" y="199" text-anchor="middle" font-size="11.5">기울기 소실 정식화</text>
+<circle cx="182" cy="130" r="6" fill="#10B981"/>
+<line x1="182" x2="182" y1="130" y2="95" stroke="#10B981" stroke-width="2"/><text x="182" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#10B981">1997</text><text x="182" y="87" text-anchor="middle" font-size="11.5">LSTM·양방향 RNN</text>
+<circle cx="238" cy="130" r="6" fill="#10B981"/>
+<line x1="238" x2="238" y1="130" y2="165" stroke="#10B981" stroke-width="2"/><text x="238" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#10B981">2000</text><text x="238" y="199" text-anchor="middle" font-size="11.5">망각 게이트</text>
+<circle cx="294" cy="130" r="6" fill="#7C3AED"/>
+<line x1="294" x2="294" y1="130" y2="95" stroke="#7C3AED" stroke-width="2"/><text x="294" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#7C3AED">2013</text><text x="294" y="87" text-anchor="middle" font-size="11.5">기울기 클리핑</text>
+<circle cx="350" cy="130" r="6" fill="#2563EB"/>
+<line x1="350" x2="350" y1="130" y2="165" stroke="#2563EB" stroke-width="2"/><text x="350" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">2014</text><text x="350" y="199" text-anchor="middle" font-size="11.5">GRU·Seq2Seq</text>
+<circle cx="406" cy="130" r="6" fill="#F59E0B"/>
+<line x1="406" x2="406" y1="130" y2="95" stroke="#F59E0B" stroke-width="2"/><text x="406" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#F59E0B">2015</text><text x="406" y="87" text-anchor="middle" font-size="11.5">어텐션</text>
+<circle cx="462" cy="130" r="6" fill="#2563EB"/>
+<line x1="462" x2="462" y1="130" y2="165" stroke="#2563EB" stroke-width="2"/><text x="462" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">2016</text><text x="462" y="199" text-anchor="middle" font-size="11.5">GNMT 서비스</text>
+<circle cx="518" cy="130" r="6" fill="#F59E0B"/>
+<line x1="518" x2="518" y1="130" y2="95" stroke="#F59E0B" stroke-width="2"/><text x="518" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#F59E0B">2017</text><text x="518" y="87" text-anchor="middle" font-size="11.5">트랜스포머</text>
+<circle cx="574" cy="130" r="6" fill="#2563EB"/>
+<line x1="574" x2="574" y1="130" y2="165" stroke="#2563EB" stroke-width="2"/><text x="574" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#2563EB">2018</text><text x="574" y="199" text-anchor="middle" font-size="11.5">ELMo</text>
+<circle cx="630" cy="130" r="6" fill="#7C3AED"/>
+<line x1="630" x2="630" y1="130" y2="95" stroke="#7C3AED" stroke-width="2"/><text x="630" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#7C3AED">2023</text><text x="630" y="87" text-anchor="middle" font-size="11.5">Mamba·RWKV-4</text>
+<circle cx="686" cy="130" r="6" fill="#10B981"/>
+<line x1="686" x2="686" y1="130" y2="165" stroke="#10B981" stroke-width="2"/><text x="686" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#10B981">2024</text><text x="686" y="199" text-anchor="middle" font-size="11.5">xLSTM</text>
+<text x="380" y="235" text-anchor="middle" font-size="12" fill="#64748B">초록: 게이트·기억 · 빨강: 문제 제기 · 파랑: 응용 · 주황: 어텐션 · 보라: 학습 안정화/새 순환 모델</text>
+</svg>

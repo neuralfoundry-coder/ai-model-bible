@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380.0" y="32.0" font-size="19" font-weight="700" text-anchor="middle" fill="#0F172A">링 all-reduce: 2(N−1) 단계, 랭크당 송신량 2M(N−1)/N</text>
+<circle cx="200.0" cy="90.0" r="34" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="200.0" y="95.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0F172A">GPU 0</text>
+<line x1="226.9" y1="116.9" x2="291.7" y2="181.7" stroke="#2563EB" stroke-width="3" marker-end="url(#ar)"/>
+<circle cx="320.0" cy="210.0" r="34" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="320.0" y="215.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0F172A">GPU 1</text>
+<line x1="293.1" y1="236.9" x2="228.3" y2="301.7" stroke="#F59E0B" stroke-width="3" marker-end="url(#ar)"/>
+<circle cx="200.0" cy="330.0" r="34" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="200.0" y="335.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0F172A">GPU 2</text>
+<line x1="173.1" y1="303.1" x2="108.3" y2="238.3" stroke="#10B981" stroke-width="3" marker-end="url(#ar)"/>
+<circle cx="80.0" cy="210.0" r="34" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="80.0" y="215.0" font-size="13" font-weight="700" text-anchor="middle" fill="#0F172A">GPU 3</text>
+<line x1="106.9" y1="183.1" x2="171.7" y2="118.3" stroke="#7C3AED" stroke-width="3" marker-end="url(#ar)"/>
+<text x="380.0" y="80.0" font-size="14" font-weight="700" text-anchor="start" fill="#0F172A">① reduce-scatter 단계 (N−1회)</text>
+<text x="380.0" y="104.0" font-size="13" font-weight="400" text-anchor="start" fill="#0F172A">텐서를 N조각으로 나누고, 매 단계 한 조각을</text>
+<text x="380.0" y="124.0" font-size="13" font-weight="400" text-anchor="start" fill="#0F172A">다음 GPU에 보내며 받은 조각과 더한다.</text>
+<text x="380.0" y="148.0" font-size="13" font-weight="400" text-anchor="start" fill="#0F172A">끝나면 GPU마다 &#x27;완성된 합&#x27; 한 조각씩 보유.</text>
+<text x="380.0" y="190.0" font-size="14" font-weight="700" text-anchor="start" fill="#0F172A">② all-gather 단계 (N−1회)</text>
+<text x="380.0" y="214.0" font-size="13" font-weight="400" text-anchor="start" fill="#0F172A">완성된 조각을 링을 따라 돌려</text>
+<text x="380.0" y="234.0" font-size="13" font-weight="400" text-anchor="start" fill="#0F172A">모두가 전체 합을 갖게 한다.</text>
+<text x="380.0" y="276.0" font-size="14" font-weight="700" text-anchor="start" fill="#DC2626">송신량: 단계마다 M/N, 총 2(N−1)회</text>
+<text x="380.0" y="300.0" font-size="13" font-weight="400" text-anchor="start" fill="#0F172A">→ 2M(N−1)/N ≈ 2M (N이 커도 거의 일정)</text>
+<text x="380.0" y="324.0" font-size="13" font-weight="400" text-anchor="start" fill="#64748B">대신 단계 수가 N에 비례 → 지연(latency) 증가</text>
+</svg>

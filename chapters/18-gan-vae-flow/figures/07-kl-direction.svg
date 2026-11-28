@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">발산의 방향: 모드 덮기 vs 모드 고르기</text>
+<g font-size="14" text-anchor="middle" font-weight="700">
+<text x="190" y="60" fill="#2563EB">KL(p_data ‖ p_θ): 최대가능도 — 덮기</text>
+<text x="570" y="60" fill="#F59E0B">KL(p_θ ‖ p_data): 역KL — 고르기</text></g>
+<g fill="none" stroke-width="2.5">
+<path d="M40,240 C80,240 90,110 120,110 C150,110 160,240 190,240 C220,240 230,110 260,110 C290,110 300,240 340,240" stroke="#10B981"/>
+<path d="M40,240 C90,240 110,130 190,130 C270,130 290,240 340,240" stroke="#2563EB" stroke-dasharray="6 4"/>
+<path d="M420,240 C460,240 470,110 500,110 C530,110 540,240 570,240 C600,240 610,110 640,110 C670,110 680,240 720,240" stroke="#10B981"/>
+<path d="M440,240 C470,240 480,95 500,95 C520,95 530,240 560,240" stroke="#F59E0B" stroke-dasharray="6 4"/>
+</g>
+<line x1="30" y1="240" x2="350" y2="240" stroke="#64748B"/><line x1="410" y1="240" x2="730" y2="240" stroke="#64748B"/>
+<g font-size="12.5" fill="#334155" text-anchor="middle">
+<text x="190" y="265">데이터가 있는 곳엔 반드시 확률을 → 넓게 퍼져 사이 빈 곳도 덮음</text>
+<text x="190" y="283" fill="#64748B">VAE·흐름: 흐릿함/빈 곳 샘플의 한 원인</text>
+<text x="570" y="265">데이터가 없는 곳엔 절대 확률을 주지 마라 → 봉우리 하나에 집중</text>
+<text x="570" y="283" fill="#64748B">GAN(특히 역KL 성향): 선명하지만 모드 누락</text>
+</g>
+<g font-size="12"><line x1="270" y1="80" x2="295" y2="80" stroke="#10B981" stroke-width="2.5"/><text x="300" y="84">p_data</text>
+<line x1="200" y1="80" x2="225" y2="80" stroke="#2563EB" stroke-width="2.5" stroke-dasharray="6 4"/><text x="230" y="84">p_θ</text><line x1="660" y1="80" x2="685" y2="80" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="6 4"/><text x="690" y="84">p_θ</text></g>
+</svg>

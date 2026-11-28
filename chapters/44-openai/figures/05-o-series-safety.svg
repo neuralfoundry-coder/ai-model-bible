@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">o-시리즈·GPT-5의 안전 학습: 숙의 정렬과 안전한 완성</text>
+<text x="16" y="86" font-size="13" font-weight="700" fill="#334155">숙의 정렬 [Guan 2024]</text>
+<rect x="16.0" y="96" width="171.5" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="101.8" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">명세 제공</text>
+<text x="101.8" y="137" text-anchor="middle" font-size="10.5" fill="#334155">안전 정책 원문을</text>
+<text x="101.8" y="151" text-anchor="middle" font-size="10.5" fill="#334155">프롬프트에 넣어 생성</text>
+<line x1="188.5" y1="132" x2="200.5" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="96" width="171.5" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="287.2" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">CoT 데이터</text>
+<text x="287.2" y="137" text-anchor="middle" font-size="10.5" fill="#334155">정책 인용·추론</text>
+<text x="287.2" y="151" text-anchor="middle" font-size="10.5" fill="#334155">사람 작성 없음</text>
+<line x1="374.0" y1="132" x2="386.0" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="96" width="171.5" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="472.8" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">SFT</text>
+<text x="472.8" y="137" text-anchor="middle" font-size="10.5" fill="#334155">명세 없이도</text>
+<text x="472.8" y="151" text-anchor="middle" font-size="10.5" fill="#334155">정책 회상하도록</text>
+<line x1="559.5" y1="132" x2="571.5" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="96" width="171.5" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="658.2" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RL</text>
+<text x="658.2" y="137" text-anchor="middle" font-size="10.5" fill="#334155">판정 모델(명세 열람)</text>
+<text x="658.2" y="151" text-anchor="middle" font-size="10.5" fill="#334155">이 보상</text>
+<text x="16" y="196" font-size="13" font-weight="700" fill="#334155">안전한 완성 [Yuan 2025]</text>
+<rect x="16.0" y="206" width="171.5" height="72" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="101.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">이중 용도 요청</text>
+<text x="101.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">의도 불명확</text>
+<text x="101.8" y="261" text-anchor="middle" font-size="10.5" fill="#334155">(생물·사이버)</text>
+<line x1="188.5" y1="242" x2="200.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="206" width="171.5" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="287.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">기존: 이진 거절</text>
+<text x="287.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">전부 응답 or</text>
+<text x="287.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">전부 거절</text>
+<line x1="374.0" y1="242" x2="386.0" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="206" width="171.5" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="472.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">출력 중심 보상</text>
+<text x="472.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">정책 안에서</text>
+<text x="472.8" y="261" text-anchor="middle" font-size="10.5" fill="#334155">도움 최대화</text>
+<line x1="559.5" y1="242" x2="571.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="206" width="171.5" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="658.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">GPT-5 적용</text>
+<text x="658.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">실패 심각도 감소</text>
+<text x="658.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">도움 증가</text>
+<text x="380" y="316" text-anchor="middle" font-size="11" fill="#64748B">숙의 정렬은 o-시리즈에, 안전한 완성은 GPT-5에 적용되었다고 각 논문이 밝힘</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="440" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Qwen3 학습 단계 (Yang et al. 2025)</text>
+<text x="16" y="86" font-size="13" font-weight="700" fill="#334155">사전학습 — 약 36T 토큰, 119개 언어</text>
+<rect x="16.0" y="96" width="233.3" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="132.7" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">S1 일반</text>
+<text x="132.7" y="137" text-anchor="middle" font-size="10.5" fill="#334155">30T+ 토큰</text>
+<text x="132.7" y="151" text-anchor="middle" font-size="10.5" fill="#334155">길이 4,096</text>
+<line x1="250.3" y1="132" x2="262.3" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="263.3" y="96" width="233.3" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380.0" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">S2 추론</text>
+<text x="380.0" y="137" text-anchor="middle" font-size="10.5" fill="#334155">STEM·코드·합성</text>
+<text x="380.0" y="151" text-anchor="middle" font-size="10.5" fill="#334155">약 5T, LR 빠르게 감소</text>
+<line x1="497.7" y1="132" x2="509.7" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="510.7" y="96" width="233.3" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="627.3" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">S3 장문맥</text>
+<text x="627.3" y="137" text-anchor="middle" font-size="10.5" fill="#334155">수천억 토큰, 32K</text>
+<text x="627.3" y="151" text-anchor="middle" font-size="10.5" fill="#334155">RoPE 기저 1e4→1e6</text>
+<text x="16" y="196" font-size="13" font-weight="700" fill="#334155">플래그십 사후학습 4단계</text>
+<rect x="16.0" y="206" width="171.5" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="101.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">① 긴 CoT 콜드스타트</text>
+<text x="101.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">검증된 문제·풀이</text>
+<line x1="188.5" y1="242" x2="200.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="206" width="171.5" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="287.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">② 추론 RL</text>
+<text x="287.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">GRPO</text>
+<text x="287.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">질의-검증기 3,995쌍</text>
+<line x1="374.0" y1="242" x2="386.0" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="206" width="171.5" height="72" rx="10" fill="#CFFAFE" stroke="#0891B2" stroke-width="2"/>
+<text x="472.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">③ 사고 모드 융합</text>
+<text x="472.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">/think · /no_think</text>
+<text x="472.8" y="261" text-anchor="middle" font-size="10.5" fill="#334155">혼합 SFT</text>
+<line x1="559.5" y1="242" x2="571.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="206" width="171.5" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="658.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">④ 일반 RL</text>
+<text x="658.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">20+ 과제</text>
+<text x="658.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">형식·선호·에이전트</text>
+<text x="16" y="306" font-size="13" font-weight="700" fill="#334155">경량 모델</text>
+<rect x="16.0" y="316" width="357.0" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="194.5" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">강→약 증류</text>
+<text x="194.5" y="357" text-anchor="middle" font-size="10.5" fill="#334155">플래그십 교사의</text>
+<text x="194.5" y="371" text-anchor="middle" font-size="10.5" fill="#334155">오프·온 정책 로짓</text>
+<line x1="374.0" y1="352" x2="386.0" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="316" width="357.0" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="565.5" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">결과</text>
+<text x="565.5" y="357" text-anchor="middle" font-size="10.5" fill="#334155">0.6B~30B-A3B</text>
+<text x="565.5" y="371" text-anchor="middle" font-size="10.5" fill="#334155">RL보다 적은 GPU 시간</text>
+<text x="380" y="426" text-anchor="middle" font-size="11" fill="#64748B">수치 출처: arXiv:2505.09388 3·4장</text>
+</svg>

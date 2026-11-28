@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">멀티헤드 = 긴 벡터를 조각내 각 탐정에게 나눠 주기</text>
+<rect x="60" y="80" width="320" height="40" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/>
+<g fill="#DBEAFE" stroke="#2563EB" stroke-width="2"><rect x="60" y="80" width="80" height="40" rx="6"/></g>
+<g fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"><rect x="140" y="80" width="80" height="40" rx="6"/></g>
+<g fill="#D1FAE5" stroke="#10B981" stroke-width="2"><rect x="220" y="80" width="80" height="40" rx="6"/></g>
+<g fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"><rect x="300" y="80" width="80" height="40" rx="6"/></g>
+<text x="560" y="141" font-size="14">D = 64 → 16칸씩 4조각</text>
+<path d="M100 122 L100 200" stroke="#2563EB" stroke-width="2" marker-end="url(#a)"/><path d="M180 122 L260 200" stroke="#F59E0B" stroke-width="2" marker-end="url(#a)"/><path d="M260 122 L420 200" stroke="#10B981" stroke-width="2" marker-end="url(#a)"/><path d="M340 122 L580 200" stroke="#7C3AED" stroke-width="2" marker-end="url(#a)"/>
+<g font-size="15" text-anchor="middle">
+<rect x="40" y="205" width="130" height="60" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="105" y="232">헤드 1</text><text x="105" y="252" font-size="13">앞 글자 담당?</text>
+<rect x="200" y="205" width="130" height="60" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="265" y="232">헤드 2</text><text x="265" y="252" font-size="13">띄어쓰기 담당?</text>
+<rect x="360" y="205" width="130" height="60" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="425" y="232">헤드 3</text><text x="425" y="252" font-size="13">주어 담당?</text>
+<rect x="520" y="205" width="130" height="60" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="585" y="232">헤드 4</text><text x="585" y="252" font-size="13">???</text>
+</g>
+<text x="560" y="95" font-size="14" fill="#334155">[B, T, D]</text><text x="560" y="118" font-size="14" fill="#334155">→ [B, H, T, D/H]</text>
+<text x="380" y="300" text-anchor="middle" font-size="14" fill="#475569">각 헤드는 따로 어텐션을 계산하고, 결과를 다시 이어 붙여 W_O로 섞는다. 역할 이름은 사람이 사후에 붙인다.</text>
+</svg>

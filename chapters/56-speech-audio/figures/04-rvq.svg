@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">잔차 벡터 양자화(RVQ): 거친 붓 → 가는 붓</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="70" width="110" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="75" y="100">프레임 특징 x</text>
+<rect x="170" y="70" width="120" height="50" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="230" y="92">코드북 1</text><text x="230" y="110" font-size="11">토큰 #137</text>
+<rect x="330" y="70" width="120" height="50" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="390" y="92">코드북 2</text><text x="390" y="110" font-size="11">토큰 #42</text>
+<rect x="490" y="70" width="120" height="50" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="550" y="92">코드북 3</text><text x="550" y="110" font-size="11">토큰 #201</text>
+<text x="660" y="100" font-size="18">…</text>
+<text x="230" y="150" font-size="12" fill="#475569">잔차 = x − 근사1</text>
+<text x="390" y="150" font-size="12" fill="#475569">잔차 − 근사2</text>
+<text x="550" y="150" font-size="12" fill="#475569">잔차 − 근사3</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#a)"><line x1="132" y1="95" x2="166" y2="95"/><line x1="292" y1="95" x2="326" y2="95"/><line x1="452" y1="95" x2="486" y2="95"/><line x1="612" y1="95" x2="645" y2="95"/></g>
+<text x="40" y="195" font-size="13" font-weight="700">확장 실습: 코드북 수별 잔차 오차(원 신호 대비)</text>
+<g font-size="12">
+<rect x="40" y="210" width="588" height="18" fill="#2563EB"/><text x="636" y="224">29.4% (1개, 0.6kbps)</text>
+<rect x="40" y="234" width="226" height="18" fill="#2563EB" opacity="0.85"/><text x="274" y="248">11.3% (2개)</text>
+<rect x="40" y="258" width="94" height="18" fill="#2563EB" opacity="0.7"/><text x="142" y="272">4.7% (3개)</text>
+<rect x="40" y="282" width="42" height="18" fill="#2563EB" opacity="0.55"/><text x="90" y="296">2.1% (4개)</text>
+<rect x="40" y="306" width="18" height="18" fill="#2563EB" opacity="0.4"/><text x="66" y="320">0.9% (5개, 3.0kbps)</text>
+</g>
+</svg>

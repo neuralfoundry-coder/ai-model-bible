@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="Pretendard, sans-serif">
+<rect width="760" height="350" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">층 하나를 지날 때 분산은 몇 배가 되나 (n_in = 256, ReLU)</text>
+<g font-size="14" text-anchor="middle">
+<rect x="30" y="60" width="150" height="70" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<text x="105" y="90" font-weight="700">입력 x</text><text x="105" y="113" font-size="13">Var(x) = 1</text>
+<rect x="230" y="60" width="200" height="70" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/>
+<text x="330" y="90" font-weight="700" fill="#2563EB">선형층 z = Wx</text><text x="330" y="113" font-size="13">Var(z) = 256 · Var(w) · 1</text>
+<rect x="480" y="60" width="250" height="70" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/>
+<text x="605" y="90" font-weight="700" fill="#059669">ReLU 뒤 E[a²]</text><text x="605" y="113" font-size="13">= Var(z) / 2 (음수 절반이 0)</text>
+<path d="M180,95H224M430,95H474" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#64748B"/></marker></defs>
+<g transform="translate(30,160)">
+<rect width="700" height="36" fill="#E2E8F0" rx="6"/>
+<text x="110" y="23" font-weight="700">초기화</text><text x="290" y="23" font-weight="700">Var(w)</text><text x="450" y="23" font-weight="700">층당 배율</text><text x="610" y="23" font-weight="700">50층 뒤</text>
+<text x="110" y="62">σ = 0.01</text><text x="290" y="62">1.0e-4</text><text x="450" y="62">256·1e-4/2 = 0.0128</text><text x="610" y="62" fill="#DC2626">≈ 10⁻⁹⁵ (소실)</text>
+<text x="110" y="92">Xavier</text><text x="290" y="92">2/512 = 0.0039</text><text x="450" y="92">0.5</text><text x="610" y="92" fill="#DC2626">≈ 10⁻¹⁵ (소실)</text>
+<text x="110" y="122" fill="#059669" font-weight="700">He</text><text x="290" y="122">2/256 = 0.0078</text><text x="450" y="122" fill="#059669" font-weight="700">1.0</text><text x="610" y="122" fill="#059669" font-weight="700">1 (유지)</text>
+<text x="110" y="152">σ = 0.1</text><text x="290" y="152">0.01</text><text x="450" y="152">1.28</text><text x="610" y="152" fill="#DC2626">≈ 2.3×10⁵ (폭발)</text>
+</g>
+<text x="380" y="340" font-size="12.5" fill="#475569">배율은 두 번째 모멘트(E[a²]) 기준. 표준편차로는 이 값의 제곱근 배씩 변한다.</text>
+</g></svg>

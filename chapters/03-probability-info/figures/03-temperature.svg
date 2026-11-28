@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif"><rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">온도 T가 분포 모양을 바꾼다 (로짓 [2, 1, 0])</text>
+<rect x="30" y="52" width="168" height="250" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="114" y="78" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A8A">T = 0.5</text>
+<line x1="44" y1="250" x2="184" y2="250" stroke="#64748B" stroke-width="2"/>
+<rect x="52" y="120" width="34" height="130" rx="4" fill="#2563EB"/><text x="69" y="114" text-anchor="middle" font-size="12">0.867</text><text x="69" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=2</text>
+<rect x="98" y="232" width="34" height="18" rx="4" fill="#2563EB"/><text x="115" y="226" text-anchor="middle" font-size="12">0.117</text><text x="115" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=1</text>
+<rect x="144" y="248" width="34" height="2" rx="4" fill="#2563EB"/><text x="161" y="242" text-anchor="middle" font-size="12">0.016</text><text x="161" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=0</text>
+<text x="114" y="292" text-anchor="middle" font-size="13" fill="#065F46">엔트로피 0.441 nat</text>
+<rect x="212" y="52" width="168" height="250" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="296" y="78" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A8A">T = 1</text>
+<line x1="226" y1="250" x2="366" y2="250" stroke="#64748B" stroke-width="2"/>
+<rect x="234" y="150" width="34" height="100" rx="4" fill="#2563EB"/><text x="251" y="144" text-anchor="middle" font-size="12">0.665</text><text x="251" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=2</text>
+<rect x="280" y="213" width="34" height="37" rx="4" fill="#2563EB"/><text x="297" y="207" text-anchor="middle" font-size="12">0.245</text><text x="297" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=1</text>
+<rect x="326" y="236" width="34" height="14" rx="4" fill="#2563EB"/><text x="343" y="230" text-anchor="middle" font-size="12">0.090</text><text x="343" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=0</text>
+<text x="296" y="292" text-anchor="middle" font-size="13" fill="#065F46">엔트로피 0.832 nat</text>
+<rect x="394" y="52" width="168" height="250" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="478" y="78" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A8A">T = 2</text>
+<line x1="408" y1="250" x2="548" y2="250" stroke="#64748B" stroke-width="2"/>
+<rect x="416" y="174" width="34" height="76" rx="4" fill="#2563EB"/><text x="433" y="168" text-anchor="middle" font-size="12">0.506</text><text x="433" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=2</text>
+<rect x="462" y="204" width="34" height="46" rx="4" fill="#2563EB"/><text x="479" y="198" text-anchor="middle" font-size="12">0.307</text><text x="479" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=1</text>
+<rect x="508" y="222" width="34" height="28" rx="4" fill="#2563EB"/><text x="525" y="216" text-anchor="middle" font-size="12">0.186</text><text x="525" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=0</text>
+<text x="478" y="292" text-anchor="middle" font-size="13" fill="#065F46">엔트로피 1.020 nat</text>
+<rect x="576" y="52" width="168" height="250" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="660" y="78" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A8A">T = 10</text>
+<line x1="590" y1="250" x2="730" y2="250" stroke="#64748B" stroke-width="2"/>
+<rect x="598" y="195" width="34" height="55" rx="4" fill="#2563EB"/><text x="615" y="189" text-anchor="middle" font-size="12">0.367</text><text x="615" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=2</text>
+<rect x="644" y="200" width="34" height="50" rx="4" fill="#2563EB"/><text x="661" y="194" text-anchor="middle" font-size="12">0.332</text><text x="661" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=1</text>
+<rect x="690" y="205" width="34" height="45" rx="4" fill="#2563EB"/><text x="707" y="199" text-anchor="middle" font-size="12">0.301</text><text x="707" y="268" text-anchor="middle" font-size="12" fill="#64748B">z=0</text>
+<text x="660" y="292" text-anchor="middle" font-size="13" fill="#065F46">엔트로피 1.095 nat</text>
+<text x="380" y="322" text-anchor="middle" font-size="13" fill="#64748B">T↓ 뾰족(결정적) · T↑ 평평(균등 분포의 엔트로피 ln3 ≈ 1.099에 접근)</text></svg>

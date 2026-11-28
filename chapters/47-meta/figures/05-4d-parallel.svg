@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Llama 3 405B의 4D 병렬화와 단계별 MFU</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">GPU 그룹 순서 [TP, CP, PP, DP] — 안쪽일수록 통신이 잦아 같은 서버·가까운 스위치에 배치</text>
+<rect x="16" y="70" width="172" height="78" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="102" y="94" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">TP 텐서 병렬</text>
+<text x="102" y="116" text-anchor="middle" font-size="11" fill="#334155">행렬을 쪼갬</text>
+<text x="102" y="132" text-anchor="middle" font-size="11" fill="#334155">8 (서버 내 NVLink)</text>
+<rect x="202" y="70" width="172" height="78" rx="10" fill="#CFFAFE" stroke="#0891B2" stroke-width="2"/><text x="288" y="94" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">CP 문맥 병렬</text>
+<text x="288" y="116" text-anchor="middle" font-size="11" fill="#334155">긴 시퀀스를 쪼갬</text>
+<text x="288" y="132" text-anchor="middle" font-size="11" fill="#334155">1 → 16 (128K 단계)</text>
+<rect x="388" y="70" width="172" height="78" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="474" y="94" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">PP 파이프라인 병렬</text>
+<text x="474" y="116" text-anchor="middle" font-size="11" fill="#334155">층을 나눔</text>
+<text x="474" y="132" text-anchor="middle" font-size="11" fill="#334155">16</text>
+<rect x="574" y="70" width="172" height="78" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="660" y="94" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">DP 데이터 병렬</text>
+<text x="660" y="116" text-anchor="middle" font-size="11" fill="#334155">FSDP 샤딩</text>
+<text x="660" y="132" text-anchor="middle" font-size="11" fill="#334155">64 · 128 · 8</text>
+<text x="40" y="184" font-size="12" font-weight="700" fill="#334155">구성</text><text x="300" y="184" font-size="12" font-weight="700" fill="#334155">병렬 크기</text><text x="520" y="184" font-size="12" font-weight="700" fill="#334155">GPU당</text><text x="660" y="184" font-size="12" font-weight="700" fill="#334155">BF16 MFU</text>
+<rect x="24" y="196" width="712" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="40" y="216" font-size="12" fill="#0F172A">GPU 8,192 · 문맥 8K</text><text x="300" y="216" font-size="12" fill="#0F172A">TP8·CP1·PP16·DP64</text><text x="520" y="216" font-size="12" fill="#0F172A">430 TFLOPs</text><text x="660" y="216" font-size="12" font-weight="700" fill="#DC2626">43%</text>
+<rect x="24" y="232" width="712" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="40" y="252" font-size="12" fill="#0F172A">GPU 16,384 · 문맥 8K</text><text x="300" y="252" font-size="12" fill="#0F172A">TP8·CP1·PP16·DP128</text><text x="520" y="252" font-size="12" fill="#0F172A">400 TFLOPs</text><text x="660" y="252" font-size="12" font-weight="700" fill="#DC2626">41%</text>
+<rect x="24" y="268" width="712" height="30" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/><text x="40" y="288" font-size="12" fill="#0F172A">GPU 16,384 · 문맥 128K</text><text x="300" y="288" font-size="12" fill="#0F172A">TP8·CP16·PP16·DP8</text><text x="520" y="288" font-size="12" fill="#0F172A">380 TFLOPs</text><text x="660" y="288" font-size="12" font-weight="700" fill="#DC2626">38%</text>
+<text x="380" y="318" text-anchor="middle" font-size="11" fill="#64748B">출처: The Llama 3 Herd of Models 표 4 (토큰/배치 16M, 모든 구성 공통)</text>
+</svg>

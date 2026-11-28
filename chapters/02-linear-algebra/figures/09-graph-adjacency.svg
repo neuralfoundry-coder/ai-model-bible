@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif"><rect width="760" height="320" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">그래프 = 인접 행렬, 메시지 전달 = 행렬 곱</text>
+<g stroke="#64748B" stroke-width="2"><line x1="80" y1="170" x2="180" y2="170"/><line x1="180" y1="170" x2="280" y2="170"/></g>
+<g stroke-width="2"><circle cx="80" cy="170" r="26" fill="#DBEAFE" stroke="#2563EB"/><circle cx="180" cy="170" r="26" fill="#FEF3C7" stroke="#F59E0B"/><circle cx="280" cy="170" r="26" fill="#DBEAFE" stroke="#2563EB"/></g>
+<g font-size="15" text-anchor="middle"><text x="80" y="175">1</text><text x="180" y="175">0</text><text x="280" y="175">5</text>
+<text x="80" y="125" fill="#64748B">점 1</text><text x="180" y="125" fill="#64748B">점 2</text><text x="280" y="125" fill="#64748B">점 3</text>
+<text x="180" y="240" fill="#334155">특징 x = [1, 0, 5]</text></g>
+<text x="440" y="80" text-anchor="middle" font-size="15" font-weight="700">A</text>
+<g stroke="#fff" stroke-width="2">
+<rect x="380" y="95" width="40" height="40" fill="#E2E8F0"/><rect x="420" y="95" width="40" height="40" fill="#2563EB"/><rect x="460" y="95" width="40" height="40" fill="#E2E8F0"/>
+<rect x="380" y="135" width="40" height="40" fill="#2563EB"/><rect x="420" y="135" width="40" height="40" fill="#E2E8F0"/><rect x="460" y="135" width="40" height="40" fill="#2563EB"/>
+<rect x="380" y="175" width="40" height="40" fill="#E2E8F0"/><rect x="420" y="175" width="40" height="40" fill="#2563EB"/><rect x="460" y="175" width="40" height="40" fill="#E2E8F0"/>
+</g>
+<g font-size="15" text-anchor="middle"><text x="400" y="120">0</text><text x="440" y="120" fill="#fff">1</text><text x="480" y="120">0</text>
+<text x="400" y="160" fill="#fff">1</text><text x="440" y="160">0</text><text x="480" y="160" fill="#fff">1</text>
+<text x="400" y="200">0</text><text x="440" y="200" fill="#fff">1</text><text x="480" y="200">0</text>
+<text x="530" y="160" font-size="20">·x =</text></g>
+<g stroke="#fff" stroke-width="2"><rect x="570" y="95" width="50" height="40" fill="#D1FAE5"/><rect x="570" y="135" width="50" height="40" fill="#10B981"/><rect x="570" y="175" width="50" height="40" fill="#D1FAE5"/></g>
+<g font-size="15" text-anchor="middle"><text x="595" y="120">0</text><text x="595" y="160" fill="#fff">6</text><text x="595" y="200">0</text>
+<text x="680" y="160" fill="#047857" font-size="13">이웃 합</text>
+<text x="490" y="250" fill="#334155" font-size="14">점 2는 이웃 1·3의 값(1+5)을 받는다</text>
+<text x="380" y="295" fill="#334155" font-size="14">자기 포함(A+I) 후 이웃 수로 나누면 평균 집계 [0.5, 2, 2.5] → GNN 한 층</text></g>
+</svg>

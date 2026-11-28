@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">사전학습과 미세조정: 도서관 독서 후 시험 대비</text>
+<rect x="30" y="70" width="320" height="200" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="190" y="105" text-anchor="middle" font-size="17" font-weight="700" fill="#047857">① 사전학습 (오래, 넓게)</text>
+<text x="190" y="140" text-anchor="middle" font-size="14">책 수천~수백만 권을 읽으며</text>
+<text x="190" y="165" text-anchor="middle" font-size="14">"다음 단어 맞히기" 놀이</text>
+<text x="190" y="200" text-anchor="middle" font-size="13" fill="#64748B">정답지가 필요 없다:</text>
+<text x="190" y="222" text-anchor="middle" font-size="13" fill="#64748B">책 자체가 문제이자 답</text>
+<path d="M360 170 H400" stroke="#64748B" stroke-width="2"/><polygon points="400,163 412,170 400,177" fill="#64748B"/>
+<rect x="420" y="70" width="310" height="200" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="575" y="105" text-anchor="middle" font-size="17" font-weight="700" fill="#1D4ED8">② 미세조정 (짧게, 좁게)</text>
+<text x="575" y="140" text-anchor="middle" font-size="14">감정 분류·질의응답 등</text>
+<text x="575" y="165" text-anchor="middle" font-size="14">정답 붙은 문제집 조금</text>
+<text x="575" y="200" text-anchor="middle" font-size="13" fill="#64748B">GPT-3 이후엔 문제집 없이</text>
+<text x="575" y="222" text-anchor="middle" font-size="13" fill="#64748B">예시 몇 개만 보고도 푼다</text>
+<text x="380" y="315" text-anchor="middle" font-size="14">트랜스포머의 병렬성 덕분에 "엄청난 독서량"이 현실이 되었다</text>
+</svg>

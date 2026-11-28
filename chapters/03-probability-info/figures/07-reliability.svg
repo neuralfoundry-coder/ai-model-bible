@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">신뢰도 그림(reliability diagram): 확신 대비 실제 정답률</text>
+<rect x="70" y="60" width="260" height="240" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<line x1="70" y1="300" x2="330" y2="60" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="74" y="283" width="44" height="17" fill="#10B981" fill-opacity="0.8"/>
+<rect x="126" y="235" width="44" height="65" fill="#10B981" fill-opacity="0.8"/>
+<rect x="178" y="187" width="44" height="113" fill="#10B981" fill-opacity="0.8"/>
+<rect x="230" y="139" width="44" height="161" fill="#10B981" fill-opacity="0.8"/>
+<rect x="282" y="91" width="44" height="209" fill="#10B981" fill-opacity="0.8"/>
+<text x="200" y="324" text-anchor="middle" font-size="13" fill="#64748B">모델이 말한 확신(0 → 1)</text>
+<text x="56" y="180" text-anchor="middle" font-size="13" fill="#64748B" transform="rotate(-90 56 180)">실제 정답률</text>
+<rect x="440" y="60" width="260" height="240" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<line x1="440" y1="300" x2="700" y2="60" stroke="#64748B" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="444" y="288" width="44" height="12" fill="#DC2626" fill-opacity="0.8"/>
+<rect x="496" y="253" width="44" height="47" fill="#DC2626" fill-opacity="0.8"/>
+<rect x="548" y="218" width="44" height="82" fill="#DC2626" fill-opacity="0.8"/>
+<rect x="600" y="184" width="44" height="116" fill="#DC2626" fill-opacity="0.8"/>
+<rect x="652" y="149" width="44" height="151" fill="#DC2626" fill-opacity="0.8"/>
+<text x="570" y="324" text-anchor="middle" font-size="13" fill="#64748B">모델이 말한 확신(0 → 1)</text>
+<text x="426" y="180" text-anchor="middle" font-size="13" fill="#64748B" transform="rotate(-90 426 180)">실제 정답률</text>
+<text x="200" y="350" text-anchor="middle" font-size="14" font-weight="700" fill="#065F46">잘 보정됨: 막대가 대각선에 붙는다</text>
+<text x="570" y="350" text-anchor="middle" font-size="14" font-weight="700" fill="#991B1B">과신: 막대가 대각선 아래(개념도)</text></svg>

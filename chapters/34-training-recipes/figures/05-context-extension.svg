@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">장문맥 연장: 짧게 오래, 길게 잠깐</text>
+<text x="30" y="80" font-size="15" font-weight="700">Llama 3 405B</text>
+<rect x="170" y="62" width="420" height="28" rx="6" fill="#2563EB" opacity="0.85"/><text x="380" y="81" text-anchor="middle" font-size="13" fill="#FFFFFF">8K 문맥 사전학습 (대부분의 토큰)</text>
+<rect x="592" y="62" width="140" height="28" rx="6" fill="#F59E0B"/><text x="662" y="81" text-anchor="middle" font-size="12">6단계 → 128K, 약 800B</text>
+<text x="30" y="150" font-size="15" font-weight="700">DeepSeek-V3</text>
+<rect x="170" y="132" width="450" height="28" rx="6" fill="#2563EB" opacity="0.85"/><text x="395" y="151" text-anchor="middle" font-size="13" fill="#FFFFFF">4K 문맥 사전학습 14.8T 토큰</text>
+<rect x="622" y="132" width="54" height="28" rx="6" fill="#F59E0B"/><text x="649" y="151" text-anchor="middle" font-size="12">32K</text>
+<rect x="678" y="132" width="54" height="28" rx="6" fill="#DC2626"/><text x="705" y="151" text-anchor="middle" font-size="12" fill="#FFFFFF">128K</text>
+<text x="649" y="178" text-anchor="middle" font-size="11" fill="#64748B">YaRN, 각 1,000스텝</text>
+<rect x="40" y="205" width="680" height="135" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+<text x="60" y="232" font-size="15" font-weight="700" fill="#7C3AED">단계마다 확인할 것</text>
+<text x="60" y="260" font-size="14">① 짧은 문맥 벤치마크가 원래 수준으로 회복되었는가</text>
+<text x="60" y="286" font-size="14">② 새 길이에서 '건초 더미 속 바늘' 같은 검색 과제를 푸는가</text>
+<text x="60" y="312" font-size="14">③ 실제 긴 문서(책·저장소)를 상향 샘플링했는가 — 짧은 문서 이어 붙이기만으로는 부족</text>
+<text x="380" y="352" text-anchor="middle" font-size="11" fill="#64748B">막대 길이는 개념적 비율(정확한 축척 아님)</text>
+</svg>

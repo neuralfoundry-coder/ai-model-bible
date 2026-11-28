@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">d-분리의 세 가지 기본 연결: 가운데 B를 관측하면?</text>
+<g font-size="14" text-anchor="middle">
+<!-- chain -->
+<rect x="20" y="55" width="230" height="320" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="135" y="82" font-weight="700" fill="#2563EB">① 사슬 A → B → C</text>
+<circle cx="60" cy="150" r="24" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="60" y="155">A</text>
+<circle cx="135" cy="150" r="24" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="135" y="155">B</text>
+<circle cx="210" cy="150" r="24" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="210" y="155">C</text>
+<g stroke="#64748B" stroke-width="2" marker-end="url(#ar)"><line x1="84" y1="150" x2="109" y2="150"/><line x1="159" y1="150" x2="184" y2="150"/></g>
+<text x="135" y="210" font-size="12" fill="#475569">흐림 → 비 → 젖음</text>
+<text x="135" y="250" fill="#334155">B 모름: A–C 종속</text>
+<text x="135" y="280" fill="#7C3AED" font-weight="700">B 관측: A ⫫ C</text>
+<text x="135" y="320" font-size="12" fill="#475569">정보가 B에서 끊긴다</text>
+<!-- fork -->
+<rect x="265" y="55" width="230" height="320" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="380" y="82" font-weight="700" fill="#F59E0B">② 분기 A ← B → C</text>
+<circle cx="380" cy="120" r="24" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="380" y="125">B</text>
+<circle cx="315" cy="180" r="24" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="315" y="185">A</text>
+<circle cx="445" cy="180" r="24" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="445" y="185">C</text>
+<g stroke="#64748B" stroke-width="2" marker-end="url(#ar)"><line x1="362" y1="137" x2="333" y2="163"/><line x1="398" y1="137" x2="427" y2="163"/></g>
+<text x="380" y="225" font-size="12" fill="#475569">스프링클러 ← 흐림 → 비</text>
+<text x="380" y="250" fill="#334155">B 모름: A–C 종속</text>
+<text x="380" y="280" fill="#7C3AED" font-weight="700">B 관측: A ⫫ C</text>
+<text x="380" y="320" font-size="12" fill="#475569">공통 원인이 만든 가짜 상관</text>
+<!-- collider -->
+<rect x="510" y="55" width="230" height="320" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="625" y="82" font-weight="700" fill="#DC2626">③ 충돌 A → B ← C</text>
+<circle cx="560" cy="120" r="24" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="560" y="125">A</text>
+<circle cx="690" cy="120" r="24" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="690" y="125">C</text>
+<circle cx="625" cy="180" r="24" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="625" y="185">B</text>
+<g stroke="#64748B" stroke-width="2" marker-end="url(#ar)"><line x1="578" y1="137" x2="607" y2="163"/><line x1="672" y1="137" x2="643" y2="163"/></g>
+<text x="625" y="225" font-size="12" fill="#475569">스프링클러 → 젖음 ← 비</text>
+<text x="625" y="250" fill="#334155">B 모름: A ⫫ C</text>
+<text x="625" y="280" fill="#DC2626" font-weight="700">B 관측: A–C 종속</text>
+<text x="625" y="320" font-size="12" fill="#475569">해명 효과 · 선택 편향</text>
+</g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">셀프 어텐션 vs 크로스 어텐션</text>
+<text x="190" y="70" text-anchor="middle" font-size="16" font-weight="700">셀프: 우리 반 안에서 묻고 답하기</text>
+<text x="570" y="70" text-anchor="middle" font-size="16" font-weight="700">크로스: 통역사가 원문을 들춰 보기</text>
+<g font-size="14" text-anchor="middle">
+<rect x="50" y="120" width="80" height="40" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="90" y="145">나는</text>
+<rect x="150" y="120" width="80" height="40" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="190" y="145">학교에</text>
+<rect x="250" y="120" width="80" height="40" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="290" y="145">간다</text>
+<path d="M90 165 Q190 230 290 165" fill="none" stroke="#475569" stroke-width="2"/><path d="M90 165 Q140 200 190 165" fill="none" stroke="#475569" stroke-width="2"/><path d="M190 165 Q240 200 290 165" fill="none" stroke="#475569" stroke-width="2"/>
+<text x="190" y="250" fill="#475569">Q·K·V 모두 같은 문장</text>
+<rect x="430" y="100" width="90" height="40" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="475" y="125">I</text>
+<rect x="530" y="100" width="90" height="40" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="575" y="125">go to</text>
+<rect x="630" y="100" width="90" height="40" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="675" y="125">school</text>
+<rect x="500" y="200" width="140" height="40" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="570" y="225">"학교에" 생성 중</text>
+<path d="M570 198 L670 142" stroke="#2563EB" stroke-width="6" marker-end="url(#a)"/><path d="M560 198 L480 142" stroke="#94A3B8" stroke-width="2" marker-end="url(#a)"/><path d="M570 198 L575 142" stroke="#94A3B8" stroke-width="2" marker-end="url(#a)"/>
+<text x="570" y="270" fill="#475569">Q는 번역문(디코더), K·V는 원문(인코더)</text>
+</g>
+<text x="380" y="310" text-anchor="middle" font-size="14" fill="#475569">계산식은 똑같다. Q와 K·V를 어디서 가져오느냐만 다르다(23장).</text>
+</svg>

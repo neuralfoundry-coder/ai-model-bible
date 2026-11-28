@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">pass@k: 날카로워진 정책은 k=1에서 이기고 큰 k에서 진다</text>
+<line x1="90" y1="270" x2="700" y2="270" stroke="#E2E8F0" stroke-width="1"/><text x="80" y="274" text-anchor="end" font-size="12" fill="#64748B">0.00</text>
+<line x1="90" y1="220.0" x2="700" y2="220.0" stroke="#E2E8F0" stroke-width="1"/><text x="80" y="224.0" text-anchor="end" font-size="12" fill="#64748B">0.25</text>
+<line x1="90" y1="170.0" x2="700" y2="170.0" stroke="#E2E8F0" stroke-width="1"/><text x="80" y="174.0" text-anchor="end" font-size="12" fill="#64748B">0.50</text>
+<line x1="90" y1="120.0" x2="700" y2="120.0" stroke="#E2E8F0" stroke-width="1"/><text x="80" y="124.0" text-anchor="end" font-size="12" fill="#64748B">0.75</text>
+<line x1="90" y1="70.0" x2="700" y2="70.0" stroke="#E2E8F0" stroke-width="1"/><text x="80" y="74.0" text-anchor="end" font-size="12" fill="#64748B">1.00</text>
+<text x="90.0" y="292" text-anchor="middle" font-size="12" fill="#64748B">k=1</text>
+<text x="242.5" y="292" text-anchor="middle" font-size="12" fill="#64748B">k=4</text>
+<text x="395.0" y="292" text-anchor="middle" font-size="12" fill="#64748B">k=16</text>
+<text x="547.5" y="292" text-anchor="middle" font-size="12" fill="#64748B">k=64</text>
+<text x="700.0" y="292" text-anchor="middle" font-size="12" fill="#64748B">k=256</text>
+<polyline points="90.0,225.8 242.5,172.2 395.0,127.0 547.5,89.6 700.0,71.6" fill="none" stroke="#64748B" stroke-width="2.5"/>
+<circle cx="90.0" cy="225.8" r="4" fill="#64748B"/>
+<circle cx="242.5" cy="172.2" r="4" fill="#64748B"/>
+<circle cx="395.0" cy="127.0" r="4" fill="#64748B"/>
+<circle cx="547.5" cy="89.6" r="4" fill="#64748B"/>
+<circle cx="700.0" cy="71.6" r="4" fill="#64748B"/>
+<polyline points="90.0,204.8 242.5,171.2 395.0,152.60000000000002 547.5,121.80000000000001 700.0,86.0" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+<circle cx="90.0" cy="204.8" r="4" fill="#2563EB"/>
+<circle cx="242.5" cy="171.2" r="4" fill="#2563EB"/>
+<circle cx="395.0" cy="152.60000000000002" r="4" fill="#2563EB"/>
+<circle cx="547.5" cy="121.80000000000001" r="4" fill="#2563EB"/>
+<circle cx="700.0" cy="86.0" r="4" fill="#2563EB"/>
+<text x="560" y="58" font-size="13" fill="#64748B">● 베이스</text><text x="640" y="58" font-size="13" fill="#2563EB">● RL 후</text>
+<text x="98.0" y="194.8" font-size="12" fill="#2563EB">0.326</text><text x="98.0" y="243.8" font-size="12" fill="#64748B">0.221</text>
+<text x="547.5" y="79.6" font-size="12" fill="#64748B" text-anchor="middle">0.902</text><text x="547.5" y="141.8" font-size="12" fill="#2563EB" text-anchor="middle">0.741</text>
+<text x="90" y="318" font-size="12" fill="#64748B">reasoning_toy.py (C)의 실제 출력. 문제별 정답 확률은 가정한 값</text></svg>

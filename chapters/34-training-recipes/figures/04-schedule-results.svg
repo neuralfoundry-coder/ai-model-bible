@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">스케줄별 테스트 손실 — 실습 [A] 실제 결과 (낮을수록 좋음)</text>
+<text x="250" y="84" text-anchor="end" font-size="14">코사인 (1500스텝에 맞춤)</text>
+<rect x="260" y="66" width="210" height="28" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="478" y="85" font-size="14">0.7345</text>
+<text x="250" y="134" text-anchor="end" font-size="14">WSD 분기 (1200 유지+300 감쇠)</text>
+<rect x="260" y="116" width="239" height="28" rx="4" fill="#10B981" opacity="0.85"/>
+<text x="507" y="135" font-size="14">0.8350</text>
+<text x="250" y="184" text-anchor="end" font-size="14">코사인 (3000스텝에 맞춤)</text>
+<rect x="260" y="166" width="270" height="28" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="538" y="185" font-size="14">0.9451</text>
+<text x="250" y="234" text-anchor="end" font-size="14">WSD 분기 (2400 유지+600 감쇠)</text>
+<rect x="260" y="216" width="314" height="28" rx="4" fill="#10B981" opacity="0.85"/>
+<text x="582" y="235" font-size="14">1.1006</text>
+<text x="250" y="284" text-anchor="end" font-size="14">상수 LR (3000스텝, 감쇠 없음)</text>
+<rect x="260" y="266" width="390" height="28" rx="4" fill="#DC2626" opacity="0.85"/>
+<text x="658" y="285" font-size="14">1.3644</text>
+<text x="380" y="325" text-anchor="middle" font-size="13" fill="#64748B">작은 합성 과제(1.6만 표본)라 오래 학습하면 과적합으로 손실이 오른다. 감쇠 유무의 차이가 가장 크다.</text>
+</svg>

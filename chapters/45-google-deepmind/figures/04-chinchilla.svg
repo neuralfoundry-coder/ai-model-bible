@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="350" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">같은 연산, 다른 배분 — Gopher vs Chinchilla</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">Hoffmann et al. 2022: 연산 최적이라면 파라미터와 토큰을 거의 같은 비율로 늘려야 한다</text>
+<text x="110" y="122" text-anchor="end" font-size="15" font-weight="700" fill="#0F172A">Gopher</text>
+<rect x="130" y="92" width="56.0" height="26" rx="6" fill="#64748B"/><text x="192.0" y="110" font-size="12" fill="#0F172A">파라미터 280B</text>
+<rect x="130" y="126" width="60.0" height="26" rx="6" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="196.0" y="144" font-size="12" fill="#0F172A">토큰 300B</text>
+<text x="130" y="172" font-size="11" fill="#475569">5.0×10²³ FLOPs · 토큰/파라미터 ≈ 1.1</text>
+<text x="110" y="232" text-anchor="end" font-size="15" font-weight="700" fill="#0F172A">Chinchilla</text>
+<rect x="130" y="202" width="14.0" height="26" rx="6" fill="#2563EB"/><text x="150.0" y="220" font-size="12" fill="#0F172A">파라미터 70B</text>
+<rect x="130" y="236" width="280.0" height="26" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="416.0" y="254" font-size="12" fill="#0F172A">토큰 1,400B</text>
+<text x="130" y="282" font-size="11" fill="#475569">5.9×10²³ FLOPs · 토큰/파라미터 = 20</text>
+<rect x="560" y="82" width="184" height="200" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/><text x="652" y="106" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0F172A">적합식으로 본 손실</text>
+<text x="652" y="130" text-anchor="middle" font-size="11.5" fill="#334155">L = E + A/N^α + B/D^β</text>
+<text x="652" y="149" text-anchor="middle" font-size="11.5" fill="#334155">E 1.69 · A 406.4 · B 410.7</text>
+<text x="652" y="168" text-anchor="middle" font-size="11.5" fill="#334155">α 0.34 · β 0.28</text>
+<text x="652" y="187" text-anchor="middle" font-size="11.5" fill="#334155"></text>
+<text x="652" y="206" text-anchor="middle" font-size="11.5" fill="#334155">Gopher: 1.69+0.052+0.251</text>
+<text x="652" y="225" text-anchor="middle" font-size="11.5" fill="#334155">≈ 1.993</text>
+<text x="652" y="244" text-anchor="middle" font-size="11.5" fill="#334155">Chinchilla: 1.69+0.083+0.163</text>
+<text x="652" y="263" text-anchor="middle" font-size="11.5" fill="#334155">≈ 1.937 (더 낮음)</text>
+<text x="380" y="330" text-anchor="middle" font-size="11" fill="#64748B">FLOPs는 C≈6ND 근사. 손실 값은 논문 식 (10)에 대입한 필자 계산</text>
+</svg>

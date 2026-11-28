@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">모델 심판의 편향과 완화책</text>
+<g font-size="14">
+<rect x="20" y="55" width="230" height="170" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+<text x="135" y="82" text-anchor="middle" font-weight="700" fill="#DC2626">위치 편향</text>
+<text x="35" y="110">먼저(또는 나중에) 제시된</text><text x="35" y="132">답을 더 선호</text>
+<text x="35" y="175" fill="#7C3AED">완화: 순서를 바꿔 두 번</text><text x="35" y="197" fill="#7C3AED">채점, 불일치면 무승부</text>
+<rect x="265" y="55" width="230" height="170" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+<text x="380" y="82" text-anchor="middle" font-weight="700" fill="#DC2626">길이(장황함) 편향</text>
+<text x="280" y="110">길고 형식이 화려한 답을</text><text x="280" y="132">내용과 무관하게 선호</text>
+<text x="280" y="175" fill="#7C3AED">완화: 길이 통제 지표</text><text x="280" y="197" fill="#7C3AED">(예: 길이 보정 승률)</text>
+<rect x="510" y="55" width="230" height="170" rx="10" fill="#FFFFFF" stroke="#DC2626" stroke-width="2"/>
+<text x="625" y="82" text-anchor="middle" font-weight="700" fill="#DC2626">자기 선호 편향</text>
+<text x="525" y="110">심판 모델이 자신(또는</text><text x="525" y="132">같은 계열)의 답을 선호</text>
+<text x="525" y="175" fill="#7C3AED">완화: 다른 계열 심판</text><text x="525" y="197" fill="#7C3AED">여러 개, 다수결</text>
+</g>
+<rect x="20" y="245" width="720" height="115" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="40" y="273" font-size="15" font-weight="700">공통 검증 절차</text>
+<text x="40" y="300" font-size="14">① 사람이 채점한 표본 100~200개로 심판-사람 일치도를 먼저 잰다</text>
+<text x="40" y="324" font-size="14">② 채점 기준(루브릭)을 문항별로 구체화한다   ③ 심판 프롬프트·모델 버전을 고정·공개한다</text>
+<text x="40" y="348" font-size="13" fill="#64748B">MT-Bench 연구는 강한 심판(GPT-4)과 사람의 일치도가 사람끼리의 일치도와 비슷한 수준이라고 보고했다[Zheng 2023].</text>
+</svg>

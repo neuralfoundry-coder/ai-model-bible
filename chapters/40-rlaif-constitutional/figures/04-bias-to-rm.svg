@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif">
+<rect width="760" height="320" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">판정자의 장황함 편향은 보상 모델에 그대로 새겨진다</text>
+<line x1="80" y1="260.0" x2="700" y2="260.0" stroke="#E2E8F0"/><text x="70" y="264.0" text-anchor="end" font-size="12" fill="#64748B">0.50</text>
+<line x1="80" y1="165.0" x2="700" y2="165.0" stroke="#E2E8F0"/><text x="70" y="169.0" text-anchor="end" font-size="12" fill="#64748B">0.75</text>
+<line x1="80" y1="70.0" x2="700" y2="70.0" stroke="#E2E8F0"/><text x="70" y="74.0" text-anchor="end" font-size="12" fill="#64748B">1.00</text>
+<rect x="130" y="125.48000000000002" width="50" height="134.51999999999998" rx="4" fill="#F59E0B"/><text x="155" y="119.48000000000002" text-anchor="middle" font-size="12">0.854</text>
+<rect x="190" y="73.03999999999999" width="50" height="186.96" rx="4" fill="#2563EB"/><text x="215" y="67.03999999999999" text-anchor="middle" font-size="12">0.992</text>
+<text x="185" y="282" text-anchor="middle" font-size="13">λ=0.0</text>
+<rect x="330" y="125.86000000000001" width="50" height="134.14" rx="4" fill="#F59E0B"/><text x="355" y="119.86000000000001" text-anchor="middle" font-size="12">0.853</text>
+<rect x="390" y="98.11999999999998" width="50" height="161.88000000000002" rx="4" fill="#2563EB"/><text x="415" y="92.11999999999998" text-anchor="middle" font-size="12">0.926</text>
+<text x="385" y="282" text-anchor="middle" font-size="13">λ=0.3</text>
+<rect x="530" y="147.51999999999998" width="50" height="112.48000000000002" rx="4" fill="#F59E0B"/><text x="555" y="141.51999999999998" text-anchor="middle" font-size="12">0.796</text>
+<rect x="590" y="138.02000000000004" width="50" height="121.97999999999998" rx="4" fill="#2563EB"/><text x="615" y="132.02000000000004" text-anchor="middle" font-size="12">0.821</text>
+<text x="585" y="282" text-anchor="middle" font-size="13">λ=1.0</text>
+<rect x="440" y="52" width="14" height="14" fill="#F59E0B"/><text x="460" y="64" font-size="13">판정자-사람 일치</text><rect x="580" y="52" width="14" height="14" fill="#2563EB"/><text x="600" y="64" font-size="13">보상 모델-사람 일치</text>
+<text x="80" y="306" font-size="12" fill="#64748B">rlaif_bias_sim.py 실제 출력(합성 데이터). 세로축은 0.5부터 시작</text></svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">다봉 행동: 평균은 장애물로 간다</text>
+<g>
+<rect x="20" y="55" width="350" height="240" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+<text x="195" y="80" text-anchor="middle" font-size="14" font-weight="700">시연 데이터</text>
+<rect x="170" y="140" width="50" height="50" rx="8" fill="#64748B"/><text x="195" y="170" text-anchor="middle" font-size="12" fill="#FFFFFF">장애물</text>
+<circle cx="195" cy="265" r="8" fill="#10B981"/><circle cx="195" cy="100" r="8" fill="#F59E0B"/>
+<path d="M195,257 C110,230 110,130 190,106" fill="none" stroke="#2563EB" stroke-width="3"/>
+<path d="M195,257 C280,230 280,130 200,106" fill="none" stroke="#2563EB" stroke-width="3"/>
+<text x="35" y="185" font-size="12" fill="#1D4ED8">왼쪽 50%</text><text x="285" y="185" font-size="12" fill="#1D4ED8">오른쪽 50%</text>
+</g>
+<g>
+<rect x="390" y="55" width="350" height="240" rx="10" fill="#FFFFFF" stroke="#94A3B8"/>
+<text x="565" y="80" text-anchor="middle" font-size="14" font-weight="700">학습된 정책</text>
+<rect x="540" y="140" width="50" height="50" rx="8" fill="#64748B"/>
+<circle cx="565" cy="265" r="8" fill="#10B981"/><circle cx="565" cy="100" r="8" fill="#F59E0B"/>
+<line x1="565" y1="257" x2="565" y2="196" stroke="#DC2626" stroke-width="3" marker-end="url(#a)"/>
+<text x="405" y="232" font-size="12" fill="#B91C1C">MSE 회귀: 평균 → 충돌</text>
+<path d="M565,257 C650,230 650,130 570,106" fill="none" stroke="#7C3AED" stroke-width="3" stroke-dasharray="7 4"/>
+<text x="652" y="180" font-size="12" fill="#6D28D9">확산·토큰:</text><text x="652" y="196" font-size="12" fill="#6D28D9">한 모드 선택</text>
+</g>
+</svg>

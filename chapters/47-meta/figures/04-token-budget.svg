@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Llama 세대별 사전학습 토큰 수 (공식 발표 기준, 로그 눈금)</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">65B→405B(약 6배)보다 토큰(약 21배)이 훨씬 빠르게 늘었다 — &#x27;작은 모델을 오래&#x27; 원칙</text>
+<text x="218" y="100" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">LLaMA 65B (2023.2)</text>
+<rect x="230" y="78" width="40.1" height="32" rx="6" fill="#64748B"/>
+<text x="278.1" y="100" font-size="13" font-weight="700" fill="#0F172A">1.4T</text>
+<text x="230" y="124" font-size="10.5" fill="#475569">A100 2,048개·약 21일</text>
+<text x="218" y="158" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">Llama 2 70B (2023.7)</text>
+<rect x="230" y="136" width="82.7" height="32" rx="6" fill="#2563EB"/>
+<text x="320.7" y="158" font-size="13" font-weight="700" fill="#0F172A">2.0T</text>
+<text x="230" y="182" font-size="10.5" fill="#475569">A100 시간 합계 3.3M(전 크기)</text>
+<text x="218" y="216" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">Llama 3.1 405B (2024.7)</text>
+<rect x="230" y="194" width="327.7" height="32" rx="6" fill="#F59E0B"/>
+<text x="565.7" y="216" font-size="13" font-weight="700" fill="#0F172A">15.6T</text>
+<text x="230" y="240" font-size="10.5" fill="#475569">H100 최대 16K·3.8×10²⁵ FLOPs</text>
+<text x="218" y="274" text-anchor="end" font-size="13" font-weight="700" fill="#0F172A">Llama 4 (2025.4)</text>
+<rect x="230" y="252" width="405.7" height="32" rx="6" fill="#DC2626"/>
+<text x="643.7" y="274" font-size="13" font-weight="700" fill="#0F172A">30T+</text>
+<text x="230" y="298" font-size="10.5" fill="#475569">&quot;30T 이상&quot; · FP8 · 32K GPU(Behemoth)</text>
+<line x1="230.0" y1="70" x2="230.0" y2="306" stroke="#E2E8F0"/><text x="230.0" y="320" text-anchor="middle" font-size="10" fill="#64748B">1T</text>
+<line x1="312.7" y1="70" x2="312.7" y2="306" stroke="#E2E8F0"/><text x="312.7" y="320" text-anchor="middle" font-size="10" fill="#64748B">2T</text>
+<line x1="422.0" y1="70" x2="422.0" y2="306" stroke="#E2E8F0"/><text x="422.0" y="320" text-anchor="middle" font-size="10" fill="#64748B">5T</text>
+<line x1="504.6" y1="70" x2="504.6" y2="306" stroke="#E2E8F0"/><text x="504.6" y="320" text-anchor="middle" font-size="10" fill="#64748B">10T</text>
+<line x1="587.3" y1="70" x2="587.3" y2="306" stroke="#E2E8F0"/><text x="587.3" y="320" text-anchor="middle" font-size="10" fill="#64748B">20T</text>
+<line x1="670.0" y1="70" x2="670.0" y2="306" stroke="#E2E8F0"/><text x="670.0" y="320" text-anchor="middle" font-size="10" fill="#64748B">40T</text>
+</svg>

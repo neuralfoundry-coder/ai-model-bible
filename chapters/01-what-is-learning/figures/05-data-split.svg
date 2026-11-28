@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">데이터 나누기: 교과서 · 모의고사 · 수능</text>
+<rect x="40" y="70" width="476" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="278" y="100" text-anchor="middle" font-size="17" font-weight="700" fill="#1E3A8A">훈련 세트 (예: 70%)</text>
+<text x="278" y="124" text-anchor="middle" font-size="13" fill="#1E3A8A">파라미터 θ를 고친다 — 교과서</text>
+<rect x="526" y="70" width="92" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="572" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="#92400E">검증 15%</text>
+<text x="572" y="124" text-anchor="middle" font-size="12" fill="#92400E">모의고사</text>
+<rect x="628" y="70" width="92" height="70" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="674" y="100" text-anchor="middle" font-size="15" font-weight="700" fill="#065F46">테스트 15%</text>
+<text x="674" y="124" text-anchor="middle" font-size="12" fill="#065F46">수능</text>
+<text x="278" y="180" text-anchor="middle" font-size="14" fill="#0F172A">매 스텝 사용 · 손실을 줄이는 대상</text>
+<text x="572" y="172" text-anchor="middle" font-size="13" fill="#0F172A">학습률·모델 크기·</text>
+<text x="572" y="190" text-anchor="middle" font-size="13" fill="#0F172A">멈출 시점 고르기</text>
+<text x="674" y="172" text-anchor="middle" font-size="13" fill="#0F172A">마지막에</text>
+<text x="674" y="190" text-anchor="middle" font-size="13" fill="#0F172A">딱 한 번</text>
+<rect x="40" y="220" width="680" height="54" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="380" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#991B1B">누수 금지: 테스트 점수를 보고 설정을 고치면 테스트 세트는 또 하나의 검증 세트가 된다</text>
+<text x="380" y="264" text-anchor="middle" font-size="12.5" fill="#991B1B">중복 문장·같은 환자·미래 시점 데이터가 훈련에 섞여도 같은 문제가 생긴다</text>
+</svg>

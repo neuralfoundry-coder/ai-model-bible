@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">과학과 컴퓨터의 세 시대</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="60" width="220" height="190" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="130" y="86" font-weight="700">① 계산의 시대</text><text x="130" y="106" fill="#475569">1940년대~</text>
+<text x="130" y="140">방정식을 빠르게 푼다</text><text x="130" y="166" font-size="12">수치 일기예보(1950)</text><text x="130" y="186" font-size="12">DFT · 분자동역학</text><text x="130" y="206" font-size="12">유한요소 해석</text>
+<rect x="270" y="60" width="220" height="190" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380" y="86" font-weight="700">② 규칙과 통계의 시대</text><text x="380" y="106" fill="#475569">1960년대~</text>
+<text x="380" y="140">사람이 특징·규칙을 만든다</text><text x="380" y="166" font-size="12">DENDRAL(전문가 시스템)</text><text x="380" y="186" font-size="12">QSAR(특징 + 회귀)</text><text x="380" y="206" font-size="12">통계 예보 보정</text>
+<rect x="520" y="60" width="220" height="190" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="630" y="86" font-weight="700">③ 학습의 시대</text><text x="630" y="106" fill="#475569">2010년대~</text>
+<text x="630" y="140">데이터에서 직접 배운다</text><text x="630" y="166" font-size="12">신경망 퍼텐셜(2007~)</text><text x="630" y="186" font-size="12">AlphaFold · RoseTTAFold</text><text x="630" y="206" font-size="12">GraphCast · GenCast</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#a)"><line x1="242" y1="155" x2="266" y2="155"/><line x1="492" y1="155" x2="516" y2="155"/></g>
+<path d="M630,252 C630,282 130,282 130,256" fill="none" stroke="#7C3AED" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="380" y="318" text-anchor="middle" font-size="13" fill="#6D28D9">학습의 시대 모델은 앞 시대가 만든 데이터로 배우고, 앞 시대 도구로 검증된다</text>
+</svg>

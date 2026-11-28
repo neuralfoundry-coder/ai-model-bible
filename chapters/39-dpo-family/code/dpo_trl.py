@@ -81,16 +81,16 @@ for q, short in QA:
 print(f"선호 쌍 {len(rows)}개. rejected 예시: {rows[0]['rejected'][0]['content'][:120]!r}")
 ds = Dataset.from_list(rows)
 
-for spec in sys.argv[1:] or ["sigmoid", "ipo", "sigmoid@5e-5"]:   # 이름@학습률
-    loss, lr = (spec.split("@") + ["5e-6"])[:2]
+for spec in sys.argv[1:] or ["sigmoid", "ipo", "sigmoid@5e-5"]:   # 이름[+이름]@학습률[@β]  예: sigmoid+sft@5e-5
+    loss, lr, beta = (spec.split("@") + ["5e-6", "0.1"][len(spec.split("@")) - 1:])[:3]
     torch.manual_seed(0)
     model = AutoModelForCausalLM.from_pretrained(MODEL, dtype=torch.float32)
-    cfg = DPOConfig(output_dir=f"{OUT}_{loss}", loss_type=[loss], beta=0.1, num_train_epochs=3,
+    cfg = DPOConfig(output_dir=f"{OUT}_{loss.replace('+', '_')}", loss_type=loss.split("+"), beta=float(beta), num_train_epochs=3,
                     per_device_train_batch_size=6, learning_rate=float(lr), logging_steps=5, save_strategy="no",
                     report_to=[], max_length=256, seed=0, use_cpu=(dev == "cpu"))
     tr = DPOTrainer(model=model, args=cfg, train_dataset=ds, processing_class=tok)  # ref 모델은 자동 복사
     tr.train()
-    print(f"\n=== loss_type={loss}, lr={lr} ===")
+    print(f"\n=== loss_type={loss}, lr={lr}, β={beta} ===")
     for h in tr.state.log_history:
         if "loss" in h:
             print(f"  step {h['step']:3d}  loss {h['loss']:.3f}  margin {h.get('rewards/margins', float('nan')):+.2f}"

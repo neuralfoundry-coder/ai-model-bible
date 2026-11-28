@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif"><rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">하나를 맞추면 다른 것이 깨진다: 공정성 지표 (실측)</text>
+<text x="200" y="60" text-anchor="middle" font-size="14" font-weight="700">공통 임계값 0.5 (보정된 점수)</text>
+<text x="570" y="60" text-anchor="middle" font-size="14" font-weight="700">선발률 0.30 동등화</text>
+<line x1="50" y1="300" x2="350" y2="300" stroke="#E2E8F0"/>
+<text x="44" y="304" text-anchor="end" font-size="11" fill="#64748B">0</text>
+<line x1="50" y1="248" x2="350" y2="248" stroke="#E2E8F0"/>
+<text x="44" y="252" text-anchor="end" font-size="11" fill="#64748B">0.25</text>
+<line x1="50" y1="195" x2="350" y2="195" stroke="#E2E8F0"/>
+<text x="44" y="199" text-anchor="end" font-size="11" fill="#64748B">0.5</text>
+<line x1="50" y1="142" x2="350" y2="142" stroke="#E2E8F0"/>
+<text x="44" y="146" text-anchor="end" font-size="11" fill="#64748B">0.75</text>
+<rect x="60" y="194" width="28" height="106" fill="#2563EB"/><text x="74" y="190" text-anchor="middle" font-size="10">0.50</text>
+<rect x="90" y="284" width="28" height="16" fill="#F59E0B"/><text x="104" y="280" text-anchor="middle" font-size="10">0.08</text>
+<text x="89" y="318" text-anchor="middle" font-size="12">선발률</text>
+<rect x="134" y="156" width="28" height="144" fill="#2563EB"/><text x="148" y="152" text-anchor="middle" font-size="10">0.69</text>
+<rect x="164" y="250" width="28" height="50" fill="#F59E0B"/><text x="178" y="246" text-anchor="middle" font-size="10">0.24</text>
+<text x="163" y="318" text-anchor="middle" font-size="12">TPR</text>
+<rect x="208" y="234" width="28" height="66" fill="#2563EB"/><text x="222" y="230" text-anchor="middle" font-size="10">0.32</text>
+<rect x="238" y="292" width="28" height="8" fill="#F59E0B"/><text x="252" y="288" text-anchor="middle" font-size="10">0.04</text>
+<text x="237" y="318" text-anchor="middle" font-size="12">FPR</text>
+<rect x="282" y="156" width="28" height="144" fill="#2563EB"/><text x="296" y="152" text-anchor="middle" font-size="10">0.69</text>
+<rect x="312" y="173" width="28" height="127" fill="#F59E0B"/><text x="326" y="169" text-anchor="middle" font-size="10">0.61</text>
+<text x="311" y="318" text-anchor="middle" font-size="12">PPV</text>
+<line x1="420" y1="300" x2="720" y2="300" stroke="#E2E8F0"/>
+<line x1="420" y1="248" x2="720" y2="248" stroke="#E2E8F0"/>
+<line x1="420" y1="195" x2="720" y2="195" stroke="#E2E8F0"/>
+<line x1="420" y1="142" x2="720" y2="142" stroke="#E2E8F0"/>
+<rect x="430" y="237" width="28" height="63" fill="#2563EB"/><text x="444" y="233" text-anchor="middle" font-size="10">0.30</text>
+<rect x="460" y="237" width="28" height="63" fill="#F59E0B"/><text x="474" y="233" text-anchor="middle" font-size="10">0.30</text>
+<text x="459" y="318" text-anchor="middle" font-size="12">선발률</text>
+<rect x="504" y="203" width="28" height="97" fill="#2563EB"/><text x="518" y="199" text-anchor="middle" font-size="10">0.46</text>
+<rect x="534" y="165" width="28" height="135" fill="#F59E0B"/><text x="548" y="161" text-anchor="middle" font-size="10">0.64</text>
+<text x="533" y="318" text-anchor="middle" font-size="12">TPR</text>
+<rect x="578" y="271" width="28" height="29" fill="#2563EB"/><text x="592" y="267" text-anchor="middle" font-size="10">0.14</text>
+<rect x="608" y="255" width="28" height="45" fill="#F59E0B"/><text x="622" y="251" text-anchor="middle" font-size="10">0.22</text>
+<text x="607" y="318" text-anchor="middle" font-size="12">FPR</text>
+<rect x="652" y="139" width="28" height="161" fill="#2563EB"/><text x="666" y="135" text-anchor="middle" font-size="10">0.77</text>
+<rect x="682" y="211" width="28" height="89" fill="#F59E0B"/><text x="696" y="207" text-anchor="middle" font-size="10">0.42</text>
+<text x="681" y="318" text-anchor="middle" font-size="12">PPV</text>
+<rect x="250" y="340" width="14" height="12" fill="#2563EB"/><text x="270" y="351" font-size="12">집단 A (기저율 0.5)</text><rect x="420" y="340" width="14" height="12" fill="#F59E0B"/><text x="440" y="351" font-size="12">집단 B (기저율 0.2)</text>
+<text x="380" y="372" text-anchor="middle" font-size="12" fill="#475569">왼쪽: PPV는 비슷하지만 TPR·FPR이 크게 갈린다. 오른쪽: 선발률은 같아졌지만 PPV 격차가 커졌다.</text></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">소프트맥스 = 피자 한 판을 점수대로 나누기</text>
+<g font-size="15">
+<rect x="40" y="80" width="200" height="40" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="140" y="106" text-anchor="middle">고양이 점수 2</text>
+<rect x="40" y="140" width="200" height="40" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="140" y="166" text-anchor="middle">생선 점수 1</text>
+<rect x="40" y="200" width="200" height="40" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/><text x="140" y="226" text-anchor="middle">먹었다 점수 0</text>
+</g>
+<path d="M250 160 L330 160" stroke="#475569" stroke-width="3" marker-end="url(#a)"/>
+<text x="290" y="150" text-anchor="middle" font-size="13" fill="#475569">e^점수</text>
+<text x="290" y="182" text-anchor="middle" font-size="13" fill="#475569">÷ 합계</text>
+<circle cx="470" cy="165" r="110" fill="#FDE68A" stroke="#B45309" stroke-width="2"/>
+<path d="M470 165 L470 55 A110 110 0 1 1 375.4 221.1 Z" fill="#2563EB" opacity=".85"/>
+<path d="M470 165 L375.4 221.1 A110 110 0 0 1 404.7 76.6 Z" fill="#F59E0B"/>
+<path d="M470 165 L404.7 76.6 A110 110 0 0 1 470 55 Z" fill="#10B981"/>
+<text x="505" y="200" font-size="17" font-weight="700" fill="#fff">0.665</text>
+<text x="388" y="160" font-size="15" font-weight="700" fill="#fff">0.245</text>
+<text x="440" y="100" font-size="14" font-weight="700" fill="#fff">.09</text>
+<g font-size="14" fill="#334155"><text x="600" y="110">파랑 고양이 66.5%</text><text x="600" y="135">주황 생선 24.5%</text><text x="600" y="160">초록 먹었다 9.0%</text></g>
+<text x="380" y="320" text-anchor="middle" font-size="14" fill="#475569">점수가 음수여도 조각은 0보다 크고, 모든 조각을 합치면 꼭 한 판(1)이 된다.</text>
+</svg>

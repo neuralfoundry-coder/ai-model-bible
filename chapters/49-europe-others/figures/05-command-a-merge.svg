@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 550" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="550" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">Command A의 탈중앙 사후학습 — 전문가 학습과 병합</text>
+<text x="380" y="50" text-anchor="middle" font-size="12" fill="#64748B">Cohere 기술보고서(arXiv:2504.00698) 그림 3을 바탕으로 재구성</text>
+<text x="16" y="86" font-size="13" font-weight="700" fill="#334155">1단계 중앙</text>
+<rect x="16.0" y="96" width="357.0" height="72" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="194.5" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">기본 모델</text>
+<text x="194.5" y="137" text-anchor="middle" font-size="10.5" fill="#334155">μP 탐색</text>
+<text x="194.5" y="151" text-anchor="middle" font-size="10.5" fill="#334155">SWA:전역 3:1</text>
+<line x1="374.0" y1="132" x2="386.0" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="96" width="357.0" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="565.5" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Instruct</text>
+<text x="565.5" y="137" text-anchor="middle" font-size="10.5" fill="#334155">공통 SFT</text>
+<text x="16" y="196" font-size="13" font-weight="700" fill="#334155">2단계 분산</text>
+<rect x="16.0" y="206" width="357.0" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="194.5" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">SFT 전문가 ×6</text>
+<text x="194.5" y="247" text-anchor="middle" font-size="10.5" fill="#334155">영역별 데이터</text>
+<text x="194.5" y="261" text-anchor="middle" font-size="10.5" fill="#334155">혼합 최적화</text>
+<line x1="374.0" y1="242" x2="386.0" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="206" width="357.0" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="565.5" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">SFT Soup</text>
+<text x="565.5" y="247" text-anchor="middle" font-size="10.5" fill="#334155">가중 병합</text>
+<text x="16" y="306" font-size="13" font-weight="700" fill="#334155">3단계 분산</text>
+<rect x="16.0" y="316" width="357.0" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="194.5" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RL 전문가 ×6</text>
+<text x="194.5" y="357" text-anchor="middle" font-size="10.5" fill="#334155">영역별 RL</text>
+<text x="194.5" y="371" text-anchor="middle" font-size="10.5" fill="#334155">쌍 비교·검증 보상</text>
+<line x1="374.0" y1="352" x2="386.0" y2="352" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="316" width="357.0" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="565.5" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RL Soup</text>
+<text x="565.5" y="357" text-anchor="middle" font-size="10.5" fill="#334155">가중 병합</text>
+<text x="16" y="416" font-size="13" font-weight="700" fill="#334155">4단계 중앙</text>
+<rect x="16.0" y="426" width="357.0" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="194.5" y="448" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">다듬기(polish)</text>
+<text x="194.5" y="467" text-anchor="middle" font-size="10.5" fill="#334155">best-of-N·오프라인 선호</text>
+<text x="194.5" y="481" text-anchor="middle" font-size="10.5" fill="#334155">온라인 RL 교대</text>
+<line x1="374.0" y1="462" x2="386.0" y2="462" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="426" width="357.0" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="565.5" y="448" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">최종 모델</text>
+<text x="565.5" y="467" text-anchor="middle" font-size="10.5" fill="#334155">SRPO 체크포인트</text>
+<text x="380" y="536" text-anchor="middle" font-size="11" fill="#64748B">병합 가중치만 바꿔 재학습 없이 영역 간 균형을 사후 조정할 수 있다</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">멀티 LoRA 서빙: 베이스 하나, 어댑터 여럿</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<rect x="30" y="60" width="150" height="40" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="105" y="85">요청 1 · 법무팀</text>
+<rect x="30" y="115" width="150" height="40" rx="10" fill="#fff" stroke="#F59E0B" stroke-width="2"/><text x="105" y="140">요청 2 · 고객센터</text>
+<rect x="30" y="170" width="150" height="40" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/><text x="105" y="195">요청 3 · 번역</text>
+<rect x="30" y="225" width="150" height="40" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="105" y="250">요청 4 · 법무팀</text>
+<path d="M180,160 h50" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="240" y="60" width="270" height="205" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="375" y="88" font-weight="700">GPU</text>
+<rect x="260" y="100" width="230" height="60" rx="10" fill="#CBD5E1" stroke="#64748B" stroke-width="2"/><text x="375" y="125" font-weight="700">얼린 베이스 W (공유)</text><text x="375" y="146">한 번의 배치 행렬곱 Wx</text>
+<rect x="260" y="175" width="70" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="295" y="215">B₁A₁</text>
+<rect x="340" y="175" width="70" height="70" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/><text x="375" y="215">B₂A₂</text>
+<rect x="420" y="175" width="70" height="70" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="455" y="215">B₃A₃</text>
+<path d="M550,160 h-35" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="555" y="60" width="180" height="205" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2"/>
+<text x="645" y="88" font-weight="700">CPU 메모리</text><text x="645" y="115">어댑터 저장소</text><text x="645" y="140">수백~수천 개</text><text x="645" y="175">필요한 것만</text><text x="645" y="198">GPU로 가져옴</text><text x="645" y="232" fill="#64748B">(S-LoRA 방식)</text>
+<text x="380" y="300" fill="#64748B">요청마다 다른 어댑터를 써도 베이스 연산은 한 배치로 묶는다: h = Wx + Bᵢ(Aᵢx)</text>
+</g>
+</svg>

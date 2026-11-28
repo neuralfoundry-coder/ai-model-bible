@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">길쭉한 골짜기: 1.4절 손실 지형의 등고선(개념도)</text>
+<g fill="none" stroke="#64748B" stroke-width="2">
+<ellipse cx="380" cy="190" rx="300" ry="26" transform="rotate(-8 380 190)"/>
+<ellipse cx="380" cy="190" rx="220" ry="18" transform="rotate(-8 380 190)"/>
+<ellipse cx="380" cy="190" rx="130" ry="10" transform="rotate(-8 380 190)"/>
+</g>
+<circle cx="380" cy="190" r="6" fill="#10B981"/>
+<text x="380" y="252" text-anchor="middle" font-size="13" fill="#065F46">최솟값 (w≈8.2, b≈29)</text>
+<polyline points="120,300 140,100 165,250 185,150 210,215 240,180 290,196 340,192" fill="none" stroke="#DC2626" stroke-width="2"/>
+<circle cx="120" cy="300" r="5" fill="#DC2626"/>
+<text x="130" y="325" font-size="13" fill="#991B1B">출발점: 가파른 벽 사이를 지그재그</text>
+<text x="560" y="90" font-size="14" font-weight="700" fill="#2563EB">가파른 방향 (λmax ≈ 68.8)</text>
+<text x="560" y="110" font-size="13" fill="#2563EB">주로 w가 움직임 → 큰 η면 튕겨 나감</text>
+<text x="480" y="290" font-size="14" font-weight="700" fill="#F59E0B">완만한 방향 (λmin ≈ 0.50)</text>
+<text x="480" y="310" font-size="13" fill="#F59E0B">주로 b가 움직임 → 작은 η면 수천 스텝</text>
+</svg>

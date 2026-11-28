@@ -206,9 +206,96 @@
 
 **대칭 양자화**: $q=\operatorname{round}(x/s)$, $s=\max|x|/(2^{b-1}-1)$, 복원 $\hat x=s\,q$.
 
+## B.15 역전파에서 자주 쓰는 미분 결과 (4, 13, 17, 20장)
+
+| 함수 | 순전파 | 미분(역전파) |
+|---|---|---|
+| 시그모이드 | $\sigma(z)=1/(1+e^{-z})$ | $\sigma'(z)=\sigma(z)(1-\sigma(z))$, 최댓값 $0.25$ |
+| tanh | $\tanh z$ | $1-\tanh^2 z$ |
+| ReLU | $\max(0,z)$ | $\mathbb 1[z>0]$ |
+| 소프트맥스 | $p_i=e^{z_i}/\sum_k e^{z_k}$ | $\partial p_i/\partial z_j = p_i(\delta_{ij}-p_j)$ |
+| 소프트맥스+교차엔트로피 | $L=-\log p_y$ | $\partial L/\partial z = \mathbf p - \mathbf e_y$ |
+| 시그모이드+이진 교차엔트로피 | $L=-[y\log\sigma+(1-y)\log(1-\sigma)]$ | $\partial L/\partial z=\sigma(z)-y$ |
+| 평균제곱오차 | $L=\tfrac1n\lVert\hat{\mathbf y}-\mathbf y\rVert^2$ | $\tfrac2n(\hat{\mathbf y}-\mathbf y)$ |
+| 행렬 곱 | $Y=XW$ | $\nabla_X L=(\nabla_Y L)W^\top$, $\nabla_W L=X^\top\nabla_Y L$ |
+| 원소별 곱 | $\mathbf y=\mathbf a\odot\mathbf b$ | $\nabla_\mathbf a L=\nabla_\mathbf y L\odot\mathbf b$ |
+| log-sum-exp | $\operatorname{LSE}(\mathbf z)=\log\sum_k e^{z_k}$ | $\nabla_\mathbf z\operatorname{LSE}=\operatorname{softmax}(\mathbf z)$ |
+
+**수치 안정화 공식**: $\operatorname{softmax}(\mathbf z)=\operatorname{softmax}(\mathbf z-\max_k z_k)$, $\operatorname{LSE}(\mathbf z)=m+\log\sum_k e^{z_k-m}$ ($m=\max_k z_k$). 지수의 오버플로를 막는 표준 요령입니다.
+
+## B.16 자주 쓰는 부등식과 근사
+
+- **젠센 부등식**: 볼록 함수 $f$에 대해 $f(\mathbb E[X])\le\mathbb E[f(X)]$. ELBO 유도(18장)와 KL의 비음수성의 근거.
+- **KL 비음수**: $D_{KL}(P\Vert Q)\ge0$, 등호는 $P=Q$일 때만. 대칭이 아님에 주의: $D_{KL}(P\Vert Q)\ne D_{KL}(Q\Vert P)$.
+- **코시-슈바르츠**: $|\mathbf x^\top\mathbf y|\le\lVert\mathbf x\rVert\lVert\mathbf y\rVert$. 코사인 유사도가 $[-1,1]$에 있는 이유.
+- **스털링 근사**: $\log n!\approx n\log n-n$.
+- **작은 $x$의 근사**: $\log(1+x)\approx x$, $e^x\approx1+x$, $(1-p)^n\approx e^{-np}$.
+- **마르코프·체비쇼프**: $P(X\ge a)\le\mathbb E[X]/a$ ($X\ge0$), $P(|X-\mu|\ge k\sigma)\le1/k^2$.
+- **합의 분산**: 독립인 $X_i$에 대해 $\operatorname{Var}(\sum_i X_i)=\sum_i\operatorname{Var}(X_i)$. 어텐션의 $1/\sqrt{d_k}$ 스케일과 초기화 공식의 근거.
+- **2의 거듭제곱 어림**: $2^{10}\approx10^3$, $2^{20}\approx10^6$, $2^{30}\approx10^9$, $\log_2 10\approx3.32$.
+
+## B.17 풀이 예제
+
+### 풀이 예제 1: 소프트맥스+교차엔트로피의 기울기
+
+로짓 $\mathbf z=(2,1,0)$, 정답 클래스 $y=0$이라 합시다.
+
+1. 지수: $e^2=7.389$, $e^1=2.718$, $e^0=1$. 합 $=11.107$.
+2. 소프트맥스: $\mathbf p=(0.665, 0.245, 0.090)$.
+3. 손실: $L=-\log0.665=0.408$.
+4. 기울기: $\partial L/\partial\mathbf z=\mathbf p-\mathbf e_0=(0.665-1, 0.245, 0.090)=(-0.335, 0.245, 0.090)$.
+
+기울기 원소의 합은 항상 0입니다($\sum_i p_i - 1 = 0$). 정답 로짓은 올리고 나머지는 확률만큼 내리라는 뜻입니다. 수치 안정화 공식으로 $\mathbf z-\max=(0,-1,-2)$를 써도 $e^0=1, e^{-1}=0.368, e^{-2}=0.135$, 합 $1.503$으로 같은 $\mathbf p$가 나옵니다.
+
+### 풀이 예제 2: 왜 $\sqrt{d_k}$로 나누는가
+
+$\mathbf q,\mathbf k$의 각 원소가 평균 0, 분산 1인 독립 변수라면 $\mathbf q^\top\mathbf k=\sum_{i=1}^{d_k}q_ik_i$의 각 항은 분산 1이고, B.16의 합의 분산에 따라 내적의 분산은 $d_k$입니다. $d_k=64$면 표준편차 8로, 로짓 차이가 커져 소프트맥스가 한 원소에 쏠리고 기울기가 사라집니다. $\sqrt{d_k}=8$로 나누면 분산이 1로 돌아옵니다(20장).
+
+### 풀이 예제 3: KL 발산의 비대칭
+
+$P=(0.5, 0.5)$, $Q=(0.9, 0.1)$(자연로그).
+
+- $D_{KL}(P\Vert Q)=0.5\log\frac{0.5}{0.9}+0.5\log\frac{0.5}{0.1}=0.5(-0.588)+0.5(1.609)=0.511$
+- $D_{KL}(Q\Vert P)=0.9\log\frac{0.9}{0.5}+0.1\log\frac{0.1}{0.5}=0.9(0.588)+0.1(-1.609)=0.368$
+
+방향에 따라 값이 다릅니다. $P$가 확률을 두는 곳에 $Q$가 작은 확률을 주면(여기서 두 번째 원소) $D_{KL}(P\Vert Q)$가 크게 벌을 받습니다. RLHF의 KL 벌점(38장)과 증류의 순방향·역방향 KL(44장) 선택이 결과를 바꾸는 이유입니다.
+
+### 풀이 예제 4: 대칭 INT8 양자화
+
+값 $\mathbf x=(0.12,-0.50,0.31)$을 8비트 대칭 양자화합니다. $s=\max|x|/127=0.50/127=0.003937$. $q=\operatorname{round}(x/s)=(\operatorname{round}(30.48),\operatorname{round}(-127),\operatorname{round}(78.74))=(30,-127,79)$. 복원 $\hat x=s\,q=(0.1181,-0.5000,0.3110)$. 최대 오차는 $s/2\approx0.002$를 넘지 않습니다(32·42장).
+
+## B.18 헷갈리기 쉬운 표기
+
+| 혼동 | 이 책의 규칙 |
+|---|---|
+| $\log$의 밑 | 별도 표기가 없으면 자연로그. 비트 단위 정보량은 $\log_2$로 명시 |
+| 벡터의 행·열 | 벡터는 열벡터. 데이터 행렬 $X$는 [표본 수, 특징 수]로 행이 표본 |
+| $W\mathbf x$ vs $\mathbf xW$ | 수식은 $W\mathbf x$(열벡터), 코드(PyTorch)는 `x @ W.T`(행이 표본) |
+| $\lVert\cdot\rVert$ | 아래 첨자 없으면 L2 노름, 행렬이면 프로베니우스 노름 |
+| $\hat y$, $\bar y$, $y^*$ | 각각 예측값, 평균, 최적값(또는 정답) |
+| $\theta$ vs $\phi$ | $\theta$는 학습하는 모델, $\phi$는 보조 모델(인코더·보상 모델 등) |
+| $\pi$ | 강화학습 장에서는 정책, 그 밖에서는 원주율 |
+| $\sigma$ | 시그모이드 함수 또는 표준편차. 문맥으로 구분하며 장 안에서는 하나만 씀 |
+
 ## 정리
 
 본문을 읽다가 기호가 막히면 B.1 표와 해당 절을 먼저 확인하세요. 공식의 유도와 직관은 괄호의 장 번호에서 그림과 함께 다룹니다.
+
+## 확인 문제
+
+1. (🟢) 로짓 $(1,1,1)$의 소프트맥스와, 정답이 첫 번째 클래스일 때 교차엔트로피 손실을 구하라.
+2. (🟡) $\sigma'(z)$의 최댓값이 0.25라는 사실이 깊은 시그모이드 신경망에서 무엇을 뜻하는지 설명하라.
+3. (🟡) $d_k=128$일 때 스케일하지 않은 내적 $\mathbf q^\top\mathbf k$의 표준편차는? (원소는 평균 0, 분산 1, 독립)
+4. (🟡) $P=(0.25,0.75)$, $Q=(0.5,0.5)$일 때 $D_{KL}(P\Vert Q)$를 자연로그로 구하라.
+5. (🔴) FP16의 최대값 65504와 BF16의 최대값이 크게 다른 이유를 B.14 표의 비트 배분으로 설명하라.
+
+### 풀이
+
+1. 모두 같으므로 $\mathbf p=(1/3,1/3,1/3)$, $L=\log3\approx1.099$. 무작위 초기화된 $C$클래스 분류기의 초기 손실이 약 $\log C$인 이유다.
+2. 층마다 기울기에 0.25 이하의 값이 곱해지므로, 10층이면 최대 $0.25^{10}\approx9.5\times10^{-7}$배로 줄어든다(기울기 소실). ReLU와 잔차 연결이 등장한 배경이다(13·17장).
+3. 분산 $d_k=128$, 표준편차 $\sqrt{128}\approx11.3$.
+4. $0.25\log0.5+0.75\log1.5=0.25(-0.693)+0.75(0.405)=-0.173+0.304=0.131$.
+5. 최대값은 지수 비트 수가 정한다. FP16은 지수 5비트(최대 지수 15)라 약 $2^{16}$ 근처가 한계지만, BF16은 FP32와 같은 지수 8비트(최대 지수 127)라 $3.4\times10^{38}$까지 표현한다. 대신 BF16은 가수가 7비트라 유효 자릿수(정밀도)가 FP16(10비트)보다 낮다.
 
 ## 참고문헌
 

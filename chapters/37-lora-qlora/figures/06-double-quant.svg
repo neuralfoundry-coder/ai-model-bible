@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">이중 양자화: 스케일 상수까지 한 번 더 압축</text>
+<g font-size="13" text-anchor="middle">
+<rect x="30" y="60" width="210" height="110" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="135" y="88" font-weight="700">가중치 블록 64개</text><text x="135" y="112">각 4비트 NF4 코드</text><text x="135" y="136">= 4 bit/param</text>
+<rect x="275" y="60" width="210" height="110" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="380" y="88" font-weight="700">블록당 absmax 1개</text><text x="380" y="112">FP32 → 32/64</text><text x="380" y="136">= 0.5 bit/param</text>
+<rect x="520" y="60" width="210" height="110" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="625" y="88" font-weight="700">이중 양자화 후</text><text x="625" y="112">absmax를 FP8로, 256개마다</text><text x="625" y="136">FP32 상수 1개</text>
+<path d="M240,115 h30" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/><path d="M485,115 h30" stroke="#64748B" stroke-width="2" marker-end="url(#a)"/>
+<rect x="150" y="200" width="460" height="70" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2"/>
+<text x="380" y="228" font-weight="700">8/64 + 32/(64·256) ≈ 0.127 bit/param</text>
+<text x="380" y="252">0.5 → 0.127 : 파라미터당 약 0.373비트 절약 (65B 기준 약 3GB)</text>
+</g>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker></defs>
+</svg>

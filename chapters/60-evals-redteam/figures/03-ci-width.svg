@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">관측 성공률 10%의 95% 윌슨 신뢰구간</text>
+<line x1="321.42857142857144" y1="55" x2="321.42857142857144" y2="300" stroke="#64748B" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="150" y="90" text-anchor="end" font-size="14">문항 20개</text>
+<line x1="212.4" y1="85" x2="625.8" y2="85" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+<circle cx="321.4" cy="85" r="6" fill="#F59E0B"/>
+<text x="635.8" y="72" font-size="12" fill="#475569" text-anchor="end" dx="0">[0.028, 0.301]  폭 0.273</text>
+<text x="150" y="138" text-anchor="end" font-size="14">문항 50개</text>
+<line x1="235.1" y1="133" x2="494.1" y2="133" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+<circle cx="321.4" cy="133" r="6" fill="#F59E0B"/>
+<text x="504.1" y="138" font-size="12" fill="#475569">[0.043, 0.214]  폭 0.170</text>
+<text x="150" y="186" text-anchor="end" font-size="14">문항 100개</text>
+<line x1="253.3" y1="181" x2="433.5" y2="181" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+<circle cx="321.4" cy="181" r="6" fill="#F59E0B"/>
+<text x="443.5" y="186" font-size="12" fill="#475569">[0.055, 0.174]  폭 0.119</text>
+<text x="150" y="234" text-anchor="end" font-size="14">문항 400개</text>
+<line x1="282.1" y1="229" x2="371.4" y2="229" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+<circle cx="321.4" cy="229" r="6" fill="#F59E0B"/>
+<text x="381.4" y="234" font-size="12" fill="#475569">[0.074, 0.133]  폭 0.059</text>
+<text x="150" y="282" text-anchor="end" font-size="14">문항 1000개</text>
+<line x1="295.7" y1="277" x2="351.7" y2="277" stroke="#2563EB" stroke-width="6" stroke-linecap="round"/>
+<circle cx="321.4" cy="277" r="6" fill="#F59E0B"/>
+<text x="361.7" y="282" font-size="12" fill="#475569">[0.083, 0.120]  폭 0.037</text>
+<line x1="170" y1="320" x2="700" y2="320" stroke="#334155" stroke-width="2"/>
+<text x="170.0" y="340" text-anchor="middle" font-size="12" fill="#64748B">0.0</text>
+<text x="321.4" y="340" text-anchor="middle" font-size="12" fill="#64748B">0.1</text>
+<text x="472.9" y="340" text-anchor="middle" font-size="12" fill="#64748B">0.2</text>
+<text x="624.3" y="340" text-anchor="middle" font-size="12" fill="#64748B">0.3</text>
+<text x="327.4" y="52" font-size="12" fill="#475569">관측값 0.1</text>
+<text x="380" y="356" text-anchor="middle" font-size="11" fill="#64748B">실습 eval_stats.py [1]의 출력값</text></svg>

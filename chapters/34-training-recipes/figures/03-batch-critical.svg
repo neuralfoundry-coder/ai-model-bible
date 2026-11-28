@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" font-family="Pretendard, sans-serif">
+<rect width="760" height="420" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">배치 크기별 목표 손실(0.80) 도달 비용 — 실습 [B] 실제 결과</text>
+<line x1="80" y1="340" x2="720" y2="340" stroke="#64748B" stroke-width="2"/><line x1="80" y1="70" x2="80" y2="340" stroke="#64748B" stroke-width="2"/>
+<text x="30" y="200" font-size="13" fill="#64748B" transform="rotate(-90 30 200)" text-anchor="middle">본 표본 수(막대, 천 개)</text>
+<rect x="110" y="288" width="50" height="52" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="135" y="282" text-anchor="middle" font-size="12">11.2</text>
+<text x="135" y="360" text-anchor="middle" font-size="13">16</text>
+<text x="135" y="380" text-anchor="middle" font-size="12" fill="#F59E0B">700스텝</text>
+<rect x="198" y="295" width="50" height="45" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="223" y="289" text-anchor="middle" font-size="12">9.6</text>
+<text x="223" y="360" text-anchor="middle" font-size="13">32</text>
+<text x="223" y="380" text-anchor="middle" font-size="12" fill="#F59E0B">300스텝</text>
+<rect x="286" y="302" width="50" height="38" rx="4" fill="#10B981" opacity="0.85"/>
+<text x="311" y="296" text-anchor="middle" font-size="12">8.0</text>
+<text x="311" y="360" text-anchor="middle" font-size="13">64</text>
+<text x="311" y="380" text-anchor="middle" font-size="12" fill="#F59E0B">125스텝</text>
+<rect x="374" y="295" width="50" height="45" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="399" y="289" text-anchor="middle" font-size="12">9.6</text>
+<text x="399" y="360" text-anchor="middle" font-size="13">128</text>
+<text x="399" y="380" text-anchor="middle" font-size="12" fill="#F59E0B">75스텝</text>
+<rect x="462" y="280" width="50" height="60" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="487" y="274" text-anchor="middle" font-size="12">12.8</text>
+<text x="487" y="360" text-anchor="middle" font-size="13">256</text>
+<text x="487" y="380" text-anchor="middle" font-size="12" fill="#F59E0B">50스텝</text>
+<rect x="550" y="220" width="50" height="120" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="575" y="214" text-anchor="middle" font-size="12">25.6</text>
+<text x="575" y="360" text-anchor="middle" font-size="13">512</text>
+<text x="575" y="380" text-anchor="middle" font-size="12" fill="#F59E0B">50스텝</text>
+<rect x="638" y="100" width="50" height="240" rx="4" fill="#2563EB" opacity="0.85"/>
+<text x="663" y="94" text-anchor="middle" font-size="12">51.2</text>
+<text x="663" y="360" text-anchor="middle" font-size="13">1024</text>
+<text x="663" y="380" text-anchor="middle" font-size="12" fill="#F59E0B">50스텝</text>
+<text x="400" y="405" text-anchor="middle" font-size="13" fill="#64748B">배치 크기 (주황: 도달 스텝 수, 25스텝 간격으로 측정)</text>
+<rect x="100" y="70" width="300" height="70" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="115" y="97" font-size="13">≤128: 배치 2배 → 스텝 수 크게 감소</text>
+<text x="115" y="122" font-size="13" fill="#DC2626">≥256: 스텝 수 그대로, 표본만 낭비</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">전진 모드와 후진 모드: 같은 연쇄 법칙, 다른 곱셈 순서</text>
+<rect x="20" y="55" width="350" height="320" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/>
+<text x="195" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#2563EB">전진 모드 (입력 → 출력)</text>
+<rect x="420" y="55" width="320" height="320" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/>
+<text x="580" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#10B981">후진 모드 = 역전파 (출력 → 입력)</text>
+<g font-size="13" fill="#0F172A" text-anchor="middle">
+<circle cx="70" cy="150" r="22" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="70" y="155">θ₁</text>
+<circle cx="70" cy="230" r="22" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="70" y="235">θ₂</text>
+<circle cx="70" cy="310" r="22" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="70" y="315">θₙ</text>
+<rect x="150" y="205" width="80" height="50" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="190" y="235">f(θ)</text>
+<circle cx="310" cy="230" r="22" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="310" y="235">L</text>
+<line x1="92" y1="160" x2="150" y2="220" stroke="#2563EB" stroke-width="3"/>
+<line x1="92" y1="230" x2="150" y2="230" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="92" y1="300" x2="150" y2="245" stroke="#CBD5E1" stroke-width="2"/>
+<line x1="230" y1="230" x2="288" y2="230" stroke="#2563EB" stroke-width="3"/>
+<text x="195" y="115" fill="#2563EB">값과 함께 ‘θ₁ 방향 변화율’을 실어 나른다</text>
+<text x="195" y="358" fill="#64748B">한 패스 = 입력 하나의 기울기 → n번 필요</text>
+<circle cx="470" cy="150" r="22" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="470" y="155">θ₁</text>
+<circle cx="470" cy="230" r="22" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="470" y="235">θ₂</text>
+<circle cx="470" cy="310" r="22" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="470" y="315">θₙ</text>
+<rect x="545" y="205" width="80" height="50" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="585" y="235">f(θ)</text>
+<circle cx="695" cy="230" r="22" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="695" y="235">L</text>
+<line x1="545" y1="220" x2="492" y2="160" stroke="#10B981" stroke-width="3"/>
+<line x1="545" y1="230" x2="492" y2="230" stroke="#10B981" stroke-width="3"/>
+<line x1="545" y1="245" x2="492" y2="300" stroke="#10B981" stroke-width="3"/>
+<line x1="673" y1="230" x2="625" y2="230" stroke="#10B981" stroke-width="3"/>
+<text x="580" y="115" fill="#10B981">∂L/∂L = 1에서 시작해 모든 입력으로 퍼뜨린다</text>
+<text x="580" y="358" fill="#64748B">한 패스 = 모든 θ의 기울기 (출력 1개일 때)</text>
+</g>
+</svg>

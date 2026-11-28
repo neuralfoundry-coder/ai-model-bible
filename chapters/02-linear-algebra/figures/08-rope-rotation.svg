@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif"><rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0F172A">RoPE: 위치만큼 돌리면, 내적은 위치 차이만 기억한다</text>
+<g stroke-width="2" fill="none">
+<circle cx="200" cy="190" r="110" stroke="#CBD5E1"/>
+<line x1="200" y1="190" x2="290" y2="127" stroke="#2563EB" stroke-width="3"/>
+<line x1="200" y1="190" x2="245" y2="85" stroke="#F59E0B" stroke-width="3"/>
+<path d="M260 148 A70 70 0 0 0 228 125" stroke="#7C3AED"/>
+<circle cx="560" cy="190" r="110" stroke="#CBD5E1"/>
+<line x1="560" y1="190" x2="560" y2="80" stroke="#2563EB" stroke-width="3"/>
+<line x1="560" y1="190" x2="490" y2="105" stroke="#F59E0B" stroke-width="3"/>
+<path d="M560 140 A50 50 0 0 0 528 152" stroke="#7C3AED"/>
+</g>
+<g font-size="14" text-anchor="middle">
+<text x="200" y="330" fill="#0F172A">q 위치 2, k 위치 1</text>
+<text x="560" y="330" fill="#0F172A">q 위치 7, k 위치 6</text>
+<text x="300" y="120" fill="#2563EB">q</text><text x="250" y="78" fill="#B45309">k</text>
+<text x="570" y="74" fill="#2563EB">q</text><text x="480" y="98" fill="#B45309">k</text>
+<text x="380" y="190" fill="#7C3AED">사이 각은 같다</text>
+<text x="380" y="212" fill="#7C3AED">→ 점수 1.0679로 동일</text>
+</g>
+</svg>

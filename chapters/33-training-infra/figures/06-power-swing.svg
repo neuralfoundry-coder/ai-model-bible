@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="18" font-weight="700">동기식 학습의 전력 출렁임 (개념도)</text>
+<line x1="80" y1="300" x2="710" y2="300" stroke="#64748B" stroke-width="2"/><line x1="80" y1="300" x2="80" y2="60" stroke="#64748B" stroke-width="2"/>
+<text x="395" y="330" text-anchor="middle" font-size="13">시간</text><text x="40" y="180" font-size="13" text-anchor="middle" transform="rotate(-90 40 180)">클러스터 전력</text>
+<polyline points="80,280 120,280 125,100 230,100 235,240 260,240 265,100 370,100 375,240 400,240 405,100 470,100 475,270 545,270 550,100 640,100 645,280 710,280" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+<polyline points="80,280 120,280 125,110 710,110" fill="none" stroke="#7C3AED" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="245" y="260" font-size="12" text-anchor="middle">통신 대기</text>
+<text x="510" y="290" font-size="12" text-anchor="middle">체크포인트</text>
+<text x="675" y="270" font-size="12" text-anchor="middle">작업 종료</text>
+<rect x="470" y="318" width="230" height="56" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="484" y="333" width="18" height="4" fill="#DC2626"/><text x="510" y="339" font-size="12">완충 없음: 수십 MW가 동시 출렁</text>
+<rect x="484" y="357" width="18" height="4" fill="#7C3AED"/><text x="510" y="363" font-size="12">평탄화: 더미 연산·전력 상한·ESS</text>
+</svg>

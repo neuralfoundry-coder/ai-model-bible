@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif">
+<rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">점수 z ↔ 확률 p ↔ 오즈: 세 가지 눈금</text>
+<g transform="translate(50,55)">
+<rect width="400" height="260" rx="10" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<line x1="40" y1="220" x2="380" y2="220" stroke="#64748B" stroke-width="1.5"/>
+<line x1="210" y1="40" x2="210" y2="225" stroke="#CBD5E1" stroke-width="1"/>
+<line x1="40" y1="130" x2="380" y2="130" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="40" y1="40" x2="380" y2="40" stroke="#CBD5E1" stroke-width="1" stroke-dasharray="4 4"/>
+<path d="M40,218 C150,216 170,200 210,130 C250,60 270,44 380,42" fill="none" stroke="#10B981" stroke-width="3"/>
+<g font-size="12" fill="#64748B" text-anchor="middle"><text x="40" y="238">−6</text><text x="125" y="238">−3</text><text x="210" y="238">0</text><text x="295" y="238">3</text><text x="380" y="238">6</text></g>
+<text x="30" y="134" font-size="12" fill="#64748B" text-anchor="end">0.5</text><text x="30" y="44" font-size="12" fill="#64748B" text-anchor="end">1</text><text x="30" y="224" font-size="12" fill="#64748B" text-anchor="end">0</text>
+<text x="200" y="22" text-anchor="middle" font-size="14" font-weight="700">p = σ(z)</text>
+<text x="380" y="254" text-anchor="end" font-size="12" fill="#64748B">z (로그 오즈)</text>
+</g>
+<g transform="translate(480,55)" font-size="14">
+<rect width="230" height="260" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+<text x="115" y="28" text-anchor="middle" font-weight="700" fill="#1D4ED8">대응표</text>
+<text x="25" y="60" font-weight="700">z</text><text x="85" y="60" font-weight="700">오즈 eᶻ</text><text x="170" y="60" font-weight="700">p</text>
+<g><text x="25" y="92">−2</text><text x="85" y="92">0.14</text><text x="170" y="92">0.12</text>
+<text x="25" y="122">0</text><text x="85" y="122">1</text><text x="170" y="122">0.50</text>
+<text x="25" y="152">0.7</text><text x="85" y="152">2.01</text><text x="170" y="152">0.67</text>
+<text x="25" y="182">2</text><text x="85" y="182">7.39</text><text x="170" y="182">0.88</text></g>
+<text x="115" y="220" text-anchor="middle" font-size="12" fill="#64748B">z가 1 늘 때마다</text>
+<text x="115" y="240" text-anchor="middle" font-size="12" fill="#64748B">오즈는 e ≈ 2.72배</text>
+</g>
+</svg>

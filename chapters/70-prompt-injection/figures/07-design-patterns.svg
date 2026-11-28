@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Pretendard, sans-serif">
+<rect width="760" height="430" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">프롬프트 인젝션에 견디는 여섯 설계 패턴 [Beurer-Kellner 2025]</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<rect x="20" y="55" width="225" height="120" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="132.5" y="103.5" text-anchor="middle" font-size="15" font-weight="700" fill="#5B21B6">행동 선택기</text>
+<text x="132.5" y="126.5" text-anchor="middle" font-size="12" fill="#334155">LLM은 미리 정한 행동 중</text>
+<text x="132.5" y="143.5" text-anchor="middle" font-size="12" fill="#334155">고르기만, 결과를 다시 읽지 않음</text>
+<rect x="265" y="55" width="225" height="120" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="377.5" y="103.5" text-anchor="middle" font-size="15" font-weight="700" fill="#5B21B6">계획 후 실행</text>
+<text x="377.5" y="126.5" text-anchor="middle" font-size="12" fill="#334155">외부 데이터를 읽기 전에</text>
+<text x="377.5" y="143.5" text-anchor="middle" font-size="12" fill="#334155">도구 호출 순서를 고정</text>
+<rect x="510" y="55" width="225" height="120" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="622.5" y="103.5" text-anchor="middle" font-size="15" font-weight="700" fill="#1E40AF">LLM 맵-리듀스</text>
+<text x="622.5" y="126.5" text-anchor="middle" font-size="12" fill="#334155">문서마다 격리 LLM이 처리,</text>
+<text x="622.5" y="143.5" text-anchor="middle" font-size="12" fill="#334155">결과는 제한된 형식으로 집계</text>
+<rect x="20" y="205" width="225" height="120" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="132.5" y="253.5" text-anchor="middle" font-size="15" font-weight="700" fill="#1E40AF">이중 LLM</text>
+<text x="132.5" y="276.5" text-anchor="middle" font-size="12" fill="#334155">특권 LLM은 데이터를 보지 않고</text>
+<text x="132.5" y="293.5" text-anchor="middle" font-size="12" fill="#334155">격리 LLM은 도구가 없다</text>
+<rect x="265" y="205" width="225" height="120" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="377.5" y="253.5" text-anchor="middle" font-size="15" font-weight="700" fill="#065F46">코드 후 실행</text>
+<text x="377.5" y="276.5" text-anchor="middle" font-size="12" fill="#334155">LLM이 쓴 프로그램을</text>
+<text x="377.5" y="293.5" text-anchor="middle" font-size="12" fill="#334155">정책 아래에서 실행 (CaMeL)</text>
+<rect x="510" y="205" width="225" height="120" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="622.5" y="253.5" text-anchor="middle" font-size="15" font-weight="700" fill="#065F46">컨텍스트 최소화</text>
+<text x="622.5" y="276.5" text-anchor="middle" font-size="12" fill="#334155">다음 단계에 필요 없는</text>
+<text x="622.5" y="293.5" text-anchor="middle" font-size="12" fill="#334155">입력은 컨텍스트에서 제거</text>
+<line x1="40" y1="385" x2="720" y2="385" stroke="#64748B" stroke-width="2" marker-end="url(#agray)" marker-start="url(#agray)"/>
+<text x="40" y="410" text-anchor="start" font-size="12" fill="#334155">유연성 낮음 · 보증 강함</text>
+<text x="720" y="410" text-anchor="end" font-size="12" fill="#334155">유연성 높음 · 보증 약함</text>
+<text x="380" y="370" text-anchor="middle" font-size="12" fill="#334155">공통 원칙: 비신뢰 입력을 읽은 뒤에는 그 입력이 결과에 영향을 줄 수 있는 행동을 못 하게 묶는다</text>
+</svg>

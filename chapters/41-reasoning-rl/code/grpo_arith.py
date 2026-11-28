@@ -2,7 +2,8 @@
 보상(규칙 기반 — 보상 모델 없음):
   reward_correct: <answer>정답</answer> 이면 1.0, 태그는 없지만 마지막 숫자가 정답이면 0.5
   reward_format : <answer>숫자</answer> 태그가 있으면 0.2
-실행: python grpo_arith.py [스텝 수]   (MPS에서 수 분~십수 분. 결과가 미미할 수 있다 — 그것도 결과다)
+실행: python grpo_arith.py [스텝 수]   (변형: SYS_EXAMPLE=1 이면 시스템 프롬프트에 형식 예시 추가)
+         (MPS에서 수 분~십수 분. 결과가 미미할 수 있다 — 그것도 결과다)
 """
 import os, re, sys, random, torch
 from datasets import Dataset
@@ -16,6 +17,8 @@ dev = "mps" if torch.backends.mps.is_available() else "cpu"
 random.seed(0); torch.manual_seed(0)
 
 SYS = "Answer the arithmetic question. Put only the final number inside <answer></answer>."
+if os.environ.get("SYS_EXAMPLE") == "1":   # 변형 실험: 프롬프트에 형식 예시를 넣는다
+    SYS += " Example: <answer>12</answer>"
 def problem():
     a, b = random.randint(10, 99), random.randint(10, 99)
     return {"prompt": [{"role": "system", "content": SYS},

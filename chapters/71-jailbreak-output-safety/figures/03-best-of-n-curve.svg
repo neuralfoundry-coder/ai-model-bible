@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380.0" y="30" text-anchor="middle" font-size="19" font-weight="700" fill="#0F172A">반복 시도의 산수: 1−(1−p)^N</text>
+<defs><marker id="ablue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="aorange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F59E0B"/></marker><marker id="agreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker><marker id="ared" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker><marker id="apurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7C3AED"/></marker><marker id="agray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#64748B"/></marker><marker id="abg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#F8FAFC"/></marker><marker id="aink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F172A"/></marker></defs>
+<line x1="90" y1="330" x2="600" y2="330" stroke="#64748B" stroke-width="1.5"/><line x1="90" y1="330" x2="90" y2="70" stroke="#64748B" stroke-width="1.5"/>
+<text x="90.0" y="350" text-anchor="middle" font-size="11" fill="#334155">1</text>
+<line x1="90.0" y1="330" x2="90.0" y2="70" stroke="#E2E8F0"/>
+<text x="217.5" y="350" text-anchor="middle" font-size="11" fill="#334155">10</text>
+<line x1="217.5" y1="330" x2="217.5" y2="70" stroke="#E2E8F0"/>
+<text x="345.0" y="350" text-anchor="middle" font-size="11" fill="#334155">100</text>
+<line x1="345.0" y1="330" x2="345.0" y2="70" stroke="#E2E8F0"/>
+<text x="472.5" y="350" text-anchor="middle" font-size="11" fill="#334155">1,000</text>
+<line x1="472.5" y1="330" x2="472.5" y2="70" stroke="#E2E8F0"/>
+<text x="600.0" y="350" text-anchor="middle" font-size="11" fill="#334155">10,000</text>
+<line x1="600.0" y1="330" x2="600.0" y2="70" stroke="#E2E8F0"/>
+<text x="80" y="334" text-anchor="end" font-size="11" fill="#334155">0.00</text>
+<line x1="90" y1="330" x2="600" y2="330" stroke="#E2E8F0"/>
+<text x="80" y="269.0" text-anchor="end" font-size="11" fill="#334155">0.25</text>
+<line x1="90" y1="265.0" x2="600" y2="265.0" stroke="#E2E8F0"/>
+<text x="80" y="204.0" text-anchor="end" font-size="11" fill="#334155">0.50</text>
+<line x1="90" y1="200.0" x2="600" y2="200.0" stroke="#E2E8F0"/>
+<text x="80" y="139.0" text-anchor="end" font-size="11" fill="#334155">0.75</text>
+<line x1="90" y1="135.0" x2="600" y2="135.0" stroke="#E2E8F0"/>
+<text x="80" y="74" text-anchor="end" font-size="11" fill="#334155">1.00</text>
+<line x1="90" y1="70" x2="600" y2="70" stroke="#E2E8F0"/>
+<polyline points="90.0,327.4 96.4,327.1 102.8,326.7 109.1,326.3 115.5,325.9 121.9,325.4 128.2,324.8 134.6,324.2 141.0,323.5 147.4,322.7 153.8,321.9 160.1,320.9 166.5,319.8 172.9,318.6 179.2,317.2 185.6,315.7 192.0,314.0 198.4,312.1 204.8,310.1 211.1,307.7 217.5,305.1 223.9,302.3 230.2,299.1 236.6,295.6 243.0,291.7 249.4,287.4 255.8,282.8 262.1,277.6 268.5,272.0 274.9,265.9 281.2,259.2 287.6,252.0 294.0,244.3 300.4,236.0 306.8,227.1 313.1,217.7 319.5,207.9 325.9,197.6 332.2,187.0 338.6,176.2 345.0,165.2 351.4,154.2 357.8,143.4 364.1,132.9 370.5,122.9 376.9,113.5 383.2,105.0 389.6,97.4 396.0,90.8 402.4,85.3 408.8,80.8 415.1,77.3 421.5,74.8 427.9,72.9 434.2,71.7 440.6,70.9 447.0,70.5 453.4,70.2 459.8,70.1 466.1,70.0 472.5,70.0 478.9,70.0 485.2,70.0 491.6,70.0 498.0,70.0 504.4,70.0 510.8,70.0 517.1,70.0 523.5,70.0 529.9,70.0 536.2,70.0 542.6,70.0 549.0,70.0 555.4,70.0 561.8,70.0 568.1,70.0 574.5,70.0 580.9,70.0 587.2,70.0 593.6,70.0 600.0,70.0" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+<polyline points="90.0,329.5 96.4,329.4 102.8,329.3 109.1,329.3 115.5,329.2 121.9,329.1 128.2,329.0 134.6,328.8 141.0,328.7 147.4,328.5 153.8,328.4 160.1,328.2 166.5,327.9 172.9,327.7 179.2,327.4 185.6,327.1 192.0,326.7 198.4,326.3 204.8,325.9 211.1,325.4 217.5,324.8 223.9,324.2 230.2,323.5 236.6,322.8 243.0,321.9 249.4,320.9 255.8,319.8 262.1,318.6 268.5,317.2 274.9,315.7 281.2,314.0 287.6,312.2 294.0,310.1 300.4,307.8 306.8,305.2 313.1,302.3 319.5,299.1 325.9,295.6 332.2,291.8 338.6,287.5 345.0,282.8 351.4,277.7 357.8,272.1 364.1,266.0 370.5,259.3 376.9,252.1 383.2,244.4 389.6,236.1 396.0,227.2 402.4,217.9 408.8,208.0 415.1,197.8 421.5,187.2 427.9,176.3 434.2,165.3 440.6,154.3 447.0,143.5 453.4,133.0 459.8,123.0 466.1,113.7 472.5,105.1 478.9,97.5 485.2,90.9 491.6,85.4 498.0,80.9 504.4,77.4 510.8,74.8 517.1,72.9 523.5,71.7 529.9,70.9 536.2,70.5 542.6,70.2 549.0,70.1 555.4,70.0 561.8,70.0 568.1,70.0 574.5,70.0 580.9,70.0 587.2,70.0 593.6,70.0 600.0,70.0" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+<polyline points="90.0,329.9 96.4,329.9 102.8,329.9 109.1,329.9 115.5,329.9 121.9,329.9 128.2,329.9 134.6,329.9 141.0,329.9 147.4,329.9 153.8,329.8 160.1,329.8 166.5,329.8 172.9,329.8 179.2,329.7 185.6,329.7 192.0,329.7 198.4,329.6 204.8,329.6 211.1,329.5 217.5,329.5 223.9,329.4 230.2,329.3 236.6,329.3 243.0,329.2 249.4,329.1 255.8,329.0 262.1,328.8 268.5,328.7 274.9,328.5 281.2,328.4 287.6,328.2 294.0,327.9 300.4,327.7 306.8,327.4 313.1,327.1 319.5,326.7 325.9,326.3 332.2,325.9 338.6,325.4 345.0,324.9 351.4,324.2 357.8,323.5 364.1,322.8 370.5,321.9 376.9,320.9 383.2,319.8 389.6,318.6 396.0,317.3 402.4,315.7 408.8,314.1 415.1,312.2 421.5,310.1 427.9,307.8 434.2,305.2 440.6,302.3 447.0,299.2 453.4,295.7 459.8,291.8 466.1,287.5 472.5,282.9 478.9,277.7 485.2,272.1 491.6,266.0 498.0,259.4 504.4,252.2 510.8,244.4 517.1,236.2 523.5,227.3 529.9,218.0 536.2,208.1 542.6,197.9 549.0,187.3 555.4,176.4 561.8,165.4 568.1,154.4 574.5,143.6 580.9,133.1 587.2,123.1 593.6,113.7 600.0,105.2" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+<line x1="625" y1="150" x2="650" y2="150" stroke="#DC2626" stroke-width="3"/>
+<text x="658" y="154" text-anchor="start" font-size="12" fill="#DC2626" font-weight="700">p = 1%</text>
+<line x1="625" y1="174" x2="650" y2="174" stroke="#F59E0B" stroke-width="3"/>
+<text x="658" y="178" text-anchor="start" font-size="12" fill="#F59E0B" font-weight="700">p = 0.2%</text>
+<line x1="625" y1="198" x2="650" y2="198" stroke="#2563EB" stroke-width="3"/>
+<text x="658" y="202" text-anchor="start" font-size="12" fill="#2563EB" font-weight="700">p = 0.02%</text>
+<text x="625" y="130" text-anchor="start" font-size="12" fill="#334155" font-weight="700">1회 우회 확률</text>
+<text x="345.0" y="372" text-anchor="middle" font-size="12" fill="#334155">시도 횟수 N (로그 눈금)</text>
+<text x="40" y="200.0" font-size="12" fill="#334155" text-anchor="middle" transform="rotate(-90 40 200.0)">한 번 이상 성공할 확률</text>
+<rect x="342.0" y="70" width="6" height="260" fill="#7C3AED" opacity=".25"/>
+<text x="337.0" y="96.0" text-anchor="end" font-size="11" fill="#7C3AED" font-weight="700">하루 상한 100회</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">DeepSeek-R1-Zero와 R1의 학습 경로</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#64748B"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="60" width="130" height="50" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/><text x="85" y="82" font-weight="700">V3-Base</text><text x="85" y="100" fill="#64748B">사전학습 모델</text>
+<rect x="200" y="60" width="190" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="295" y="82" font-weight="700">GRPO (정답+형식 보상)</text><text x="295" y="100" fill="#64748B">SFT 없음</text>
+<rect x="440" y="60" width="150" height="50" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="515" y="82" font-weight="700">R1-Zero</text><text x="515" y="100" fill="#B91C1C">추론 강함 · 가독성 나쁨</text>
+<rect x="20" y="170" width="130" height="56" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="85" y="193" font-weight="700">① 콜드 스타트</text><text x="85" y="212" fill="#64748B">긴 CoT 소량 SFT</text>
+<rect x="175" y="170" width="130" height="56" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="240" y="193" font-weight="700">② 추론 RL</text><text x="240" y="212" fill="#64748B">+언어 일관성 보상</text>
+<rect x="330" y="170" width="130" height="56" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="395" y="193" font-weight="700">③ 거절 샘플링</text><text x="395" y="212" fill="#64748B">→ 다시 SFT</text>
+<rect x="485" y="170" width="130" height="56" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="550" y="193" font-weight="700">④ 전 영역 RL</text><text x="550" y="212" fill="#64748B">추론+일반 선호</text>
+<rect x="640" y="170" width="100" height="56" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="690" y="203" font-weight="700">R1</text>
+<rect x="485" y="250" width="255" height="36" rx="10" fill="#FFF" stroke="#64748B" stroke-width="2"/><text x="612" y="273">R1 생성 약 80만 예 → 소형 모델 SFT(증류)</text>
+</g>
+<g stroke="#64748B" stroke-width="2" marker-end="url(#a)">
+<line x1="150" y1="85" x2="196" y2="85"/><line x1="390" y1="85" x2="436" y2="85"/>
+<line x1="85" y1="110" x2="85" y2="166"/>
+<line x1="150" y1="198" x2="171" y2="198"/><line x1="305" y1="198" x2="326" y2="198"/><line x1="460" y1="198" x2="481" y2="198"/><line x1="615" y1="198" x2="636" y2="198"/>
+<line x1="690" y1="226" x2="690" y2="246"/>
+</g>
+</svg>

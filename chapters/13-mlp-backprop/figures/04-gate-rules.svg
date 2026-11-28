@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">네 가지 기본 관문의 기울기 규칙</text>
+<g font-size="13" text-anchor="middle">
+<g transform="translate(20,55)"><rect width="170" height="220" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/>
+<text x="85" y="28" font-size="16" font-weight="700" fill="#2563EB">덧셈 (+)</text>
+<text x="85" y="60">x=3, y=−1 → 2</text><text x="85" y="95" fill="#DC2626">위에서 g=5</text>
+<text x="85" y="130" fill="#DC2626">∂x = 5, ∂y = 5</text><text x="85" y="175" fill="#475569">기울기 분배기:</text><text x="85" y="195" fill="#475569">그대로 복사</text></g>
+<g transform="translate(205,55)"><rect width="170" height="220" rx="10" fill="#fff" stroke="#F59E0B" stroke-width="2"/>
+<text x="85" y="28" font-size="16" font-weight="700" fill="#B45309">곱셈 (×)</text>
+<text x="85" y="60">x=3, y=−1 → −3</text><text x="85" y="95" fill="#DC2626">위에서 g=5</text>
+<text x="85" y="130" fill="#DC2626">∂x = −5, ∂y = 15</text><text x="85" y="175" fill="#475569">기울기 교환기:</text><text x="85" y="195" fill="#475569">상대편 값을 곱함</text></g>
+<g transform="translate(390,55)"><rect width="170" height="220" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/>
+<text x="85" y="28" font-size="16" font-weight="700" fill="#047857">max / ReLU</text>
+<text x="85" y="60">max(3, −1) → 3</text><text x="85" y="95" fill="#DC2626">위에서 g=5</text>
+<text x="85" y="130" fill="#DC2626">∂x = 5, ∂y = 0</text><text x="85" y="175" fill="#475569">기울기 라우터:</text><text x="85" y="195" fill="#475569">이긴 쪽에만</text></g>
+<g transform="translate(575,55)"><rect width="165" height="220" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2"/>
+<text x="82" y="28" font-size="16" font-weight="700" fill="#7C3AED">갈래길 (복사)</text>
+<text x="82" y="60">x=3 를 두 곳에 사용</text><text x="82" y="95" fill="#DC2626">돌아온 g=5, g=2</text>
+<text x="82" y="130" fill="#DC2626">∂x = 5 + 2 = 7</text><text x="82" y="175" fill="#475569">기울기 합류점:</text><text x="82" y="195" fill="#475569">모두 더함 (+=)</text></g>
+</g></svg>

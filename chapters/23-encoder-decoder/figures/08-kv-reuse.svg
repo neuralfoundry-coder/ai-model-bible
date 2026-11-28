@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" font-family="Pretendard, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#475569"/></marker></defs><rect width="760" height="340" fill="#F8FAFC"/>
+<text x="380" y="34" text-anchor="middle" font-size="20" fill="#0F172A"><tspan font-weight="700">새 손님이 오면? KV 캐시를 다시 쓸 수 있는가</tspan></text>
+<text x="190" y="75" text-anchor="middle" font-size="16" fill="#0F172A"><tspan font-weight="700">디코더: 줄 서서 차례로 말하기</tspan></text>
+<text x="570" y="75" text-anchor="middle" font-size="16" fill="#0F172A"><tspan font-weight="700">인코더: 원탁 회의</tspan></text>
+<rect x="50" y="100" width="60" height="50" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="80" y="131" text-anchor="middle" font-size="16" fill="#0F172A">A</text>
+<rect x="120" y="100" width="60" height="50" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="150" y="131" text-anchor="middle" font-size="16" fill="#0F172A">B</text>
+<rect x="190" y="100" width="60" height="50" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="220" y="131" text-anchor="middle" font-size="16" fill="#0F172A">C</text>
+<rect x="260" y="100" width="60" height="50" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="290" y="131" text-anchor="middle" font-size="16" fill="#0F172A">D</text>
+<rect x="330" y="100" width="60" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="360" y="131" text-anchor="middle" font-size="16" fill="#0F172A">E</text>
+<text x="190" y="180" text-anchor="middle" font-size="14" fill="#047857">앞사람들은 뒤를 안 봤으니 할 말이 그대로</text>
+<text x="190" y="202" text-anchor="middle" font-size="14" fill="#047857">→ 저장해 둔 K·V 재사용</text>
+<circle cx="570" cy="130" r="45" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="570" y="125" text-anchor="middle" font-size="15" fill="#0F172A">A B C D</text>
+<text x="570" y="147" text-anchor="middle" font-size="15" fill="#2563EB">+ E</text>
+<text x="570" y="202" text-anchor="middle" font-size="14" fill="#B91C1C">모두가 서로를 보므로 E가 오면 전원 의견 수정</text>
+<text x="570" y="224" text-anchor="middle" font-size="14" fill="#B91C1C">→ 처음부터 다시 계산</text>
+<rect x="40" y="250" width="680" height="60" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<text x="380" y="276" text-anchor="middle" font-size="15" fill="#0F172A">실습 측정: 새 토큰 하나 추가 시 앞 5개 출력의 최대 변화</text>
+<text x="380" y="298" text-anchor="middle" font-size="15" fill="#0F172A">인과 0.000000 · 양방향 0.254189</text>
+</svg>

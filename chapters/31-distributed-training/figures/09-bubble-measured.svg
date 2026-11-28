@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380.0" y="32.0" font-size="19" font-weight="700" text-anchor="middle" fill="#0F172A">실측: 2단계 파이프라인의 버블 비율 (pipeline_demo.py, gloo/CPU)</text>
+<rect x="90.0" y="60.0" width="470.0" height="240.0" rx="0" fill="#fff" stroke="#64748B"/>
+<line x1="90.0" y1="300.0" x2="560.0" y2="300.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82.0" y="304.0" font-size="12" font-weight="400" text-anchor="end" fill="#0F172A">0.0</text>
+<line x1="90.0" y1="256.4" x2="560.0" y2="256.4" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82.0" y="260.4" font-size="12" font-weight="400" text-anchor="end" fill="#0F172A">0.1</text>
+<line x1="90.0" y1="212.7" x2="560.0" y2="212.7" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82.0" y="216.7" font-size="12" font-weight="400" text-anchor="end" fill="#0F172A">0.2</text>
+<line x1="90.0" y1="169.1" x2="560.0" y2="169.1" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82.0" y="173.1" font-size="12" font-weight="400" text-anchor="end" fill="#0F172A">0.3</text>
+<line x1="90.0" y1="125.5" x2="560.0" y2="125.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82.0" y="129.5" font-size="12" font-weight="400" text-anchor="end" fill="#0F172A">0.4</text>
+<line x1="90.0" y1="81.8" x2="560.0" y2="81.8" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82.0" y="85.8" font-size="12" font-weight="400" text-anchor="end" fill="#0F172A">0.5</text>
+<text x="130.0" y="320.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">m=1</text>
+<text x="227.5" y="320.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">m=2</text>
+<text x="325.0" y="320.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">m=4</text>
+<text x="422.5" y="320.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">m=8</text>
+<text x="520.0" y="320.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">m=16</text>
+<polyline points="130.0,81.8 227.5,154.5 325.0,212.7 422.5,251.5 520.0,274.3" fill="none" stroke="#2563EB" stroke-width="3" stroke-dasharray="7 4"/>
+<polyline points="130.0,81.8 227.5,156.0 325.0,204.0 422.5,230.2 520.0,252.0" fill="none" stroke="#F59E0B" stroke-width="3"/>
+<circle cx="130.0" cy="81.8" r="5" fill="#F59E0B" stroke="none" stroke-width="2"/>
+<text x="138.0" y="73.8" font-size="11" font-weight="400" text-anchor="start" fill="#F59E0B">0.50</text>
+<circle cx="227.5" cy="156.0" r="5" fill="#F59E0B" stroke="none" stroke-width="2"/>
+<text x="235.5" y="148.0" font-size="11" font-weight="400" text-anchor="start" fill="#F59E0B">0.33</text>
+<circle cx="325.0" cy="204.0" r="5" fill="#F59E0B" stroke="none" stroke-width="2"/>
+<text x="333.0" y="196.0" font-size="11" font-weight="400" text-anchor="start" fill="#F59E0B">0.22</text>
+<circle cx="422.5" cy="230.2" r="5" fill="#F59E0B" stroke="none" stroke-width="2"/>
+<text x="430.5" y="222.2" font-size="11" font-weight="400" text-anchor="start" fill="#F59E0B">0.16</text>
+<circle cx="520.0" cy="252.0" r="5" fill="#F59E0B" stroke="none" stroke-width="2"/>
+<text x="528.0" y="244.0" font-size="11" font-weight="400" text-anchor="start" fill="#F59E0B">0.11</text>
+<line x1="580.0" y1="100.0" x2="604.0" y2="100.0" stroke="#2563EB" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="610.0" y="105.0" font-size="13" font-weight="400" text-anchor="start" fill="#0F172A">이론 (p−1)/(m+p−1)</text>
+<line x1="580.0" y1="130.0" x2="604.0" y2="130.0" stroke="#F59E0B" stroke-width="3"/>
+<text x="610.0" y="135.0" font-size="13" font-weight="400" text-anchor="start" fill="#0F172A">측정 (랭크 평균)</text>
+<text x="580.0" y="180.0" font-size="11" font-weight="400" text-anchor="start" fill="#64748B">m이 커지면 마이크로배치마다</text>
+<text x="580.0" y="196.0" font-size="11" font-weight="400" text-anchor="start" fill="#64748B">send/recv 고정 비용이 붙어</text>
+<text x="580.0" y="212.0" font-size="11" font-weight="400" text-anchor="start" fill="#64748B">이론보다 버블이 커진다</text>
+<text x="30.0" y="180.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A" transform="rotate(-90 30 180)">버블 비율</text>
+<text x="325.0" y="344.0" font-size="14" font-weight="400" text-anchor="middle" fill="#0F172A">마이크로배치 수 m (단계 p = 2)</text>
+</svg>

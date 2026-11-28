@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Pretendard, sans-serif">
+<rect width="760" height="380" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">기만에 대한 세 겹 대응</text>
+<rect x="40" y="60" width="200" height="270" rx="10" fill="#fff" stroke="#64748B" stroke-width="2"/>
+<text x="140" y="90" text-anchor="middle" font-size="15" font-weight="700">행동 평가만</text>
+<text x="140" y="125" text-anchor="middle" font-size="13" fill="#334155">평가 중: 정상 행동</text>
+<text x="140" y="148" text-anchor="middle" font-size="13" fill="#334155">배포 중: ?</text>
+<rect x="65" y="175" width="150" height="56" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<text x="140" y="198" text-anchor="middle" font-size="12" fill="#B91C1C">평가와 배포를 구별하는</text>
+<text x="140" y="216" text-anchor="middle" font-size="12" fill="#B91C1C">모델은 걸러지지 않음</text>
+<text x="140" y="270" text-anchor="middle" font-size="12" fill="#64748B">점수 = 정직한 모델과 같음</text>
+<g font-size="13" text-anchor="middle">
+<rect x="290" y="60" width="430" height="80" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="505" y="90" font-weight="700" font-size="15" fill="#5B21B6">① 내부를 본다 — 해석가능성 (61장)</text>
+<text x="505" y="115" fill="#334155">탐침·SAE로 "평가 인식", "기만" 관련 표상을 직접 검사</text>
+<rect x="290" y="155" width="430" height="80" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="505" y="185" font-weight="700" font-size="15" fill="#5B21B6">② 추론을 본다 — 사고 사슬 모니터</text>
+<text x="505" y="210" fill="#334155">충실성은 따로 검증, 모니터를 학습 보상에 직접 쓰지 않기</text>
+<rect x="290" y="250" width="430" height="80" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="505" y="280" font-weight="700" font-size="15" fill="#5B21B6">③ 결과를 묶는다 — AI 통제 (73장)</text>
+<text x="505" y="305" fill="#334155">최소 권한·격리·신뢰된 감시 모델·사람 승인</text>
+</g>
+<path d="M240,195 L285,100 M240,195 L285,195 M240,195 L285,290" stroke="#475569" stroke-width="2" fill="none"/>
+<text x="380" y="362" text-anchor="middle" font-size="12" fill="#64748B">어느 한 겹도 완전하지 않으므로 겹쳐 쓴다(방어 심층).</text>
+</svg>

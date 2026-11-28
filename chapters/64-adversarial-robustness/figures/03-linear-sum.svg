@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif"><rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">작은 변화의 합: 차원이 커질수록 출력 변화가 커진다</text>
+<g font-size="13">
+<text x="40" y="70" font-weight="700" fill="#2563EB">입력 차원 d = 4</text>
+<g fill="#DBEAFE" stroke="#2563EB"><rect x="40" y="85" width="40" height="40" rx="6"/><rect x="85" y="85" width="40" height="40" rx="6"/><rect x="130" y="85" width="40" height="40" rx="6"/><rect x="175" y="85" width="40" height="40" rx="6"/></g>
+<text x="240" y="110">각 칸 ±0.04 × |w|=1  →  출력 변화 4 × 0.04 = 0.16</text>
+<text x="40" y="175" font-weight="700" fill="#DC2626">입력 차원 d = 784 (28×28)</text>
+<g fill="#FEE2E2" stroke="#DC2626">
+<rect x="40" y="190" width="9" height="9" rx="2"/>
+<rect x="51" y="190" width="9" height="9" rx="2"/>
+<rect x="62" y="190" width="9" height="9" rx="2"/>
+<rect x="73" y="190" width="9" height="9" rx="2"/>
+<rect x="84" y="190" width="9" height="9" rx="2"/>
+<rect x="95" y="190" width="9" height="9" rx="2"/>
+<rect x="106" y="190" width="9" height="9" rx="2"/>
+<rect x="117" y="190" width="9" height="9" rx="2"/>
+<rect x="128" y="190" width="9" height="9" rx="2"/>
+<rect x="139" y="190" width="9" height="9" rx="2"/>
+<rect x="150" y="190" width="9" height="9" rx="2"/>
+<rect x="161" y="190" width="9" height="9" rx="2"/>
+<rect x="172" y="190" width="9" height="9" rx="2"/>
+<rect x="183" y="190" width="9" height="9" rx="2"/>
+<rect x="194" y="190" width="9" height="9" rx="2"/>
+<rect x="205" y="190" width="9" height="9" rx="2"/>
+<rect x="216" y="190" width="9" height="9" rx="2"/>
+<rect x="227" y="190" width="9" height="9" rx="2"/>
+<rect x="238" y="190" width="9" height="9" rx="2"/>
+<rect x="249" y="190" width="9" height="9" rx="2"/>
+<rect x="260" y="190" width="9" height="9" rx="2"/>
+<rect x="271" y="190" width="9" height="9" rx="2"/>
+<rect x="282" y="190" width="9" height="9" rx="2"/>
+<rect x="293" y="190" width="9" height="9" rx="2"/>
+<rect x="304" y="190" width="9" height="9" rx="2"/>
+<rect x="315" y="190" width="9" height="9" rx="2"/>
+<rect x="326" y="190" width="9" height="9" rx="2"/>
+<rect x="337" y="190" width="9" height="9" rx="2"/>
+<rect x="40" y="201" width="9" height="9" rx="2"/>
+<rect x="51" y="201" width="9" height="9" rx="2"/>
+<rect x="62" y="201" width="9" height="9" rx="2"/>
+<rect x="73" y="201" width="9" height="9" rx="2"/>
+<rect x="84" y="201" width="9" height="9" rx="2"/>
+<rect x="95" y="201" width="9" height="9" rx="2"/>
+<rect x="106" y="201" width="9" height="9" rx="2"/>
+<rect x="117" y="201" width="9" height="9" rx="2"/>
+<rect x="128" y="201" width="9" height="9" rx="2"/>
+<rect x="139" y="201" width="9" height="9" rx="2"/>
+<rect x="150" y="201" width="9" height="9" rx="2"/>
+<rect x="161" y="201" width="9" height="9" rx="2"/>
+<rect x="172" y="201" width="9" height="9" rx="2"/>
+<rect x="183" y="201" width="9" height="9" rx="2"/>
+<rect x="194" y="201" width="9" height="9" rx="2"/>
+<rect x="205" y="201" width="9" height="9" rx="2"/>
+<rect x="216" y="201" width="9" height="9" rx="2"/>
+<rect x="227" y="201" width="9" height="9" rx="2"/>
+<rect x="238" y="201" width="9" height="9" rx="2"/>
+<rect x="249" y="201" width="9" height="9" rx="2"/>
+<rect x="260" y="201" width="9" height="9" rx="2"/>
+<rect x="271" y="201" width="9" height="9" rx="2"/>
+<rect x="282" y="201" width="9" height="9" rx="2"/>
+<rect x="293" y="201" width="9" height="9" rx="2"/>
+<rect x="304" y="201" width="9" height="9" rx="2"/>
+<rect x="315" y="201" width="9" height="9" rx="2"/>
+<rect x="326" y="201" width="9" height="9" rx="2"/>
+<rect x="337" y="201" width="9" height="9" rx="2"/>
+<rect x="40" y="212" width="9" height="9" rx="2"/>
+<rect x="51" y="212" width="9" height="9" rx="2"/>
+<rect x="62" y="212" width="9" height="9" rx="2"/>
+<rect x="73" y="212" width="9" height="9" rx="2"/>
+<rect x="84" y="212" width="9" height="9" rx="2"/>
+<rect x="95" y="212" width="9" height="9" rx="2"/>
+<rect x="106" y="212" width="9" height="9" rx="2"/>
+<rect x="117" y="212" width="9" height="9" rx="2"/>
+<rect x="128" y="212" width="9" height="9" rx="2"/>
+<rect x="139" y="212" width="9" height="9" rx="2"/>
+<rect x="150" y="212" width="9" height="9" rx="2"/>
+<rect x="161" y="212" width="9" height="9" rx="2"/>
+<rect x="172" y="212" width="9" height="9" rx="2"/>
+<rect x="183" y="212" width="9" height="9" rx="2"/>
+<rect x="194" y="212" width="9" height="9" rx="2"/>
+<rect x="205" y="212" width="9" height="9" rx="2"/>
+<rect x="216" y="212" width="9" height="9" rx="2"/>
+<rect x="227" y="212" width="9" height="9" rx="2"/>
+<rect x="238" y="212" width="9" height="9" rx="2"/>
+<rect x="249" y="212" width="9" height="9" rx="2"/>
+<rect x="260" y="212" width="9" height="9" rx="2"/>
+<rect x="271" y="212" width="9" height="9" rx="2"/>
+<rect x="282" y="212" width="9" height="9" rx="2"/>
+<rect x="293" y="212" width="9" height="9" rx="2"/>
+<rect x="304" y="212" width="9" height="9" rx="2"/>
+<rect x="315" y="212" width="9" height="9" rx="2"/>
+<rect x="326" y="212" width="9" height="9" rx="2"/>
+<rect x="337" y="212" width="9" height="9" rx="2"/>
+<rect x="40" y="223" width="9" height="9" rx="2"/>
+<rect x="51" y="223" width="9" height="9" rx="2"/>
+<rect x="62" y="223" width="9" height="9" rx="2"/>
+<rect x="73" y="223" width="9" height="9" rx="2"/>
+<rect x="84" y="223" width="9" height="9" rx="2"/>
+<rect x="95" y="223" width="9" height="9" rx="2"/>
+<rect x="106" y="223" width="9" height="9" rx="2"/>
+<rect x="117" y="223" width="9" height="9" rx="2"/>
+<rect x="128" y="223" width="9" height="9" rx="2"/>
+<rect x="139" y="223" width="9" height="9" rx="2"/>
+<rect x="150" y="223" width="9" height="9" rx="2"/>
+<rect x="161" y="223" width="9" height="9" rx="2"/>
+<rect x="172" y="223" width="9" height="9" rx="2"/>
+<rect x="183" y="223" width="9" height="9" rx="2"/>
+<rect x="194" y="223" width="9" height="9" rx="2"/>
+<rect x="205" y="223" width="9" height="9" rx="2"/>
+<rect x="216" y="223" width="9" height="9" rx="2"/>
+<rect x="227" y="223" width="9" height="9" rx="2"/>
+<rect x="238" y="223" width="9" height="9" rx="2"/>
+<rect x="249" y="223" width="9" height="9" rx="2"/>
+<rect x="260" y="223" width="9" height="9" rx="2"/>
+<rect x="271" y="223" width="9" height="9" rx="2"/>
+<rect x="282" y="223" width="9" height="9" rx="2"/>
+<rect x="293" y="223" width="9" height="9" rx="2"/>
+<rect x="304" y="223" width="9" height="9" rx="2"/>
+<rect x="315" y="223" width="9" height="9" rx="2"/>
+<rect x="326" y="223" width="9" height="9" rx="2"/>
+<rect x="337" y="223" width="9" height="9" rx="2"/>
+</g>
+<text x="40" y="250" font-size="12" fill="#64748B">… (총 784칸)</text>
+<text x="370" y="215">같은 ±0.04 → 출력 변화 784 × 0.04 ≈ 31.4</text>
+<text x="370" y="238" fill="#64748B" font-size="12">무작위 부호면 서로 상쇄되어 약 √784 × 0.04 ≈ 1.1</text>
+</g>
+<rect x="40" y="275" width="680" height="64" rx="10" fill="#fff" stroke="#CBD5E1"/>
+<text x="380" y="300" text-anchor="middle" font-size="14">적대적 섭동: 부호를 w에 맞춰 정렬 → 변화가 d에 비례 (ε‖w‖₁)</text>
+<text x="380" y="324" text-anchor="middle" font-size="14" fill="#64748B">무작위 잡음: 부호가 제멋대로 → 변화가 √d에 비례. 같은 크기라도 효과가 √d 배 차이</text>
+</svg>

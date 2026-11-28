@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif"><rect width="760" height="320" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">출처 표시의 두 겹: 서명된 메타데이터 + 보이지 않는 워터마크</text>
+<rect x="30" y="70" width="150" height="70" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="105" y="98" text-anchor="middle" font-size="15" font-weight="700">생성</text><text x="105" y="122" text-anchor="middle" font-size="12">AI 도구가 이미지 생성</text>
+<rect x="215" y="70" width="150" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="290" y="98" text-anchor="middle" font-size="15" font-weight="700">서명</text><text x="290" y="122" text-anchor="middle" font-size="12">C2PA 매니페스트 첨부</text>
+<rect x="400" y="70" width="150" height="70" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="475" y="98" text-anchor="middle" font-size="15" font-weight="700">편집</text><text x="475" y="122" text-anchor="middle" font-size="12">편집 이력 추가 서명</text>
+<rect x="585" y="70" width="150" height="70" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="660" y="98" text-anchor="middle" font-size="15" font-weight="700">검증</text><text x="660" y="122" text-anchor="middle" font-size="12">뷰어가 서명 확인</text>
+<line x1="180" y1="105" x2="211" y2="105" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="365" y1="105" x2="396" y2="105" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<line x1="550" y1="105" x2="581" y2="105" stroke="#334155" stroke-width="2" marker-end="url(#a)"/>
+<rect x="30" y="180" width="700" height="50" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="380" y="210" text-anchor="middle" font-size="13">약점: 스크린샷·재인코딩·메타데이터 삭제로 매니페스트가 사라진다</text>
+<rect x="30" y="245" width="700" height="50" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2"/><text x="380" y="275" text-anchor="middle" font-size="13">보완: 픽셀에 심은 워터마크로 "AI 생성"을 탐지하고, 원본 매니페스트를 다시 조회</text></svg>

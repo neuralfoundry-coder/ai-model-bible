@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380.0" y="32.0" font-size="19" font-weight="700" text-anchor="middle" fill="#0F172A">어휘 크기별 입력 임베딩 + 출력층 파라미터 (2 × V × d, 가중치 공유 안 함)</text>
+<rect x="90.0" y="70.0" width="560.0" height="230.0" rx="0" fill="#fff" stroke="#64748B"/>
+<line x1="90.0" y1="300.0" x2="650.0" y2="300.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82.0" y="304.0" font-size="12" font-weight="400" text-anchor="end" fill="#0F172A">0.0</text>
+<line x1="90.0" y1="247.7" x2="650.0" y2="247.7" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82.0" y="251.7" font-size="12" font-weight="400" text-anchor="end" fill="#0F172A">0.5</text>
+<line x1="90.0" y1="195.5" x2="650.0" y2="195.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82.0" y="199.5" font-size="12" font-weight="400" text-anchor="end" fill="#0F172A">1.0</text>
+<line x1="90.0" y1="143.2" x2="650.0" y2="143.2" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82.0" y="147.2" font-size="12" font-weight="400" text-anchor="end" fill="#0F172A">1.5</text>
+<line x1="90.0" y1="90.9" x2="650.0" y2="90.9" stroke="#E2E8F0" stroke-width="1"/>
+<text x="82.0" y="94.9" font-size="12" font-weight="400" text-anchor="end" fill="#0F172A">2.0</text>
+<rect x="130.0" y="286.3" width="40.0" height="13.7" rx="3" fill="#2563EB" stroke="none"/>
+<text x="150.0" y="280.3" font-size="11" font-weight="400" text-anchor="middle" fill="#0F172A">0.13</text>
+<rect x="176.0" y="272.6" width="40.0" height="27.4" rx="3" fill="#F59E0B" stroke="none"/>
+<text x="196.0" y="266.6" font-size="11" font-weight="400" text-anchor="middle" fill="#0F172A">0.26</text>
+<text x="173.0" y="320.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">V = 32K</text>
+<rect x="265.0" y="272.6" width="40.0" height="27.4" rx="3" fill="#2563EB" stroke="none"/>
+<text x="285.0" y="266.6" font-size="11" font-weight="400" text-anchor="middle" fill="#0F172A">0.26</text>
+<rect x="311.0" y="245.2" width="40.0" height="54.8" rx="3" fill="#F59E0B" stroke="none"/>
+<text x="331.0" y="239.2" font-size="11" font-weight="400" text-anchor="middle" fill="#0F172A">0.52</text>
+<text x="308.0" y="320.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">V = 64K</text>
+<rect x="400.0" y="245.2" width="40.0" height="54.8" rx="3" fill="#2563EB" stroke="none"/>
+<text x="420.0" y="239.2" font-size="11" font-weight="400" text-anchor="middle" fill="#0F172A">0.52</text>
+<rect x="446.0" y="190.4" width="40.0" height="109.6" rx="3" fill="#F59E0B" stroke="none"/>
+<text x="466.0" y="184.4" font-size="11" font-weight="400" text-anchor="middle" fill="#0F172A">1.05</text>
+<text x="443.0" y="320.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">V = 128K</text>
+<rect x="535.0" y="190.4" width="40.0" height="109.6" rx="3" fill="#2563EB" stroke="none"/>
+<text x="555.0" y="184.4" font-size="11" font-weight="400" text-anchor="middle" fill="#0F172A">1.05</text>
+<rect x="581.0" y="80.8" width="40.0" height="219.2" rx="3" fill="#F59E0B" stroke="none"/>
+<text x="601.0" y="74.8" font-size="11" font-weight="400" text-anchor="middle" fill="#0F172A">2.10</text>
+<text x="578.0" y="320.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A">V = 256K</text>
+<rect x="470.0" y="90.0" width="16.0" height="16.0" rx="3" fill="#2563EB" stroke="none"/>
+<text x="492.0" y="103.0" font-size="13" font-weight="400" text-anchor="start" fill="#0F172A">d = 2048</text>
+<rect x="470.0" y="116.0" width="16.0" height="16.0" rx="3" fill="#F59E0B" stroke="none"/>
+<text x="492.0" y="129.0" font-size="13" font-weight="400" text-anchor="start" fill="#0F172A">d = 4096</text>
+<text x="30.0" y="185.0" font-size="13" font-weight="400" text-anchor="middle" fill="#0F172A" transform="rotate(-90 30 185)">파라미터 (십억)</text>
+<text x="380.0" y="342.0" font-size="13" font-weight="400" text-anchor="middle" fill="#64748B">d=2048 · V=128K 이면 0.52B: 1B 모델에서는 약 절반이 어휘 관련 파라미터다</text>
+</svg>

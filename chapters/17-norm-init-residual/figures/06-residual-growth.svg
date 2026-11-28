@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 360" font-family="Pretendard, sans-serif">
+<rect width="760" height="360" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">Pre-Norm 잔차 스트림의 크기는 깊이에 따라 자란다 (실습 D, 실측)</text>
+<g font-size="13" text-anchor="middle" fill="#334155">
+<line x1="90" x2="676" y1="300" y2="300" stroke="#E2E8F0"/><text x="70" y="304" text-anchor="end">0.8</text>
+<line x1="90" x2="676" y1="260" y2="260" stroke="#E2E8F0"/><text x="70" y="264" text-anchor="end">1.0</text>
+<line x1="90" x2="676" y1="220" y2="220" stroke="#E2E8F0"/><text x="70" y="224" text-anchor="end">1.2</text>
+<line x1="90" x2="676" y1="180" y2="180" stroke="#E2E8F0"/><text x="70" y="184" text-anchor="end">1.4</text>
+<line x1="90" x2="676" y1="140" y2="140" stroke="#E2E8F0"/><text x="70" y="144" text-anchor="end">1.6</text>
+<line x1="90" x2="676" y1="100" y2="100" stroke="#E2E8F0"/><text x="70" y="104" text-anchor="end">1.8</text>
+<text x="90" y="322">0</text>
+<text x="234" y="322">12</text>
+<text x="378" y="322">24</text>
+<text x="666" y="322">48</text>
+<text x="383" y="346">블록 수</text><text x="30" y="180" transform="rotate(-90,30,180)">잔차 스트림 RMS</text>
+<polyline points="90,260 234,216 378,180 666,120" fill="none" stroke="#DC2626" stroke-width="2.5"/>
+<circle cx="90" cy="260" r="4.5" fill="#DC2626"/><text x="90" y="250" fill="#DC2626">1.00</text>
+<circle cx="234" cy="216" r="4.5" fill="#DC2626"/><text x="234" y="206" fill="#DC2626">1.22</text>
+<circle cx="378" cy="180" r="4.5" fill="#DC2626"/><text x="378" y="170" fill="#DC2626">1.40</text>
+<circle cx="666" cy="120" r="4.5" fill="#DC2626"/><text x="666" y="110" fill="#DC2626">1.70</text>
+<polyline points="90,260 234,258 378,258 666,256" fill="none" stroke="#2563EB" stroke-width="2.5"/>
+<circle cx="90" cy="260" r="4.5" fill="#2563EB"/>
+<circle cx="234" cy="258" r="4.5" fill="#2563EB"/><text x="234" y="248" fill="#2563EB">1.01</text>
+<circle cx="378" cy="258" r="4.5" fill="#2563EB"/><text x="378" y="248" fill="#2563EB">1.01</text>
+<circle cx="666" cy="256" r="4.5" fill="#2563EB"/><text x="666" y="246" fill="#2563EB">1.02</text>
+<text x="600" y="130" fill="#DC2626" font-weight="700">기본 초기화</text><text x="600" y="270" fill="#2563EB" font-weight="700">출력 투영 ×1/√(2L)</text>
+</g></svg>

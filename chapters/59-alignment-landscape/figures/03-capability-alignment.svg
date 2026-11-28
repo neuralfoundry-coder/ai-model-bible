@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" font-family="Pretendard, sans-serif">
+<rect width="760" height="400" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">능력과 정렬은 서로 다른 축</text>
+<g stroke="#334155" stroke-width="2"><line x1="110" y1="350" x2="700" y2="350"/><line x1="110" y1="350" x2="110" y2="60"/></g>
+<line x1="405" y1="60" x2="405" y2="350" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="110" y1="205" x2="700" y2="205" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="405" y="380" text-anchor="middle" font-size="14" fill="#475569">능력 (무엇을 할 수 있나) →</text>
+<text x="70" y="205" text-anchor="middle" font-size="14" fill="#475569" transform="rotate(-90 70 205)">정렬 (의도대로 하나) →</text>
+<rect x="125" y="75" width="265" height="115" rx="10" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
+<text x="257" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#047857">무해하지만 쓸모 적음</text>
+<text x="257" y="135" text-anchor="middle" font-size="13" fill="#334155">예: 계산기, 규칙 기반 챗봇</text>
+<text x="257" y="157" text-anchor="middle" font-size="13" fill="#334155">위험 낮음</text>
+<rect x="420" y="75" width="265" height="115" rx="10" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+<text x="552" y="110" text-anchor="middle" font-size="15" font-weight="700" fill="#1D4ED8">목표 지점</text>
+<text x="552" y="135" text-anchor="middle" font-size="13" fill="#334155">유능하고 의도대로 행동</text>
+<text x="552" y="157" text-anchor="middle" font-size="13" fill="#334155">평가·감사로 확인 필요</text>
+<rect x="125" y="220" width="265" height="115" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+<text x="257" y="255" text-anchor="middle" font-size="15" font-weight="700" fill="#334155">무능하고 어긋남</text>
+<text x="257" y="280" text-anchor="middle" font-size="13" fill="#334155">버그가 눈에 잘 띔</text>
+<text x="257" y="302" text-anchor="middle" font-size="13" fill="#334155">위험 중간 이하</text>
+<rect x="420" y="220" width="265" height="115" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+<text x="552" y="255" text-anchor="middle" font-size="15" font-weight="700" fill="#B91C1C">유능하지만 어긋남</text>
+<text x="552" y="280" text-anchor="middle" font-size="13" fill="#334155">목표 오일반화·보상 해킹·기만</text>
+<text x="552" y="302" text-anchor="middle" font-size="13" fill="#334155">위험 가장 큼, 발견 어려움</text>
+<path d="M398,340 Q 400,205 412,78" fill="none" stroke="#7C3AED" stroke-width="3" stroke-dasharray="8 5"/>
+<polygon points="412,70 405,84 418,84" fill="#7C3AED"/>
+<text x="420" y="211" font-size="12" fill="#5B21B6">개발 경로: 능력과 정렬을 함께 올린다</text>
+</svg>

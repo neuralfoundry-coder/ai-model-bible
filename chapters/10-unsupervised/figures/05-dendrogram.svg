@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700">계층적 군집: 가까운 것부터 합쳐 나무(덴드로그램)를 만든다</text>
+<g stroke="#334155" stroke-width="2" fill="none">
+<path d="M100,270 V230 H180 V270"/><path d="M280,270 V210 H360 V270"/><path d="M140,230 V160 H320 V210"/>
+<path d="M480,270 V240 H560 V270"/><path d="M520,240 V190 H640 V270"/>
+<path d="M230,160 V80 H580 V190"/>
+</g>
+<line x1="60" y1="120" x2="700" y2="120" stroke="#DC2626" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="705" y="114" font-size="13" fill="#DC2626" text-anchor="end">여기서 자르면 2개 군집</text>
+<line x1="60" y1="200" x2="700" y2="200" stroke="#7C3AED" stroke-width="2" stroke-dasharray="8 5"/>
+<text x="420" y="194" font-size="13" fill="#7C3AED" text-anchor="middle">여기서 자르면 4개 군집</text>
+<g font-size="15" text-anchor="middle" fill="#0F172A">
+<text x="100" y="292">A</text><text x="180" y="292">B</text><text x="280" y="292">C</text><text x="360" y="292">D</text><text x="480" y="292">E</text><text x="560" y="292">F</text><text x="640" y="292">G</text>
+</g>
+<text x="40" y="80" font-size="13" fill="#64748B">병합 거리 ↑</text>
+<text x="380" y="318" text-anchor="middle" font-size="13" fill="#64748B">세로 높이 = 두 무리를 합칠 때의 거리. 자르는 높이를 바꾸면 k를 다시 학습하지 않고 바꿀 수 있다.</text>
+</svg>

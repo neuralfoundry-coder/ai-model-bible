@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A">헌법 기반 AI의 실제 데이터 규모 (Bai et al. 2022b)</text>
+<text x="16" y="86" font-size="13" font-weight="700" fill="#334155">SL-CAI — 비판·수정 데이터로 SFT</text>
+<rect x="16.0" y="96" width="171.5" height="72" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+<text x="101.8" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">레드팀 프롬프트</text>
+<text x="101.8" y="137" text-anchor="middle" font-size="10.5" fill="#334155">사람 42,496 + 모델 생성</text>
+<text x="101.8" y="151" text-anchor="middle" font-size="10.5" fill="#334155">140,335 = 182,831</text>
+<line x1="188.5" y1="132" x2="200.5" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="96" width="171.5" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="287.2" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">비판→수정 ×4</text>
+<text x="287.2" y="137" text-anchor="middle" font-size="10.5" fill="#334155">도움 RLHF 모델이</text>
+<text x="287.2" y="151" text-anchor="middle" font-size="10.5" fill="#334155">원칙 무작위 선택</text>
+<line x1="374.0" y1="132" x2="386.0" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="96" width="171.5" height="72" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+<text x="472.8" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">도움 프롬프트</text>
+<text x="472.8" y="137" text-anchor="middle" font-size="10.5" fill="#334155">사람 작성 135,296</text>
+<text x="472.8" y="151" text-anchor="middle" font-size="10.5" fill="#334155">프롬프트당 2개 샘플</text>
+<line x1="559.5" y1="132" x2="571.5" y2="132" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="96" width="171.5" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="658.2" y="118" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">SFT 1에폭</text>
+<text x="658.2" y="137" text-anchor="middle" font-size="10.5" fill="#334155">LR = 사전학습의 0.5배</text>
+<text x="658.2" y="151" text-anchor="middle" font-size="10.5" fill="#334155">배치 1,024</text>
+<text x="16" y="196" font-size="13" font-weight="700" fill="#334155">RL-CAI — AI 피드백으로 선호 모델</text>
+<rect x="16.0" y="206" width="171.5" height="72" rx="10" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+<text x="101.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">답 쌍 생성</text>
+<text x="101.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">SL-CAI 모델</text>
+<text x="101.8" y="261" text-anchor="middle" font-size="10.5" fill="#334155">(RL 초기값과 동일)</text>
+<line x1="188.5" y1="242" x2="200.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="201.5" y="206" width="171.5" height="72" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/>
+<text x="287.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">AI 비교 라벨</text>
+<text x="287.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">16개 원칙 중 무작위</text>
+<text x="287.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">다지선다 (A)/(B)</text>
+<line x1="374.0" y1="242" x2="386.0" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="387.0" y="206" width="171.5" height="72" rx="10" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+<text x="472.8" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">CoT 라벨 보정</text>
+<text x="472.8" y="247" text-anchor="middle" font-size="10.5" fill="#334155">확률 0.4~0.6으로</text>
+<text x="472.8" y="261" text-anchor="middle" font-size="10.5" fill="#334155">클램프</text>
+<line x1="559.5" y1="242" x2="571.5" y2="242" stroke="#475569" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="572.5" y="206" width="171.5" height="72" rx="10" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/>
+<text x="658.2" y="228" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">PM + RL</text>
+<text x="658.2" y="247" text-anchor="middle" font-size="10.5" fill="#334155">도움=사람 라벨</text>
+<text x="658.2" y="261" text-anchor="middle" font-size="10.5" fill="#334155">무해=AI 라벨</text>
+<text x="380" y="316" text-anchor="middle" font-size="11" fill="#64748B">수치 출처: Constitutional AI 논문 3.2절·4.1–4.2절</text>
+</svg>

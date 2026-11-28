@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif">
+<rect width="760" height="320" fill="#F8FAFC"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">재매개화 요령: 무작위성을 계산 그래프 밖으로 빼낸다</text>
+<g font-size="14" text-anchor="middle">
+<text x="190" y="62" font-weight="700" fill="#B91C1C">전: z ~ N(μ, σ²) — 뽑기에서 기울기가 끊김</text>
+<text x="570" y="62" font-weight="700" fill="#047857">후: z = μ + σ·ε — 기울기가 μ, σ로 흐름</text>
+<rect x="30" y="90" width="90" height="44" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="75" y="117">인코더</text>
+<rect x="150" y="90" width="90" height="44" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="195" y="117">μ, σ</text>
+<rect x="150" y="170" width="90" height="44" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="195" y="197">z 무작위 뽑기</text>
+<rect x="270" y="170" width="90" height="44" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/><text x="315" y="197">디코더</text>
+<rect x="410" y="90" width="90" height="44" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="455" y="117">인코더</text>
+<rect x="530" y="90" width="90" height="44" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/><text x="575" y="117">μ, σ</text>
+<rect x="640" y="90" width="90" height="44" rx="10" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/><text x="685" y="117">ε~N(0,I)</text>
+<rect x="530" y="170" width="90" height="44" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2"/><text x="575" y="197">μ+σ·ε</text>
+<rect x="530" y="245" width="90" height="44" rx="10" fill="#fff" stroke="#10B981" stroke-width="2"/><text x="575" y="272">디코더</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#a)">
+<line x1="120" y1="112" x2="148" y2="112"/><line x1="195" y1="134" x2="195" y2="168"/><line x1="240" y1="192" x2="268" y2="192"/>
+<line x1="500" y1="112" x2="528" y2="112"/><line x1="575" y1="134" x2="575" y2="168"/><line x1="685" y1="134" x2="610" y2="170"/><line x1="575" y1="214" x2="575" y2="243"/>
+</g>
+<g font-size="12.5" fill="#334155">
+<text x="40" y="250">✗ 역전파가 뽑기 상자를 통과하지 못한다</text>
+<text x="40" y="272">  (같은 μ, σ에서도 z가 매번 다름)</text>
+<text x="640" y="190">∂z/∂μ = 1</text><text x="640" y="210">∂z/∂σ = ε</text>
+</g></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">손실 마스크 계산 따라가기 (풀이 예제 36-1)</text>
+<g font-size="13" text-anchor="middle">
+<g fill="#E2E8F0" stroke="#64748B" stroke-width="2">
+<rect x="30" y="60" width="90" height="44" rx="10"/><rect x="128" y="60" width="90" height="44" rx="10"/><rect x="226" y="60" width="90" height="44" rx="10"/></g>
+<text x="75" y="87">수도는</text><text x="173" y="87">어디?</text><text x="271" y="87">&lt;답&gt;</text>
+<g fill="#D1FAE5" stroke="#10B981" stroke-width="2">
+<rect x="324" y="60" width="90" height="44" rx="10"/><rect x="422" y="60" width="90" height="44" rx="10"/><rect x="520" y="60" width="90" height="44" rx="10"/><rect x="618" y="60" width="110" height="44" rx="10"/></g>
+<text x="369" y="87">서울</text><text x="467" y="87">입니다</text><text x="565" y="87">.</text><text x="673" y="87">&lt;끝&gt;</text>
+<text x="75" y="130" fill="#64748B">−100</text><text x="173" y="130" fill="#64748B">−100</text><text x="271" y="130" fill="#64748B">−100</text>
+<text x="369" y="130">p=0.50</text><text x="467" y="130">p=0.80</text><text x="565" y="130">p=0.90</text><text x="673" y="130">p=0.40</text>
+<text x="369" y="155">0.693</text><text x="467" y="155">0.223</text><text x="565" y="155">0.105</text><text x="673" y="155">0.916</text>
+<text x="160" y="155" fill="#64748B">−log p : 계산 안 함</text>
+<rect x="150" y="185" width="460" height="90" rx="10" fill="#fff" stroke="#2563EB" stroke-width="2"/>
+<text x="380" y="212" font-weight="700">응답 손실 = (0.693 + 0.223 + 0.105 + 0.916) / 4 = 0.484</text>
+<text x="380" y="238">&lt;끝&gt; 토큰이 가장 큰 몫(47%) — 멈추는 법이 아직 서툴다</text>
+<text x="380" y="262" fill="#64748B">프롬프트 3토큰은 맥락으로만 쓰이고 평균의 분모에도 들어가지 않는다</text>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">DoRA: 가중치를 '길이'와 '방향'으로 나눠 배운다</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#10B981"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<circle cx="190" cy="185" r="5" fill="#0F172A"/>
+<path d="M190,185 L330,95" stroke="#2563EB" stroke-width="3" marker-end="url(#a)"/>
+<text x="300" y="80" fill="#2563EB">원래 열 벡터 W₀</text>
+<path d="M190,185 L340,140" stroke="#10B981" stroke-width="3" marker-end="url(#b)"/>
+<text x="300" y="205" fill="#10B981">새 방향 (W₀+BA)/‖·‖</text>
+<path d="M250,147 A70,70 0 0 1 258,165" fill="none" stroke="#F59E0B" stroke-width="2"/>
+<text x="200" y="250">방향 변화는 LoRA, 길이는 m이 담당</text>
+<rect x="450" y="70" width="280" height="170" rx="10" fill="#fff" stroke="#7C3AED" stroke-width="2"/>
+<text x="590" y="100" font-weight="700">W′ = m · (W₀ + BA) / ‖W₀ + BA‖</text>
+<text x="590" y="135">m : 열마다 학습하는 크기(길이)</text>
+<text x="590" y="160">BA : 저랭크 방향 보정</text>
+<text x="590" y="185">추가 파라미터: 열 개수만큼의 m</text>
+<text x="590" y="215" fill="#64748B">병합 가능 → 추론 비용 동일</text>
+</g>
+</svg>
