@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="Pretendard, sans-serif">
+<rect width="760" height="320" fill="#F8FAFC"/>
+<text x="380" y="32" text-anchor="middle" font-size="19" font-weight="700">LoRA: 거대한 W는 얼리고, 작은 A·B만 학습한다</text>
+<g font-size="15" text-anchor="middle">
+<rect x="40" y="70" width="200" height="200" rx="6" fill="#CBD5E1" stroke="#64748B" stroke-width="2"/>
+<text x="140" y="165" font-size="26" font-weight="700" fill="#334155">W</text><text x="140" y="192">d × d (얼림 ❄)</text><text x="140" y="290" fill="#475569">예: 4096×4096 = 1,677만</text>
+<text x="275" y="178" font-size="30">+</text>
+<rect x="320" y="70" width="24" height="200" rx="4" fill="#BFDBFE" stroke="#2563EB" stroke-width="2"/><text x="332" y="290">B (d×r)</text>
+<text x="370" y="178" font-size="24">×</text>
+<rect x="395" y="150" width="200" height="24" rx="4" fill="#FDE68A" stroke="#F59E0B" stroke-width="2"/><text x="495" y="196">A (r×d)</text>
+<text x="495" y="290" fill="#1D4ED8" font-weight="700">r=16 → 13만 (0.8%)</text>
+<rect x="620" y="110" width="120" height="110" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="680" y="150">h = Wx</text><text x="680" y="172">+ (α/r)·BAx</text><text x="680" y="200" font-size="13" fill="#5B21B6">🔥 학습</text>
+</g>
+</svg>

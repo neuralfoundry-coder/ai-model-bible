@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">인과 마스크: 시험 중 뒷장을 미리 보지 않기</text>
+<g font-size="14" text-anchor="middle">
+<text x="300" y="68">나는</text><text x="360" y="68">학교에</text><text x="420" y="68">간다</text><text x="480" y="68">.</text>
+<text x="240" y="104">나는</text><text x="240" y="164">학교에</text><text x="240" y="224">간다</text><text x="240" y="284">.</text>
+</g>
+<g stroke="#fff" stroke-width="3">
+<rect x="270" y="78" width="60" height="60" fill="#2563EB"/><rect x="330" y="78" width="60" height="60" fill="#CBD5E1"/><rect x="390" y="78" width="60" height="60" fill="#CBD5E1"/><rect x="450" y="78" width="60" height="60" fill="#CBD5E1"/>
+<rect x="270" y="138" width="60" height="60" fill="#60A5FA"/><rect x="330" y="138" width="60" height="60" fill="#2563EB"/><rect x="390" y="138" width="60" height="60" fill="#CBD5E1"/><rect x="450" y="138" width="60" height="60" fill="#CBD5E1"/>
+<rect x="270" y="198" width="60" height="60" fill="#93C5FD"/><rect x="330" y="198" width="60" height="60" fill="#60A5FA"/><rect x="390" y="198" width="60" height="60" fill="#2563EB"/><rect x="450" y="198" width="60" height="60" fill="#CBD5E1"/>
+</g>
+<text x="560" y="130" font-size="14" fill="#334155">파랑: 볼 수 있음</text><text x="560" y="155" font-size="14" fill="#64748B">회색: −∞ (가림)</text>
+<text x="560" y="200" font-size="13" fill="#475569">행 = 지금 단어(Query)</text><text x="560" y="222" font-size="13" fill="#475569">열 = 참고할 단어(Key)</text>
+</svg>

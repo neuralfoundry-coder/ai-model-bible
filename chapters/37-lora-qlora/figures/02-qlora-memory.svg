@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">7B 모델 미세조정에 필요한 GPU 메모리 (대략치)</text>
+<g font-size="15">
+<text x="20" y="85">전체 미세조정 (BF16+Adam)</text><rect x="230" y="65" width="500" height="30" fill="#DC2626"/><text x="720" y="86" text-anchor="end" fill="#fff" font-weight="700">~112 GB</text>
+<text x="20" y="145">LoRA (BF16 기반)</text><rect x="230" y="125" width="80" height="30" fill="#F59E0B"/><text x="320" y="146">~18 GB</text>
+<text x="20" y="205">QLoRA (4bit NF4 기반)</text><rect x="230" y="185" width="35" height="30" fill="#10B981"/><text x="275" y="206">~6–8 GB</text>
+</g>
+<text x="380" y="270" text-anchor="middle" font-size="14" fill="#475569">전체 미세조정: 가중치 2B + 기울기 2B + Adam 상태 8B + 마스터 가중치 4B ≈ 16바이트/파라미터 (활성화 제외)</text>
+</svg>

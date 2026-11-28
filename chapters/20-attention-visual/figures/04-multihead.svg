@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" font-family="Pretendard, sans-serif">
+<rect width="760" height="260" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">멀티헤드 어텐션 = 여러 명의 탐정이 각자 다른 단서를 본다</text>
+<g font-size="15" text-anchor="middle">
+<rect x="30" y="100" width="120" height="60" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/><text x="90" y="135">입력 [T, D]</text>
+<rect x="220" y="50" width="160" height="40" rx="8" fill="#DBEAFE" stroke="#2563EB"/><text x="300" y="76">헤드1: 문법(주어-동사)</text>
+<rect x="220" y="100" width="160" height="40" rx="8" fill="#FEF3C7" stroke="#F59E0B"/><text x="300" y="126">헤드2: 대명사 지시</text>
+<rect x="220" y="150" width="160" height="40" rx="8" fill="#D1FAE5" stroke="#10B981"/><text x="300" y="176">헤드3: 바로 앞 단어</text>
+<rect x="220" y="200" width="160" height="40" rx="8" fill="#FCE7F3" stroke="#DB2777"/><text x="300" y="226">헤드h: 주제·분위기</text>
+<rect x="450" y="100" width="120" height="60" rx="10" fill="#fff" stroke="#334155" stroke-width="2"/><text x="510" y="126">이어 붙이기</text><text x="510" y="146" font-size="13">concat</text>
+<rect x="620" y="100" width="120" height="60" rx="10" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="680" y="126">W_O 투영</text><text x="680" y="146" font-size="13">[T, D]</text>
+</g>
+<g stroke="#64748B" stroke-width="2" fill="none"><path d="M150 130 L220 70 M150 130 L220 120 M150 130 L220 170 M150 130 L220 220 M380 70 L450 130 M380 120 L450 130 M380 170 L450 130 M380 220 L450 130 M570 130 L620 130"/></g>
+</svg>

@@ -1,0 +1,7 @@
+torch>=2.4
+transformers>=4.45
+peft>=0.13
+datasets
+accelerate
+trl          # 37장 SFTTrainer 예시
+# bitsandbytes  # GPU에서 --qlora 사용 시

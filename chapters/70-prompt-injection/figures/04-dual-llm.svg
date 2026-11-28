@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Pretendard, sans-serif">
+<rect width="760" height="300" fill="#F8FAFC"/>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">계획-실행 분리 패턴 (Dual LLM / CaMeL 계열)</text>
+<g font-size="15" text-anchor="middle">
+<rect x="20" y="70" width="130" height="50" rx="10" fill="#DBEAFE" stroke="#2563EB"/><text x="85" y="100">사용자 요청</text>
+<rect x="200" y="60" width="180" height="70" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2"/><text x="290" y="90" font-weight="700">특권 LLM (계획자)</text><text x="290" y="112" font-size="12">외부 데이터를 보지 않음</text>
+<rect x="430" y="60" width="160" height="70" rx="12" fill="#fff" stroke="#334155" stroke-width="2"/><text x="510" y="90">실행기 (코드)</text><text x="510" y="112" font-size="12">권한·정책 검사</text>
+<rect x="430" y="190" width="160" height="70" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/><text x="510" y="220" font-weight="700">격리 LLM</text><text x="510" y="242" font-size="12">외부 데이터만 읽음·도구 없음</text>
+<rect x="630" y="70" width="110" height="50" rx="10" fill="#E2E8F0" stroke="#64748B"/><text x="685" y="100">도구</text>
+<rect x="220" y="200" width="150" height="50" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-dasharray="5 3"/><text x="295" y="230">웹·메일 내용</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#m)"><line x1="150" y1="95" x2="198" y2="95"/><line x1="380" y1="95" x2="428" y2="95"/><line x1="590" y1="95" x2="628" y2="95"/><line x1="510" y1="130" x2="510" y2="188"/><line x1="370" y1="225" x2="428" y2="225"/></g>
+<text x="600" y="165" font-size="12" fill="#475569">결과는 '변수'로만 전달</text><text x="600" y="181" font-size="12" fill="#475569">→ 계획을 바꿀 수 없음</text>
+</svg>

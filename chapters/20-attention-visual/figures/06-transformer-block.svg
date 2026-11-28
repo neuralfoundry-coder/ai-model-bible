@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -24 760 404" font-family="Pretendard, sans-serif">
+<rect y="-24" width="760" height="404" fill="#F8FAFC"/>
+<defs><marker id="u" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<text x="380" y="4" text-anchor="middle" font-size="19" font-weight="700">디코더 블록 한 층 (Pre-LN) — 이걸 N번 쌓으면 GPT</text>
+<g font-size="15" text-anchor="middle">
+<rect x="280" y="330" width="200" height="36" rx="8" fill="#fff" stroke="#334155"/><text x="380" y="354">토큰 임베딩 + 위치</text>
+<rect x="280" y="270" width="200" height="34" rx="8" fill="#E2E8F0" stroke="#64748B"/><text x="380" y="293">RMSNorm</text>
+<rect x="280" y="210" width="200" height="40" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/><text x="380" y="236" font-weight="700">마스크드 멀티헤드 어텐션</text>
+<circle cx="380" cy="180" r="13" fill="#fff" stroke="#334155" stroke-width="2"/><text x="380" y="186">+</text>
+<rect x="280" y="120" width="200" height="34" rx="8" fill="#E2E8F0" stroke="#64748B"/><text x="380" y="143">RMSNorm</text>
+<rect x="280" y="62" width="200" height="40" rx="8" fill="#D1FAE5" stroke="#10B981" stroke-width="2"/><text x="380" y="88" font-weight="700">FFN (SwiGLU)</text>
+<circle cx="380" cy="44" r="13" fill="#fff" stroke="#334155" stroke-width="2"/><text x="380" y="50">+</text>
+</g>
+<g stroke="#334155" stroke-width="2" fill="none" marker-end="url(#u)">
+<line x1="380" y1="330" x2="380" y2="306"/><line x1="380" y1="270" x2="380" y2="252"/><line x1="380" y1="210" x2="380" y2="195"/><line x1="380" y1="167" x2="380" y2="156"/><line x1="380" y1="120" x2="380" y2="104"/><line x1="380" y1="62" x2="380" y2="59"/>
+<path d="M380 318 H560 V180 H395" stroke="#7C3AED" stroke-dasharray="6 4"/><path d="M380 167 H200 V44 H365" stroke="#7C3AED" stroke-dasharray="6 4"/></g>
+<text x="570" y="250" font-size="14" fill="#7C3AED">잔차 연결: "원본 보존 지름길"</text>
+<text x="40" y="110" font-size="14" fill="#475569">어텐션 = 단어끼리 대화</text><text x="40" y="132" font-size="14" fill="#475569">FFN = 각자 생각 정리</text>
+</svg>

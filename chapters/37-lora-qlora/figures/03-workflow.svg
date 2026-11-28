@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" font-family="Pretendard, sans-serif">
+<rect width="760" height="150" fill="#F8FAFC"/>
+<defs><marker id="m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#334155"/></marker></defs>
+<g font-size="15" text-anchor="middle">
+<rect x="10" y="50" width="120" height="56" rx="10" fill="#DBEAFE" stroke="#2563EB"/><text x="70" y="74">① 데이터</text><text x="70" y="95" font-size="12">채팅 템플릿</text>
+<rect x="160" y="50" width="120" height="56" rx="10" fill="#E2E8F0" stroke="#64748B"/><text x="220" y="74">② 베이스 로드</text><text x="220" y="95" font-size="12">4bit 양자화</text>
+<rect x="310" y="50" width="120" height="56" rx="10" fill="#FEF3C7" stroke="#F59E0B"/><text x="370" y="74">③ 어댑터 부착</text><text x="370" y="95" font-size="12">LoraConfig</text>
+<rect x="460" y="50" width="120" height="56" rx="10" fill="#D1FAE5" stroke="#10B981"/><text x="520" y="74">④ 학습·평가</text><text x="520" y="95" font-size="12">SFTTrainer</text>
+<rect x="610" y="50" width="140" height="56" rx="10" fill="#EDE9FE" stroke="#7C3AED"/><text x="680" y="74">⑤ 병합·배포</text><text x="680" y="95" font-size="12">merge_and_unload</text>
+</g>
+<g stroke="#334155" stroke-width="2" marker-end="url(#m)"><line x1="130" y1="78" x2="158" y2="78"/><line x1="280" y1="78" x2="308" y2="78"/><line x1="430" y1="78" x2="458" y2="78"/><line x1="580" y1="78" x2="608" y2="78"/></g>
+<text x="380" y="30" text-anchor="middle" font-size="17" font-weight="700">QLoRA 실전 워크플로</text>
+</svg>

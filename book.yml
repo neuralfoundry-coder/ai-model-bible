@@ -1,0 +1,11 @@
+title: "AI 모델 학습 바이블"
+subtitle: "고전 머신러닝에서 트랜스포머, 거대 언어 모델, 에이전트 보안까지"
+author: "neuralfoundry-coder"
+repo: "https://github.com/neuralfoundry-coder/ai-model-bible"
+lang: ko-KR
+target_pages: 2000
+chapters:            # 빌드 순서 (집필 완료된 장만 나열)
+  - chapters/00-front
+  - chapters/20-attention-visual
+  - chapters/37-lora-qlora
+  - chapters/70-prompt-injection

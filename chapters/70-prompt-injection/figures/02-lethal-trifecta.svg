@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 330" font-family="Pretendard, sans-serif">
+<rect width="760" height="330" fill="#F8FAFC"/>
+<text x="380" y="30" text-anchor="middle" font-size="19" font-weight="700">위험한 세 조건이 겹치는 곳 = 데이터 유출 위험</text>
+<g opacity=".55"><circle cx="300" cy="150" r="95" fill="#93C5FD"/><circle cx="460" cy="150" r="95" fill="#FCD34D"/><circle cx="380" cy="230" r="95" fill="#FCA5A5"/></g>
+<g font-size="15" text-anchor="middle" font-weight="700">
+<text x="255" y="120">민감 데이터</text><text x="255" y="140" font-size="12" font-weight="400">메일·사내 문서</text>
+<text x="505" y="120">신뢰 못 할 입력</text><text x="505" y="140" font-size="12" font-weight="400">웹·외부 메일</text>
+<text x="380" y="292">외부 전송 경로</text><text x="380" y="310" font-size="12" font-weight="400">링크·이미지·API 호출</text>
+<text x="380" y="180" fill="#7F1D1D" font-size="16">⚠ 유출</text>
+</g>
+<text x="660" y="230" font-size="13" fill="#475569" text-anchor="middle">세 원 중 하나를</text><text x="660" y="250" font-size="13" fill="#475569" text-anchor="middle">구조적으로 끊는 것이</text><text x="660" y="270" font-size="13" fill="#475569" text-anchor="middle">가장 강한 방어</text>
+</svg>
